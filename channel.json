@@ -1,11 +1,24 @@
 {
   "name": "Origin Files",
-  "handle": "@originfiles",
+  "handle": "@OriginFiles05",
   "brand_hashtag": "#OriginFiles",
-  "niche_hashtags": ["#history", "#techhistory", "#didyouknow"],
+  "niche_hashtags": [
+    "#history",
+    "#techhistory",
+    "#didyouknow"
+  ],
   "platform_hashtags": {
-    "youtube_shorts": ["#shorts"],
-    "tiktok": ["#learnontiktok"],
+    "youtube_shorts": [
+      "#shorts"
+    ],
+    "tiktok": [
+      "#learnontiktok"
+    ],
     "instagram": []
+  },
+  "handles": {
+    "youtube": "@OriginFiles05",
+    "instagram": "",
+    "tiktok": ""
   }
 }

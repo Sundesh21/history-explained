@@ -1,0 +1,108 @@
+name: Build & upload videos
+
+on:
+  push:
+    branches: [main]
+    paths: ["videos/**"]
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Folder to build, e.g. videos/001-internet-origin (blank = all pending)"
+        required: false
+      upload:
+        description: "Upload to YouTube after building"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-videos
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg libpango1.0-dev libcairo2-dev pkg-config espeak-ng fonts-dejavu-core
+          mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Find pending videos
+        id: find
+        run: |
+          before="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "push" ] && [ -n "$before" ] && ! echo "$before" | grep -q '^0*$'; then
+            git diff --name-only "$before" HEAD -- videos/ > changed.txt
+            export CHANGED_FILES=changed.txt
+          fi
+          python -m pipeline.pending "${{ inputs.video }}" >> "$GITHUB_OUTPUT"
+
+      - name: Build
+        if: steps.find.outputs.videos != ''
+        env:
+          TTS_ENGINE: edge
+        run: |
+          for v in ${{ steps.find.outputs.videos }}; do
+            python -m pipeline.build "$v" --quality final
+          done
+
+      - name: Save videos as downloadable artifact
+        if: steps.find.outputs.videos != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ github.run_number }}
+          path: |
+            build/*/final.mp4
+            build/*/thumbnail.png
+            build/*/captions.srt
+          retention-days: 14
+
+      - name: Publish review package (GitHub Release)
+        if: steps.find.outputs.videos != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for v in ${{ steps.find.outputs.videos }}; do
+            slug=$(basename "$v")
+            python -m pipeline.release_notes "$v" > notes.md
+            gh release delete "$slug" -y --cleanup-tag 2>/dev/null || true
+            gh release create "$slug" "build/$slug/final.mp4#$slug.mp4" "build/$slug/thumbnail.png" \
+              "build/$slug/captions.srt" --title "$(jq -r .title "$v/metadata.json")" --notes-file notes.md
+          done
+
+      # Direct upload stays off until the Google Cloud project passes YouTube's API audit:
+      # before that, YouTube locks API uploads as private for good. Turn on with repo variable
+      # YT_UPLOAD_ENABLED=true (Settings -> Secrets and variables -> Actions -> Variables).
+      - name: Upload to YouTube
+        if: steps.find.outputs.videos != '' && vars.YT_UPLOAD_ENABLED == 'true' && (github.event_name == 'push' || inputs.upload)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+        run: python -m pipeline.upload ${{ steps.find.outputs.videos }}
+
+      - name: Record uploads in the repo
+        if: steps.find.outputs.videos != '' && vars.YT_UPLOAD_ENABLED == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add videos/*/youtube.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Record YouTube uploads [skip ci]" && git push)

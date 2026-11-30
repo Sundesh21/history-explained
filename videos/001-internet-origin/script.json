@@ -1,0 +1,50 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "id": "Hook",
+      "narration": "October 29th, 1969. Ten thirty at night. A student at UCLA sits at a terminal and starts typing a word to a computer three hundred and fifty miles away. L. O. And then, the computer on the other end crashes."
+    },
+    {
+      "id": "Reveal",
+      "narration": "Those two letters were the very first message ever sent across the network that would grow into the internet. And to understand why that network existed at all, we have to go back twelve years, to a beeping metal ball."
+    },
+    {
+      "id": "Sputnik",
+      "narration": "October 1957. The Soviet Union launches Sputnik, the first artificial satellite. About every ninety-six minutes it circles the planet, passing over America, beeping. And Americans did the math. A rocket that could put a satellite in orbit could also drop a nuclear warhead almost anywhere on Earth."
+    },
+    {
+      "id": "Arpa",
+      "narration": "America panics. Within months, it creates ARPA, a new agency with one job: make sure the United States is never caught by surprise like that again."
+    },
+    {
+      "id": "Hubs",
+      "narration": "But military planners had a frightening problem. The phone network of the time was centralized. Calls ran through big switching centers. Destroy a few of those hubs, and the whole system goes silent, right when you need it the most."
+    },
+    {
+      "id": "Baran",
+      "narration": "In the early sixties, an engineer at the RAND Corporation named Paul Baran proposed something radical. Forget hubs. Connect every point to several neighbors, like a fishing net. Knock out a few nodes, and messages simply find a way around the damage."
+    },
+    {
+      "id": "Packets",
+      "narration": "He added a second idea. Don't send a message in one piece. Chop it into small blocks, number them, and let each one find its own way across the net. At the other end, the blocks are put back in order. In Britain, a scientist named Donald Davies came up with the same idea on his own, and gave the blocks their name. Packets."
+    },
+    {
+      "id": "Twist",
+      "narration": "Now here's the twist. ARPANET, the network switched on in 1969, was not actually built to survive a nuclear war. The people funding it wanted something simpler: to let researchers share a handful of very expensive computers. But it was built on Baran and Davies' ideas, and that is what made it so hard to break."
+    },
+    {
+      "id": "Growth",
+      "narration": "By the end of 1969 it had just four nodes. Then other networks appeared, and they couldn't talk to each other. On the first of January 1983, ARPANET switched to a shared language called TCP slash IP, and separate networks could finally join into one. A network of networks. An inter net."
+    },
+    {
+      "id": "Today",
+      "narration": "And it still works the same way. Right now, this video is reaching you as thousands of tiny packets, each one taking its own route, rebuilt on your screen in a fraction of a second."
+    },
+    {
+      "id": "Ending",
+      "narration": "As for that first crash? About an hour later, they fixed it, and sent the full word. LOGIN. Next time: how astronomers hunting for exploding black holes ended up helping to give us Wi-Fi."
+    }
+  ]
+}

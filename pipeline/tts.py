@@ -1,0 +1,82 @@
+"""Narration: one audio file per scene + word timings for cues and captions.
+
+TTS_ENGINE=edge   -> Microsoft Edge neural voices (free, needs internet). Used in CI.
+TTS_ENGINE=espeak -> offline robotic voice, only for local previews.
+TTS_ENGINE=auto   -> try edge, fall back to espeak (default).
+"""
+import asyncio
+import json
+import os
+import re
+import subprocess
+
+
+def audio_duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "csv=p=0", path], capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
+
+async def _edge(text, voice, rate, out_path):
+    import edge_tts
+    try:
+        com = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    except TypeError:  # older edge-tts
+        com = edge_tts.Communicate(text, voice, rate=rate)
+    words = []
+    with open(out_path, "wb") as f:
+        async for chunk in com.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                words.append([chunk["text"], chunk["offset"] / 1e7])
+    if os.path.getsize(out_path) == 0:
+        raise RuntimeError("edge-tts returned no audio")
+    return words
+
+
+def _espeak(text, out_path):
+    wav = out_path + ".wav"
+    subprocess.run(["espeak-ng", "-v", "en-us", "-s", "165", "-w", wav, text], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, out_path], check=True)
+    os.remove(wav)
+    return None  # word times estimated below
+
+
+def _estimate_words(text, duration):
+    tokens = text.split()
+    total = sum(len(t) + 1 for t in tokens)
+    pos, words = 0, []
+    for t in tokens:
+        words.append([t, 0.1 + (duration - 0.2) * pos / total])
+        pos += len(t) + 1
+    return words
+
+
+def synthesize(scenes, voice, rate, out_dir, engine=None):
+    engine = engine or os.environ.get("TTS_ENGINE", "auto")
+    os.makedirs(out_dir, exist_ok=True)
+    timings, used = {}, None
+    for s in scenes:
+        text = re.sub(r"\s+", " ", s["narration"]).strip()
+        path = os.path.join(out_dir, f"{s['id']}.mp3")
+        words = None
+        if engine in ("edge", "auto") and used != "espeak":
+            try:
+                words = asyncio.run(_edge(text, voice, rate, path))
+                used = "edge"
+            except Exception as e:
+                if engine == "edge":
+                    raise
+                print(f"WARNING: edge-tts unavailable ({e.__class__.__name__}); using espeak preview voice")
+                used = "espeak"
+        if used != "edge":
+            _espeak(text, path)
+            used = "espeak"
+        dur = audio_duration(path)
+        if not words:
+            words = _estimate_words(text, dur)
+        timings[s["id"]] = {"duration": dur, "words": words, "audio": path}
+    with open(os.path.join(out_dir, "timings.json"), "w") as f:
+        json.dump(timings, f, indent=1)
+    return timings, used

@@ -1,0 +1,20 @@
+# Topic queue
+
+Claude takes the first unchecked topic, makes the episode, and ticks it with the folder name.
+Add, remove or reorder freely.
+
+- [x] How a crash created the internet (ARPANET, packets, TCP/IP) → videos/001-internet-origin
+- [ ] Astronomers, exploding black holes and the invention of Wi-Fi (CSIRO)
+- [ ] Why the keyboard is QWERTY
+- [ ] The Ariane 5 rocket destroyed by one line of code
+- [ ] How Enigma was broken (Polish codebreakers first, then Bletchley Park)
+- [ ] Why Nepal was never colonized
+- [ ] The first computer bug (Grace Hopper's moth) and what "debugging" really means
+- [ ] How GPS works, and why it needs Einstein
+- [ ] The Y2K problem: disaster that didn't happen, and why
+- [ ] How the barcode was invented on a beach
+- [ ] Why time zones exist (railways and "noon chaos")
+- [ ] How the first email got its @ sign
+- [ ] The Morris worm: the day the internet got sick (1988)
+- [ ] How Unicode saved every language on your phone
+- [ ] Why planes don't crash into each other: the birth of air traffic control

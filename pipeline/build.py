@@ -20,7 +20,12 @@ from concurrent.futures import ThreadPoolExecutor
 from pipeline.tts import audio_duration, synthesize
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-QUALITY = {"preview": ("854,480", 15), "final": ("1920,1080", 30)}
+QUALITY = {"preview": ("854,480", 15), "final": ("3840,2160", 30)}
+# Intermediate files: near-lossless and fast. Final files: high quality, tuned for flat animation.
+ENC_TMP = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "12"]
+ENC_FINAL = {"preview": ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23"],
+             "final": ["-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", "16",
+                       "-profile:v", "high", "-g", "60", "-bf", "2"]}
 
 
 def run(cmd, **kw):
@@ -68,7 +73,7 @@ def mux_segment(video, audio, out, fps):
        f"[0:v]tpad=stop_mode=clone:stop_duration={length - v + 0.1:.3f},fps={fps},format=yuv420p[v];"
        f"[1:a]aresample=48000,apad[a]",
        "-map", "[v]", "-map", "[a]", "-t", f"{length:.3f}",
-       "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k",
+       *ENC_TMP, "-c:a", "aac", "-b:a", "192k",
        "-ac", "2", out)
     return length
 
@@ -162,7 +167,7 @@ def build(video_dir, quality="final", only=None):
                  "-map", "[v]", "-map", "[a]"]
     else:
         args += ["-vf", vf, "-c:a", "copy"]
-    ff(*args, "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+    ff(*args, "-t", f"{total:.3f}", *ENC_FINAL[quality],
        "-pix_fmt", "yuv420p", *(["-c:a", "aac", "-b:a", "192k"] if music else []),
        "-movflags", "+faststart", final)
 
@@ -182,7 +187,8 @@ def build(video_dir, quality="final", only=None):
         print(f"[{slug}] building vertical short")
         _, short_len = build_short(meta, channel,
                                    {s["id"]: (seg, ln) for s, seg, ln in zip(scenes, segs, lengths)},
-                                   timings, out, script.get("voice", "en-US-AndrewNeural"), script.get("rate", "+0%"))
+                                   timings, out, script.get("voice", "en-US-AndrewNeural"), script.get("rate", "+0%"),
+                                   final_enc=ENC_FINAL[quality], tmp_enc=ENC_TMP)
 
     chapters = []
     for s, off in zip(scenes, offsets):

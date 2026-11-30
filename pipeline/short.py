@@ -155,9 +155,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f.write(head + "\n".join(lines) + "\n")
 
 
-def build_short(meta, channel, segments, timings, out_dir, voice, rate):
+def build_short(meta, channel, segments, timings, out_dir, voice, rate, final_enc=None, tmp_enc=None):
     """segments: {scene_id: (segment_mp4, length)}; timings: tts timings (word starts relative to segment)."""
     from pipeline.tts import synthesize
+    final_enc = final_enc or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
+    tmp_enc = tmp_enc or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "12"]
     spec = meta["short"]
     work = os.path.join(out_dir, "short")
     os.makedirs(work, exist_ok=True)
@@ -176,8 +178,7 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate):
             _, b_idx = find_phrase(ws, part["until"], a_idx)
             end = ws[b_idx + 1][1] - 0.05 if b_idx + 1 < len(ws) else min(timings[sid]["duration"] + 0.35, length)
         clip = os.path.join(work, f"part{n}.mp4")
-        _ff("-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", seg, "-c:v", "libx264", "-preset", "veryfast",
-            "-crf", "18", "-c:a", "aac", "-ar", "48000", "-ac", "2", clip)
+        _ff("-ss", f"{start:.3f}", "-to", f"{end:.3f}", "-i", seg, *tmp_enc, "-c:a", "aac", "-ar", "48000", "-ac", "2", clip)
         real = _dur(clip)
         for w, t in ws[a_idx:b_idx + 1]:
             if start <= t < end:
@@ -195,8 +196,8 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate):
     make_overlay(spec["overlay"], channel, overlay)
     body_v = os.path.join(work, "body_v.mp4")
     _ff("-i", body_h, "-i", overlay, "-filter_complex",
-        f"[0:v]crop=ih*3/2:ih,scale={W}:{VID_H},pad={W}:{H}:0:{VID_Y}:color=0x0E1525,fps=30,format=yuv420p[b];[b][1:v]overlay=0:0[v]",
-        "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        f"[0:v]crop=ih*3/2:ih,scale={W}:{VID_H}:flags=lanczos,pad={W}:{H}:0:{VID_Y}:color=0x0E1525,fps=30,format=yuv420p[b];[b][1:v]overlay=0:0[v]",
+        "-map", "[v]", "-map", "0:a", *tmp_enc,
         "-c:a", "aac", "-ar", "48000", "-ac", "2", body_v)
     body_len = _dur(body_v)
 
@@ -210,7 +211,7 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate):
         olen = ot["Outro"]["duration"] + 0.8
         _ff("-loop", "1", "-framerate", "30", "-i", card, "-i", ot["Outro"]["audio"], "-filter_complex",
             "[0:v]format=yuv420p[v];[1:a]aresample=48000,apad[a]", "-map", "[v]", "-map", "[a]",
-            "-t", f"{olen:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac",
+            "-t", f"{olen:.3f}", *tmp_enc, "-c:a", "aac",
             "-ac", "2", outro_v)
         words += [[w, body_len + t] for w, t in ot["Outro"]["words"]]
         pieces.append(outro_v)
@@ -225,7 +226,7 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate):
     final = os.path.join(out_dir, "short.mp4")
     _ff(*inputs, "-filter_complex",
         f"{labels}concat=n={len(pieces)}:v=1:a=1[cv][a];[cv]ass={ass}:fontsdir={FONTS}[v]",
-        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        "-map", "[v]", "-map", "[a]", *final_enc,
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final)
     if total > 90:
         print(f"WARNING: short is {total:.0f}s (keep it under 90s for Shorts/Reels/TikTok)")

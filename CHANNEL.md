@@ -5,7 +5,7 @@ Every video must follow this. Claude reads it before writing a new episode.
 ## The format
 **History that explains how things work.** Each video tells the true story behind a technology or
 idea, and the explanation of how it works comes *inside* the story, not as a lecture.
-Length: 3–6 minutes (8–14 scenes). English narration, voice `en-US-AndrewNeural`, rate `+4%`.
+Length: 3–4 minutes (9–12 scenes, about 450–600 words of narration). English narration, voice `en-US-AndrewNeural`, rate `+4%`.
 
 ## The hook (first 15 seconds)
 1. Open on the most dramatic *real* moment: a date, a place, a person, something going wrong.

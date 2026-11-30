@@ -7,7 +7,7 @@ Read `CHANNEL.md` first, then follow these steps exactly.
 2. **Research.** Use web search. Confirm every date, name and number from at least one
    reliable source. Keep the source list for the description.
 3. **Create the folder** `videos/NNN-short-slug/` (next number after the highest existing one) with:
-   - `script.json`: 8–14 scenes, `{"id": "PascalCaseSceneName", "narration": "..."}`.
+   - `script.json`: 9–12 scenes (3–4 minutes total), `{"id": "PascalCaseSceneName", "narration": "..."}`.
    - `scenes.py`: `from pipeline.style import *`, one `TimedScene` subclass per scene id.
      Use `self.cue("words from that scene's narration")` to sync visuals, end every scene with
      `self.finish()`. Reuse helpers from `pipeline/style.py` (title, label, mono, node, terminal,

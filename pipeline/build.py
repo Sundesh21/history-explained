@@ -175,6 +175,15 @@ def build(video_dir, quality="final", only=None):
         frame_src = videos.get(thumb_scene, videos[scenes[0]["id"]])
         make_thumbnail(meta, frame_src, meta.get("thumbnail_time", 2.0), thumb_png)
 
+    short_len = None
+    if meta.get("short") and not only:
+        from pipeline.short import build_short
+        channel = json.load(open(os.path.join(ROOT, "channel.json")))
+        print(f"[{slug}] building vertical short")
+        _, short_len = build_short(meta, channel,
+                                   {s["id"]: (seg, ln) for s, seg, ln in zip(scenes, segs, lengths)},
+                                   timings, out, script.get("voice", "en-US-AndrewNeural"), script.get("rate", "+0%"))
+
     chapters = []
     for s, off in zip(scenes, offsets):
         name = meta.get("chapters", {}).get(s["id"])
@@ -186,7 +195,7 @@ def build(video_dir, quality="final", only=None):
     description = meta["description"].replace("{chapters}", "Chapters\n" + "\n".join(chapters) if chapters else "")
     with open(os.path.join(out, "build.json"), "w") as f:
         json.dump({"voice_engine": engine, "duration": total, "quality": quality,
-                   "description": description}, f, indent=1)
+                   "short_duration": short_len, "description": description}, f, indent=1)
     print(f"[{slug}] done: {final} ({total:.0f}s, voice={engine})")
     if engine != "edge":
         print("NOTE: preview voice used - do not upload this build.")

@@ -1,4 +1,6 @@
-# Channel style guide
+# Channel style guide: Origin Files
+
+Channel name, handle and hashtags live in `channel.json` (change them there only).
 
 Every video must follow this. Claude reads it before writing a new episode.
 
@@ -34,6 +36,7 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 - Titles in Anton, body in Fira Sans, code/terminal text in DejaVu Sans Mono.
 - Flat shapes, diagrams, maps, nodes, timelines. No copyrighted images, logos, characters or film clips.
 - Keep everything above y = -2.6 (captions live at the bottom).
+- Keep important content within x = -6 … 6: the vertical short crops the sides.
 - Something must move or appear at least every 3–4 seconds.
 - Big enough for phones: titles ≥ 54, labels ≥ 24.
 
@@ -50,3 +53,15 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 ## Metadata
 - Description: 2-sentence summary, `{chapters}` placeholder, sources, and the line
   "Narration uses an AI voice. Script researched and reviewed by the channel creator."
+
+## Vertical short (TikTok, Instagram Reels, YouTube Shorts)
+Every episode defines `"short"` in metadata.json. The short is cut from the episode's own scenes:
+- 30–60 seconds. Hook first (the dramatic moment), then the reveal, then one satisfying payoff.
+- `parts`: scenes in order; trim with `"from"` / `"until"` phrases taken from that scene's narration.
+- `overlay`: 3–6 big words shown above the video for the whole short (the hook as a statement).
+- `outro`: 1–2 sentences that open a new question and send people to the full video on YouTube.
+- `title`: the Shorts title, under 60 characters, the curious fact.
+
+## Hashtags
+`channel.json` supplies the brand and niche tags. Each episode adds 1–2 topic tags in
+metadata.json `"hashtags"` (e.g. `["#internet", "#ARPANET"]`). Never more than 5 per post.

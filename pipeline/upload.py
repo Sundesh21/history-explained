@@ -8,6 +8,8 @@ import os
 import sys
 from datetime import datetime, timezone
 
+from pipeline.captions import captions
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube"]
@@ -40,7 +42,7 @@ def upload(video_dir):
     body = {
         "snippet": {
             "title": meta["title"][:100],
-            "description": info.get("description", meta["description"])[:4900],
+            "description": captions(meta, info.get("description", meta["description"]))["youtube"]["description"][:4900],
             "tags": meta.get("tags", [])[:30],
             "categoryId": meta.get("category_id", "27"),  # 27 = Education
             "defaultLanguage": meta.get("language", "en"),

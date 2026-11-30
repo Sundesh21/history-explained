@@ -16,12 +16,15 @@ Read `CHANNEL.md` first, then follow these steps exactly.
      copy the structure from episode 001). Check it with
      `python -c "from pipeline.build import render_still; render_still('videos/NNN-slug','/tmp/t','/tmp/t.png')"`
      and look at the PNG.
-   - `metadata.json`: title, description with `{chapters}`, chapters (scene id → chapter name),
-     tags, category_id "27", language "en".
+   - `metadata.json`: title, description with `{chapters}` (no hashtags in it; they are added
+     automatically), chapters (scene id → chapter name), tags, hashtags (1–2 topic tags),
+     category_id "27", language "en", and `short` (see CHANNEL.md "Vertical short").
 4. **Test before pushing.** Run `python -m pipeline.build videos/NNN-slug --quality preview`.
    It must finish with no errors and no `WARNING: cue` lines. Extract a contact sheet
    (`ffmpeg -i build/NNN-slug/final.mp4 -vf "fps=1/6,scale=427:240,tile=4x4" sheet_%02d.png`)
    and look at it: fix overlapping text, empty frames, anything cut off or too small.
+   Also check `build/NNN-slug/short.mp4` (30–60s, the cuts land on whole sentences) with a few
+   frames: `ffmpeg -ss 5 -i build/NNN-slug/short.mp4 -frames:v 1 -vf scale=360:640 s.png`.
    (The preview uses a robotic offline voice; GitHub Actions uses the real voice.)
 5. **Tick the topic** in `topics.md` with the folder name.
 6. **Commit and push to `main`**: `New episode: <title>`. Do not commit `build/`.

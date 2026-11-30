@@ -1,0 +1,11 @@
+{
+  "name": "Origin Files",
+  "handle": "@originfiles",
+  "brand_hashtag": "#OriginFiles",
+  "niche_hashtags": ["#history", "#techhistory", "#didyouknow"],
+  "platform_hashtags": {
+    "youtube_shorts": ["#shorts"],
+    "tiktok": ["#learnontiktok"],
+    "instagram": []
+  }
+}

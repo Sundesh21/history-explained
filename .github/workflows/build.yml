@@ -25,6 +25,8 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 150
+    outputs:
+      videos: ${{ steps.find.outputs.videos }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -70,6 +72,7 @@ jobs:
           name: videos-${{ github.run_number }}
           path: |
             build/*/final.mp4
+            build/*/short.mp4
             build/*/thumbnail.png
             build/*/captions.srt
           retention-days: 14
@@ -83,8 +86,9 @@ jobs:
             slug=$(basename "$v")
             python -m pipeline.release_notes "$v" > notes.md
             gh release delete "$slug" -y --cleanup-tag 2>/dev/null || true
-            gh release create "$slug" "build/$slug/final.mp4#$slug.mp4" "build/$slug/thumbnail.png" \
-              "build/$slug/captions.srt" --title "$(jq -r .title "$v/metadata.json")" --notes-file notes.md
+            files=("build/$slug/final.mp4" "build/$slug/thumbnail.png" "build/$slug/captions.srt")
+            [ -f "build/$slug/short.mp4" ] && files+=("build/$slug/short.mp4")
+            gh release create "$slug" "${files[@]}" --title "$(jq -r .title "$v/metadata.json")" --notes-file notes.md
           done
 
       # Direct upload stays off until the Google Cloud project passes YouTube's API audit:
@@ -106,3 +110,42 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add videos/*/youtube.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Record YouTube uploads [skip ci]" && git push)
+
+  # Posts each new episode's short to Instagram as a Reel, but only after you approve it:
+  # the "social" environment must have you as a Required reviewer (see README).
+  instagram:
+    needs: build
+    if: needs.build.outputs.videos != '' && vars.IG_UPLOAD_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    environment: social
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Post Reel
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_NEW_TOKEN_FILE: new_token.txt
+        run: python -m pipeline.instagram ${{ needs.build.outputs.videos }}
+      - name: Store refreshed token
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
+        run: |
+          if [ -s new_token.txt ] && [ -n "$GH_TOKEN" ]; then
+            echo "::add-mask::$(cat new_token.txt)"
+            gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < new_token.txt
+          elif [ -s new_token.txt ]; then
+            echo "::warning::Add a GH_ADMIN_TOKEN secret so the Instagram token renews itself (see README)."
+          fi
+          rm -f new_token.txt
+      - name: Record posts in the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin main || true
+          git add videos/*/instagram.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Record Instagram posts [skip ci]" && git push)

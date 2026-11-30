@@ -37,8 +37,16 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 - Something must move or appear at least every 3–4 seconds.
 - Big enough for phones: titles ≥ 54, labels ≥ 24.
 
+## Title + thumbnail (they work as a pair)
+- Every episode has a `Thumbnail(Scene)` class in scenes.py: a designed 1280x720 image,
+  not a video frame. ONE focal object (big, slightly tilted, high contrast) on one side,
+  max 3–4 huge words in Anton on the other, plus an optional small amber pill (year/place).
+  Must read clearly at phone size (about 1/8 scale). No small text.
+- The title and thumbnail must NOT repeat each other. Thumbnail = the emotional moment
+  ("IT CRASHED"); title = the curious fact that makes you need the story
+  ("The First Internet Message Was Only 2 Letters Long").
+- Title: under 60 characters, specific, true, no clickbait lies, no ALL CAPS.
+
 ## Metadata
-- Title: curiosity + specific detail, under 70 characters, no clickbait lies.
-- Thumbnail text: 3–6 words, 1–2 highlighted words.
 - Description: 2-sentence summary, `{chapters}` placeholder, sources, and the line
   "Narration uses an AI voice. Script researched and reviewed by the channel creator."

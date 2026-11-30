@@ -49,6 +49,18 @@ def render_scene(video_dir, scene_id, media_dir, res, fps, timings_path):
     return hits[0]
 
 
+def render_still(video_dir, media_dir, out_png):
+    """Render the episode's Thumbnail scene as a 1280x720 PNG."""
+    env = dict(os.environ, PYTHONPATH=ROOT)
+    run([sys.executable, "-m", "manim", "render", "-s", "--disable_caching", "--progress_bar", "none",
+         "-r", "1280,720", "--media_dir", media_dir, "-o", "Thumbnail",
+         os.path.join(video_dir, "scenes.py"), "Thumbnail"], env=env, cwd=ROOT, stdout=subprocess.DEVNULL)
+    hits = glob.glob(os.path.join(media_dir, "images", "scenes", "Thumbnail*.png"))
+    if not hits:
+        raise RuntimeError("Thumbnail render produced no image")
+    shutil.copy(hits[0], out_png)
+
+
 def mux_segment(video, audio, out, fps):
     v, a = audio_duration(video), audio_duration(audio)
     length = max(v, a + 0.3)
@@ -154,10 +166,14 @@ def build(video_dir, quality="final", only=None):
        "-pix_fmt", "yuv420p", *(["-c:a", "aac", "-b:a", "192k"] if music else []),
        "-movflags", "+faststart", final)
 
-    from pipeline.thumbnail import make_thumbnail
-    thumb_scene = meta.get("thumbnail_scene", scenes[0]["id"])
-    frame_src = videos.get(thumb_scene, videos[scenes[0]["id"]])
-    make_thumbnail(meta, frame_src, meta.get("thumbnail_time", 2.0), os.path.join(out, "thumbnail.png"))
+    thumb_png = os.path.join(out, "thumbnail.png")
+    if "class Thumbnail(" in open(os.path.join(video_dir, "scenes.py")).read():
+        render_still(video_dir, media, thumb_png)
+    else:
+        from pipeline.thumbnail import make_thumbnail
+        thumb_scene = meta.get("thumbnail_scene", scenes[0]["id"])
+        frame_src = videos.get(thumb_scene, videos[scenes[0]["id"]])
+        make_thumbnail(meta, frame_src, meta.get("thumbnail_time", 2.0), thumb_png)
 
     chapters = []
     for s, off in zip(scenes, offsets):

@@ -362,3 +362,36 @@ class Ending(TimedScene):
         topic = title("BLACK HOLES → WI-FI", 100, ACCENT).next_to(nxt, DOWN, buff=0.3)
         self.play(FadeIn(nxt), FadeIn(topic, shift=UP * 0.3))
         self.finish(tail=1.5)
+
+
+class Thumbnail(Scene):
+    """Designed 1280x720 thumbnail: one focal image + max 4 big words."""
+    def construct(self):
+        self.camera.background_color = BG
+        glow = VGroup(*[Circle(radius=r, stroke_width=0, fill_color=RED_C, fill_opacity=0.05)
+                        for r in np.linspace(1.0, 5.5, 10)]).move_to(RIGHT * 3.6 + DOWN * 0.2)
+        self.add(glow)
+
+        screen = RoundedRectangle(corner_radius=0.2, width=5.6, height=3.8, stroke_color=INK, stroke_width=8,
+                                  fill_color=RED_C, fill_opacity=1)
+        neck = Rectangle(width=0.6, height=0.5, stroke_width=0, fill_color=MUTED, fill_opacity=1).next_to(screen, DOWN, buff=0)
+        base = RoundedRectangle(corner_radius=0.08, width=2.6, height=0.22, stroke_width=0,
+                                fill_color=MUTED, fill_opacity=1).next_to(neck, DOWN, buff=0)
+        lo = Text("LO", font=MONO_FONT, font_size=200, color=INK, weight=BOLD).move_to(screen).shift(LEFT * 0.4)
+        crack = VMobject(stroke_color=BG, stroke_width=7).set_points_as_corners(
+            [screen.get_corner(UR) + LEFT * 0.9, screen.get_center() + RIGHT * 1.6 + UP * 0.4,
+             screen.get_center() + RIGHT * 0.9 + DOWN * 0.2, screen.get_center() + RIGHT * 1.5 + DOWN * 0.9,
+             screen.get_corner(DR) + LEFT * 1.2])
+        monitor = VGroup(screen, neck, base, lo, crack).rotate(-0.06).move_to(RIGHT * 3.4 + DOWN * 0.1)
+        self.add(monitor)
+
+        year = Text("1969", font=TITLE_FONT, font_size=64, color=BG)
+        pill = RoundedRectangle(corner_radius=0.15, width=year.width + 0.6, height=year.height + 0.35,
+                                stroke_width=0, fill_color=ACCENT, fill_opacity=1)
+        tag = VGroup(pill, year.move_to(pill))
+        words = VGroup(Text("IT", font=TITLE_FONT, font_size=190, color=INK),
+                       Text("CRASHED", font=TITLE_FONT, font_size=190, color=ACCENT)).arrange(DOWN, buff=0.05, aligned_edge=LEFT)
+        left = VGroup(tag, words).arrange(DOWN, buff=0.3, aligned_edge=LEFT).to_edge(LEFT, buff=0.55)
+        if left.width > 6.4:
+            left.scale_to_fit_width(6.4).to_edge(LEFT, buff=0.55)
+        self.add(left)

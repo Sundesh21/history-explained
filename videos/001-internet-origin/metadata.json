@@ -1,12 +1,5 @@
 {
-  "title": "The Internet Was Born With a Crash (Literally)",
-  "thumbnail_text": "It crashed after 2 letters",
-  "thumbnail_highlight": [
-    "crashed",
-    "2"
-  ],
-  "thumbnail_scene": "Hook",
-  "thumbnail_time": -0.4,
+  "title": "The First Internet Message Was Only 2 Letters Long",
   "description": "On October 29, 1969, a student at UCLA tried to send the word LOGIN to a computer at SRI. It crashed after two letters. That was the first message on the network that became the internet.\n\nIn this video: Sputnik and the founding of ARPA, Paul Baran's distributed network, Donald Davies and packet switching, the myth that ARPANET was built to survive a nuclear war, and the 1983 switch to TCP/IP.\n\n{chapters}\n\nSources\n- Internet Society, \"Brief History of the Internet\"\n- RAND Corporation, Paul Baran, \"On Distributed Communications\" (1964)\n- Leonard Kleinrock (UCLA) accounts of the first ARPANET message\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator.\n\n#history #internet #technology",
   "tags": [
     "history of the internet",

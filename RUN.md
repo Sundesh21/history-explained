@@ -12,8 +12,12 @@ Read `CHANNEL.md` first, then follow these steps exactly.
      Use `self.cue("words from that scene's narration")` to sync visuals, end every scene with
      `self.finish()`. Reuse helpers from `pipeline/style.py` (title, label, mono, node, terminal,
      packet, mesh, shortest_path, polyline). Look at `videos/001-internet-origin/scenes.py` for patterns.
-   - `metadata.json`: title, thumbnail_text, thumbnail_highlight, thumbnail_scene, thumbnail_time,
-     description with `{chapters}`, chapters (scene id → chapter name), tags, category_id "27", language "en".
+   - A `Thumbnail(Scene)` class at the end of scenes.py (see CHANNEL.md "Title + thumbnail";
+     copy the structure from episode 001). Check it with
+     `python -c "from pipeline.build import render_still; render_still('videos/NNN-slug','/tmp/t','/tmp/t.png')"`
+     and look at the PNG.
+   - `metadata.json`: title, description with `{chapters}`, chapters (scene id → chapter name),
+     tags, category_id "27", language "en".
 4. **Test before pushing.** Run `python -m pipeline.build videos/NNN-slug --quality preview`.
    It must finish with no errors and no `WARNING: cue` lines. Extract a contact sheet
    (`ffmpeg -i build/NNN-slug/final.mp4 -vf "fps=1/6,scale=427:240,tile=4x4" sheet_%02d.png`)

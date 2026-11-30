@@ -1,0 +1,123 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "scenes": [
+    {
+      "id": "Hook",
+      "narration": "1978. A radio observatory in the Netherlands. A young Australian engineer named John O'Sullivan is hunting for something no one has ever seen. A black hole smaller than an atom, exploding.",
+      "core": true
+    },
+    {
+      "id": "Reveal",
+      "narration": "He never found one. Nobody has. But the tools from that hunt ended up inside billions of devices. Maybe the one in your hand. To see how, we have to go back four years.",
+      "core": true
+    },
+    {
+      "id": "Hawking",
+      "narration": "In 1974, Stephen Hawking predicted that tiny black holes, left over from the Big Bang, slowly leak energy, and finally explode. That last blast might send out a split-second radio pulse. So O'Sullivan's team searched mountains of radio noise for it.",
+      "core": true
+    },
+    {
+      "id": "Evaporate",
+      "narration": "Hawking's idea shocked physicists. Black holes were supposed to swallow everything, forever. But quantum effects meant they should slowly glow, and shrink. A big black hole would take far longer than the age of the universe. But a tiny one, about as heavy as a mountain, could be reaching its final flash right now."
+    },
+    {
+      "id": "Search",
+      "narration": "In 1978, O'Sullivan, Ron Ekers and Peter Shaver reported their results in the journal Nature. They had watched for radio bursts lasting just millionths of a second. They found nothing. A few years later, he tried again with the bigger Westerbork telescope, and filled hundreds of meters of film with noise."
+    },
+    {
+      "id": "Fourier",
+      "narration": "Their key tool was a piece of math called the Fast Fourier Transform. Give it a messy signal, and it tells you which frequencies are hiding inside. Like hearing a chord, and naming every note.",
+      "core": true
+    },
+    {
+      "id": "SkyPictures",
+      "narration": "Radio astronomers used it everywhere. A radio telescope doesn't take photos. It collects waves, and Fourier math turns those waves into pictures of the sky. In 1977, O'Sullivan even co-wrote a paper on using it to sharpen blurry radio images."
+    },
+    {
+      "id": "Chip",
+      "narration": "But on the computers of the seventies, that math was painfully slow. Staring at all that film, O'Sullivan wanted the transform built straight into hardware. Back home in Australia, he helped make it happen. By 1988, a company called Austek was selling a Fourier transform chip developed with CSIRO."
+    },
+    {
+      "id": "Cables",
+      "narration": "Fast forward to 1990. O'Sullivan now leads a new team at CSIRO, Australia's national science agency. Laptops are taking off. Their goal: connect computers without cables, at the speed of cables.",
+      "core": true
+    },
+    {
+      "id": "Team",
+      "narration": "The team was small. Terry Percival, John Deane, Graham Daniels and Diet Ostry, with O'Sullivan in charge. Companies around the world were chasing the same goal. Even the first official wireless network standard, in 1997, managed only two million bits per second."
+    },
+    {
+      "id": "Echoes",
+      "narration": "Indoors, that speed seemed impossible. Radio waves bounce off walls and ceilings, so every signal arrives several times, slightly late. Send data fast, and the echoes smear into the next bits, and turn them into mush.",
+      "core": true
+    },
+    {
+      "id": "DeadSpots",
+      "narration": "And there was a second problem. When echoes meet, some frequencies cancel each other out. That creates dead spots, which move every time someone walks across the room. A fast radio link indoors was like shouting a phone number in a cathedral."
+    },
+    {
+      "id": "Split",
+      "narration": "The team's answer flipped the problem. Don't send one fast stream. Split the data into many slow streams, each on its own frequency, all at once. Each piece lasts long enough for its echoes to fade.",
+      "core": true
+    },
+    {
+      "id": "Highway",
+      "narration": "Think of a highway. One lane, with cars racing at enormous speed: one pothole, and there's a pile-up. Now picture dozens of lanes, with cars driving slowly. Just as many cars arrive every minute, and a pothole only troubles one lane. That trick has a long name: orthogonal frequency division multiplexing. O F D M, for short."
+    },
+    {
+      "id": "SameMath",
+      "narration": "And the tool that splits and rebuilds all those frequencies, in one cheap chip? The same Fast Fourier Transform the astronomers had used. Add error-correcting codes, and wireless could finally keep up with cable.",
+      "core": true
+    },
+    {
+      "id": "Rescue",
+      "narration": "Here's how the codes help. Before sending, the bits are shuffled across many frequencies. So if a dead spot wipes out one frequency, only scattered bits are lost, and the extra code bits let the receiver rebuild them."
+    },
+    {
+      "id": "Patent",
+      "narration": "CSIRO filed a patent on the idea in 1992. Later, the Wi-Fi standards called eight oh two eleven a, g and n were built on the same many-frequency approach.",
+      "core": true
+    },
+    {
+      "id": "Radiata",
+      "narration": "The American patent was granted in January 1996. To prove the idea worked, CSIRO and Macquarie University launched a company called Radiata. In 2000 it showed one of the first chips for the fast new standard, and networking giant Cisco soon bought it."
+    },
+    {
+      "id": "Court",
+      "narration": "Then CSIRO went to court, saying device makers were using its invention without paying. By 2012, settlements and licences had earned it more than four hundred and thirty million dollars.",
+      "core": true
+    },
+    {
+      "id": "Fight",
+      "narration": "The fight was long. In 2005, CSIRO sued the electronics maker Buffalo in Texas, and in 2007 a judge ruled in its favor. Appeals followed. In 2009, fourteen companies settled. In 2012, AT&T, Verizon, T-Mobile and others settled too."
+    },
+    {
+      "id": "Twist",
+      "narration": "But here's the twist. Australia did not invent Wi-Fi on its own. Wi-Fi was built from many inventions, by many teams. CSIRO's piece was the trick that made it fast indoors.",
+      "core": true
+    },
+    {
+      "id": "Myth",
+      "narration": "In fact, the first Wi-Fi to become popular, eight oh two eleven b, didn't use CSIRO's patent at all. And a Canadian company, Wi-LAN, had already patented its own multi-frequency wireless system."
+    },
+    {
+      "id": "Today",
+      "narration": "Your router still does it today. It spreads your data across hundreds of frequencies at once, and a Fourier transform puts it back together.",
+      "core": true
+    },
+    {
+      "id": "Everywhere",
+      "narration": "Phones, laptops, TVs, even fridges. CSIRO says its invention is now in more than five billion devices. And the same basic trick, many slow frequencies instead of one fast one, also carries 4G and 5G mobile networks. In 2009, O'Sullivan received Australia's Prime Minister's Prize for Science. And in 2012, the team won the European Inventor Award, for making wireless networks as fast as the cables of their day."
+    },
+    {
+      "id": "Ending",
+      "narration": "As for the exploding black holes? Still not found. The search came up empty. But the tools it left behind now carry videos like this one around the world.",
+      "core": true
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: why the letters on your keyboard are in such a strange order. Q, W, E, R, T, Y."
+    }
+  ]
+}

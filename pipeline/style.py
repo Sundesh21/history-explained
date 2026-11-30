@@ -61,6 +61,14 @@ class TimedScene(Scene):
                 self._wi = i + 1
                 self.wait_until(self.words[i][1] - lead)
                 return
+        # Fallback: the voice service may split/merge words differently ("1st" vs "first").
+        # Match the longest word of the phrase, or a word that contains it.
+        key = max(target, key=len)
+        for i in range(self._wi, len(ws)):
+            if key and (ws[i] == key or key in ws[i] or (len(ws[i]) > 3 and ws[i] in key)):
+                self._wi = i + 1
+                self.wait_until(self.words[i][1] - lead)
+                return
         print(f"WARNING: cue {phrase!r} not found in {type(self).__name__}; not waiting")
 
     def finish(self, tail=0.5):

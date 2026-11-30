@@ -25,5 +25,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete voice-samples -y --cleanup-tag 2>/dev/null || true
-          gh release create voice-samples voice_samples/*.mp3 --title "Voice samples" \
+          rm -f voice_samples/_gap.mp3
+          (cd voice_samples && zip -q ../each-voice.zip [!A_]*.mp3)
+          gh release create voice-samples voice_samples/ALL_*.mp3 each-voice.zip --title "Voice samples" \
             --notes "Same opening line in every English voice (+ Nepali, Hindi). Start with the ALL_* files." --prerelease

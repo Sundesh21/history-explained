@@ -1,0 +1,39 @@
+{
+  "title": "The Black Hole Hunt That Helped Give Us Fast Wi-Fi",
+  "description": "In 1978, radio engineer John O'Sullivan searched the sky for tiny exploding black holes and found nothing. But the math he mastered on that hunt, the Fast Fourier Transform, became the key to CSIRO's 1990s fix for fast indoor wireless, a technique now inside billions of Wi-Fi devices.\n\nIn this video: Stephen Hawking's 1974 prediction, the radio search for black hole explosions, the Fourier transform chip, why echoes made indoor wireless so hard, splitting data across many frequencies (OFDM), the CSIRO wireless LAN patent and its court battles, and the myth that Australia invented Wi-Fi on its own.\n\n{chapters}\n\nSources\n- J. D. O'Sullivan, R. D. Ekers & P. A. Shaver, \"Limits on cosmic radio bursts with microsecond time scales\", Nature 276, 590–591 (1978)\n- S. W. Hawking, \"Black hole explosions?\", Nature 248, 30–31 (1974)\n- John O'Sullivan, talk slides, CSIRO Australia Telescope National Facility (2023): atnf.csiro.au/research/colearnia/public/20230622_JohnOSullivan.pdf\n- CSIRO, \"Wireless LAN\" and \"The story of WiFi\" (csiro.au)\n- National Museum of Australia, \"Defining Moments: Wi-Fi\" (nma.gov.au)\n- US Patent 5,487,069, \"Wireless LAN\" (granted 23 January 1996)\n- Patentology, \"The story behind CSIRO's Wi-Fi patent\" (2012)\n- Science in Public, \"How astronomy freed the computer from its chains\" (2010)\n- IEEE 802.11 standards history (802.11-1997, 802.11a-1999)\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator.",
+  "tags": [
+    "history of wifi",
+    "who invented wifi",
+    "CSIRO",
+    "John O'Sullivan",
+    "exploding black holes",
+    "Stephen Hawking",
+    "Fast Fourier Transform",
+    "OFDM",
+    "how wifi works",
+    "radio astronomy",
+    "tech history"
+  ],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "The black hole hunt",
+    "Hawking": "Hawking's prediction",
+    "Fourier": "The Fourier transform",
+    "Cables": "Killing the cable",
+    "Echoes": "The echo problem",
+    "Split": "The breakthrough",
+    "Patent": "The patent",
+    "Court": "The court battles",
+    "Twist": "Did Australia invent Wi-Fi?",
+    "Today": "How your router does it"
+  },
+  "hashtags": [
+    "#wifi",
+    "#blackholes"
+  ],
+  "short": {
+    "title": "A failed black hole hunt helped give us fast Wi-Fi",
+    "overlay": "A black hole hunt helped build Wi-Fi"
+  }
+}

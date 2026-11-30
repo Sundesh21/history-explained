@@ -98,21 +98,24 @@ def make_overlay(text, channel, path):
     for i, line in enumerate(lines):
         _centered(d, y, line, f, ACCENT if i == len(lines) - 1 else INK)
         y += size * 1.08
-    foot = _font("FiraSans-SemiBold.ttf", 36)
-    _centered(d, H - 190, "Full story on YouTube", foot, MUTED, shadow=False)
     img.save(path)
 
 
 def make_outro_card(thumb, channel, path):
+    """Closing card: channel logo + follow prompt (works on every platform)."""
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
-    if thumb and os.path.exists(thumb):
-        t = Image.open(thumb).convert("RGB").resize((960, 540))
-        d.rounded_rectangle((56, 196, 1024, 744), radius=24, fill=ACCENT)
-        img.paste(t, (60, 200))
-    _centered(d, 820, "WATCH THE", _font("Anton-Regular.ttf", 120), INK)
-    _centered(d, 960, "FULL STORY", _font("Anton-Regular.ttf", 150), ACCENT)
-    _centered(d, 1150, f"{channel['handle']}  ·  YouTube", _font("FiraSans-Bold.ttf", 46), INK, shadow=False)
+    logo = os.path.join(ROOT, "assets", "brand", "avatar.png")
+    if os.path.exists(logo):
+        size = 520
+        l = Image.open(logo).convert("RGB").resize((size, size))
+        mask = Image.new("L", (size, size), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, size, size), fill=255)
+        img.paste(l, ((W - size) // 2, 230), mask)
+    _centered(d, 820, "FOLLOW FOR MORE", _font("Anton-Regular.ttf", 112), INK)
+    _centered(d, 960, channel["name"].upper(), _font("Anton-Regular.ttf", 150), ACCENT)
+    _centered(d, 1150, channel.get("tagline", "Hidden history behind everyday tech"),
+              _font("FiraSans-SemiBold.ttf", 44), MUTED, shadow=False)
     img.save(path)
 
 

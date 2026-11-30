@@ -75,8 +75,8 @@ After each build, GitHub (email or the GitHub mobile app) asks you to review the
 deployment. Watch the short in the Release, then **Approve** → it posts.
 
 ### 6. TikTok
-TikTok only allows apps that have passed its audit to post publicly, so post `short.mp4` by
-hand with the caption from the Release (turn on the AI-generated content label).
+TikTok only allows apps that have passed its audit to post publicly, so post `short.mp4` and
+`final.mp4` by hand with the captions from the Release (turn on the AI-generated content label).
 
 ## Run locally
 ```bash

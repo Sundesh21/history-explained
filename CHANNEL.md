@@ -59,7 +59,9 @@ Every episode defines `"short"` in metadata.json. The short is cut from the epis
 - 30–60 seconds. Hook first (the dramatic moment), then the reveal, then one satisfying payoff.
 - `parts`: scenes in order; trim with `"from"` / `"until"` phrases taken from that scene's narration.
 - `overlay`: 3–6 big words shown above the video for the whole short (the hook as a statement).
-- `outro`: 1–2 sentences that open a new question and send people to the full video on YouTube.
+- `outro`: 1–2 sentences that close the story and end with a follow prompt
+  ("Follow for more hidden history behind your tech."). Never send viewers to another platform:
+  the same short is posted on YouTube, TikTok and Instagram, and the full episode is too.
 - `title`: the Shorts title, under 60 characters, the curious fact.
 
 ## Hashtags

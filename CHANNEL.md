@@ -7,12 +7,24 @@ Every video must follow this. Claude reads it before writing a new episode.
 ## The format
 **History that explains how things work.** Each video tells the true story behind a technology or
 idea, and the explanation of how it works comes *inside* the story, not as a lecture.
-Length: 3–4 minutes (9–12 scenes, about 450–600 words of narration). English narration, voice `en-US-AndrewNeural`, rate `+4%`.
+Two versions of every episode, built from the same scenes:
+- **YouTube episode:** 6–8 minutes, 16:9, 4K. 18–26 scenes, about 950–1250 words of narration.
+- **Vertical version** (TikTok, Instagram Reels, YouTube Shorts, the same file on all three):
+  every scene marked `"core": true` in script.json, in order. **Core narration must total
+  370–430 words** (about 2:30–2:50) so it stays under YouTube Shorts' 3:00 limit. English narration, voice `en-US-AndrewNeural`, rate `+4%`.
 
 ## The hook (first 15 seconds)
 1. Open on the most dramatic *real* moment: a date, a place, a person, something going wrong.
 2. Withhold the meaning. The reveal comes in scene 2.
 3. Scene 2 ends by sending us back in time ("to understand why, we have to go back…").
+
+## Core vs deep-dive scenes
+Write the core scenes first: read in order on their own, they must tell the COMPLETE story
+(hook → reveal → problem → breakthrough → payoff), with no reference to anything only a deep-dive
+scene says. Then add deep-dive scenes between them for YouTube: more context, people, numbers,
+a second twist, how it works in more detail. A deep-dive scene must never be needed to understand
+a core scene. The last core scene ends the story cleanly (no "next time" teaser in core scenes;
+put the teaser in a final non-core scene).
 
 ## Story shape
 Hook → reveal → the world before → the problem → people trying → failure or twist →
@@ -54,15 +66,14 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 - Description: 2-sentence summary, `{chapters}` placeholder, sources, and the line
   "Narration uses an AI voice. Script researched and reviewed by the channel creator."
 
-## Vertical short (TikTok, Instagram Reels, YouTube Shorts)
-Every episode defines `"short"` in metadata.json. The short is cut from the episode's own scenes:
-- 30–60 seconds. Hook first (the dramatic moment), then the reveal, then one satisfying payoff.
-- `parts`: scenes in order; trim with `"from"` / `"until"` phrases taken from that scene's narration.
-- `overlay`: 3–6 big words shown above the video for the whole short (the hook as a statement).
-- `outro`: 1–2 sentences that close the story and end with a follow prompt
-  ("Follow for more hidden history behind your tech."). Never send viewers to another platform:
-  the same short is posted on YouTube, TikTok and Instagram, and the full episode is too.
+## Vertical version (TikTok, Instagram Reels, YouTube Shorts)
+Built automatically from the core scenes (cropped to 9:16 with a title band and big captions,
+ending on a "Follow for more" card). Keep important content within x = -6 … 6.
+metadata.json `"short"`:
 - `title`: the Shorts title, under 60 characters, the curious fact.
+- `overlay`: 3–6 big words shown above the video (the hook as a statement).
+- Optional `parts` (override which scenes / trims) and `outro` (one closing line); usually leave both out.
+Never send viewers to another platform: the same video is posted on YouTube, TikTok and Instagram.
 
 ## Hashtags
 `channel.json` supplies the brand and niche tags. Each episode adds 1–2 topic tags in

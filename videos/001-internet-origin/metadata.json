@@ -31,21 +31,6 @@
   ],
   "short": {
     "title": "The internet's first message crashed after 2 letters",
-    "overlay": "The internet's first message crashed",
-    "parts": [
-      {
-        "scene": "Hook"
-      },
-      {
-        "scene": "Reveal",
-        "until": "internet"
-      },
-      {
-        "scene": "Ending",
-        "from": "As for",
-        "until": "LOGIN"
-      }
-    ],
-    "outro": "And that is how the internet said its first word. Follow for more hidden history behind your tech."
+    "overlay": "The internet's first message crashed"
   }
 }

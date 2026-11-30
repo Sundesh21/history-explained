@@ -1,7 +1,7 @@
 """Platform captions + hashtags, built from channel.json and an episode's metadata.json.
 
-Every platform gets both versions: the full episode and the vertical short. No caption sends
-viewers to another platform; each post stands on its own.
+The vertical video (same on TikTok, Instagram, YouTube Shorts) and the long YouTube episode.
+No caption sends viewers to another platform; each post stands on its own.
 """
 import json
 import os
@@ -37,16 +37,13 @@ def captions(meta, description):
     tt_tags = _uniq([brand] + niche[:2] + plat.get("tiktok", []) + topic[:1])[:5]
     ig_tags = _uniq([brand] + niche + topic[:2] + plat.get("instagram", []))[:5]
 
+    vertical_title = short.get("title") or meta["title"]
     return {
         "youtube": {"title": meta["title"],
                     "description": description.rstrip() + "\n\n" + " ".join(yt_tags),
                     "tags": meta.get("tags", [])},
-        "youtube_shorts": {"title": (short.get("title") or meta["title"])[:90],
-                           "description": f"{hook}\n\n" + " ".join(shorts_tags)},
-        "tiktok_short": f"{hook} " + " ".join(tt_tags),
-        "tiktok_full": f"{meta['title']}. {summary} " + " ".join(tt_tags),
-        "instagram_short": f"{hook}\n\n" + " ".join(ig_tags),
-        "instagram_full": f"{meta['title']}\n\n{summary}\n\n" + " ".join(ig_tags),
-        # used by the Instagram auto-poster (posts the short)
-        "instagram": f"{hook}\n\n" + " ".join(ig_tags),
+        "youtube_shorts": {"title": vertical_title[:90],
+                           "description": f"{summary}\n\n" + " ".join(shorts_tags)},
+        "tiktok": f"{vertical_title}. {summary} " + " ".join(tt_tags),
+        "instagram": f"{vertical_title}\n\n{summary}\n\n" + " ".join(ig_tags),
     }

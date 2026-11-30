@@ -1,12 +1,14 @@
-"""Vertical 9:16 short (TikTok / Reels / Shorts) cut from an episode's rendered scenes.
+"""Vertical 9:16 version (TikTok / Instagram Reels / YouTube Shorts), cut from the episode's scenes.
+
+The same vertical video goes to all three platforms, so it must stay under 3:00 (YouTube Shorts limit).
+By default it uses every scene marked "core": true in script.json, in order. Episodes are written so
+the core scenes alone tell the complete story (~2:30-2:50); the other scenes add depth on YouTube only.
 
 metadata.json -> "short": {
-    "title": "YouTube Shorts title",
+    "title": "Shorts title",
     "overlay": "BIG WORDS SHOWN ABOVE THE VIDEO",
-    "parts": [{"scene": "Hook"},
-              {"scene": "Reveal", "until": "internet"},          # stop after this phrase
-              {"scene": "Ending", "from": "As for", "until": "LOGIN"}],
-    "outro": "Narration over the closing card (send people to the full video)."
+    "parts": [...]   # optional override: [{"scene": "Hook"}, {"scene": "X", "from": "...", "until": "..."}]
+    "outro": "..."   # optional closing line over the follow card
 }
 """
 import json
@@ -155,7 +157,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f.write(head + "\n".join(lines) + "\n")
 
 
-def build_short(meta, channel, segments, timings, out_dir, voice, rate, final_enc=None, tmp_enc=None):
+def build_short(meta, channel, segments, timings, out_dir, voice, rate, final_enc=None, tmp_enc=None,
+                core_scenes=None):
     """segments: {scene_id: (segment_mp4, length)}; timings: tts timings (word starts relative to segment)."""
     from pipeline.tts import synthesize
     final_enc = final_enc or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
@@ -165,7 +168,10 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate, final_en
     os.makedirs(work, exist_ok=True)
 
     cut_files, words, t0 = [], [], 0.0
-    for n, part in enumerate(spec["parts"]):
+    parts = spec.get("parts") or [{"scene": sid} for sid in (core_scenes or [])]
+    if not parts:
+        raise ValueError("short: no parts and no scenes marked core in script.json")
+    for n, part in enumerate(parts):
         sid = part["scene"]
         seg, length = segments[sid]
         ws = timings[sid]["words"]
@@ -228,6 +234,6 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate, final_en
         f"{labels}concat=n={len(pieces)}:v=1:a=1[cv][a];[cv]ass={ass}:fontsdir={FONTS}[v]",
         "-map", "[v]", "-map", "[a]", *final_enc,
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final)
-    if total > 90:
-        print(f"WARNING: short is {total:.0f}s (keep it under 90s for Shorts/Reels/TikTok)")
+    if total > 179:
+        print(f"WARNING: vertical video is {total:.0f}s - over YouTube Shorts' 3:00 limit; trim core scenes")
     return final, total

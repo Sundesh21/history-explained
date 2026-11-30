@@ -188,7 +188,8 @@ def build(video_dir, quality="final", only=None):
         _, short_len = build_short(meta, channel,
                                    {s["id"]: (seg, ln) for s, seg, ln in zip(scenes, segs, lengths)},
                                    timings, out, script.get("voice", "en-US-AndrewNeural"), script.get("rate", "+0%"),
-                                   final_enc=ENC_FINAL[quality], tmp_enc=ENC_TMP)
+                                   final_enc=ENC_FINAL[quality], tmp_enc=ENC_TMP,
+                                   core_scenes=[s["id"] for s in scenes if s.get("core")])
 
     chapters = []
     for s, off in zip(scenes, offsets):

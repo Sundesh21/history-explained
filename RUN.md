@@ -7,7 +7,8 @@ Read `CHANNEL.md` first, then follow these steps exactly.
 2. **Research.** Use web search. Confirm every date, name and number from at least one
    reliable source. Keep the source list for the description.
 3. **Create the folder** `videos/NNN-short-slug/` (next number after the highest existing one) with:
-   - `script.json`: 9–12 scenes (3–4 minutes total), `{"id": "PascalCaseSceneName", "narration": "..."}`.
+   - `script.json`: 18–26 scenes (6–8 minutes total); mark the scenes that form the
+     complete short story with `"core": true` (core narration 370–430 words, see CHANNEL.md), `{"id": "PascalCaseSceneName", "narration": "..."}`.
    - `scenes.py`: `from pipeline.style import *`, one `TimedScene` subclass per scene id.
      Use `self.cue("words from that scene's narration")` to sync visuals, end every scene with
      `self.finish()`. Reuse helpers from `pipeline/style.py` (title, label, mono, node, terminal,
@@ -23,8 +24,10 @@ Read `CHANNEL.md` first, then follow these steps exactly.
    It must finish with no errors and no `WARNING: cue` lines. Extract a contact sheet
    (`ffmpeg -i build/NNN-slug/final.mp4 -vf "fps=1/6,scale=427:240,tile=4x4" sheet_%02d.png`)
    and look at it: fix overlapping text, empty frames, anything cut off or too small.
-   Also check `build/NNN-slug/short.mp4` (30–60s, the cuts land on whole sentences) with a few
-   frames: `ffmpeg -ss 5 -i build/NNN-slug/short.mp4 -frames:v 1 -vf scale=360:640 s.png`.
+   Also check `build/NNN-slug/short.mp4`: read the core narration in order and make sure it is a
+   complete story, count its words (370–430), and look at a few frames:
+   `ffmpeg -ss 5 -i build/NNN-slug/short.mp4 -frames:v 1 -vf scale=360:640 s.png`.
+   (The preview voice is ~10% slower than the real one, so a preview short of up to ~3:15 is fine.)
    (The preview uses a robotic offline voice; GitHub Actions uses the real voice.)
 5. **Tick the topic** in `topics.md` with the folder name.
 6. **Commit and push to `main`**: `New episode: <title>`. Do not commit `build/`.

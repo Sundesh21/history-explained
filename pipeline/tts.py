@@ -35,6 +35,20 @@ async def _edge(text, voice, rate, out_path):
     return words
 
 
+def _edge_retry(text, voice, rate, path, tries=5):
+    """The free voice service sometimes drops a connection (ConnectionClosedBeforeAudio); wait and retry."""
+    import time
+    for attempt in range(tries):
+        try:
+            return asyncio.run(_edge(text, voice, rate, path))
+        except Exception as e:
+            if attempt == tries - 1:
+                raise
+            wait = 5 * 2 ** attempt
+            print(f"voice service error ({e.__class__.__name__}); retrying in {wait}s")
+            time.sleep(wait)
+
+
 def _espeak(text, out_path, voice="en-US"):
     wav = out_path + ".wav"
     lang = "hi" if voice.startswith("hi-") else "en-us"
@@ -64,7 +78,7 @@ def synthesize(scenes, voice, rate, out_dir, engine=None):
         words = None
         if engine in ("edge", "auto") and used != "espeak":
             try:
-                words = asyncio.run(_edge(text, voice, rate, path))
+                words = _edge_retry(text, voice, rate, path, tries=5 if engine == "edge" else 1)
                 used = "edge"
             except Exception as e:
                 if engine == "edge":

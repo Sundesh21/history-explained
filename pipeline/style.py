@@ -10,6 +10,7 @@ reserved for burned-in captions.
 import json
 import os
 import re
+import unicodedata
 
 from manim import *  # noqa: F401,F403
 
@@ -24,8 +25,12 @@ BLUE_C = "#4CA3FF"
 GREEN_C = "#3DD68C"
 PURPLE_C = "#A78BFA"
 
-TITLE_FONT = "Anton"
-BODY_FONT = "Fira Sans"
+# Language of the episode (set by pipeline.build from script.json "language").
+LANG = os.environ.get("VIDEO_LANG", "en")
+if LANG == "hi":  # Devanagari: Khand (condensed display, like Anton) + Hind (body, like Fira Sans)
+    TITLE_FONT, TITLE_WEIGHT, BODY_FONT = "Khand", "BOLD", "Hind"
+else:
+    TITLE_FONT, TITLE_WEIGHT, BODY_FONT = "Anton", "NORMAL", "Fira Sans"
 MONO_FONT = "DejaVu Sans Mono"
 
 SAFE_TOP = 3.6
@@ -33,7 +38,10 @@ SAFE_BOTTOM = -2.6
 
 
 def _norm(word):
-    return re.sub(r"[^a-z0-9]", "", word.lower())
+    """Lower-case letters, digits and vowel signs only (works for Latin and Devanagari).
+    NFKD + dropping the nukta makes "ज़" and "ज़" (two Unicode spellings) match."""
+    s = unicodedata.normalize("NFKD", word.lower())
+    return "".join(c for c in s if unicodedata.category(c)[0] in "LNM" and c not in "\u093c\u0301")
 
 
 class TimedScene(Scene):
@@ -77,7 +85,7 @@ class TimedScene(Scene):
 
 # ---------- building blocks ----------
 def title(text, size=96, color=INK):
-    return Text(text, font=TITLE_FONT, font_size=size, color=color)
+    return Text(text, font=TITLE_FONT, font_size=size, color=color, weight=TITLE_WEIGHT)
 
 
 def label(text, size=32, color=INK, weight=NORMAL):

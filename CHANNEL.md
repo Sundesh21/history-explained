@@ -8,10 +8,14 @@ Every video must follow this. Claude reads it before writing a new episode.
 **History that explains how things work.** Each video tells the true story behind a technology or
 idea, and the explanation of how it works comes *inside* the story, not as a lecture.
 Two versions of every episode, built from the same scenes:
-- **YouTube episode:** 6–8 minutes, 16:9, 4K. 18–26 scenes, about 950–1250 words of narration.
+**Language: Hindi.** Narration, captions, on-screen text, titles, descriptions and the thumbnail are all in Hindi
+(Devanagari). script.json has `"language": "hi"` and `"voice": "hi-IN-MadhurNeural"`; metadata.json has
+`"language": "hi"`. (Episode 001 is the old English format; don't copy its language, only its structure.)
+- **YouTube episode:** 6–8 minutes, 16:9, 4K. 18–26 scenes, about 1150–1350 Hindi words of narration.
 - **Vertical version** (TikTok, Instagram Reels, YouTube Shorts, the same file on all three):
   every scene marked `"core": true` in script.json, in order. **Core narration must total
-  370–430 words** (about 2:30–2:50) so it stays under YouTube Shorts' 3:00 limit. English narration, voice `en-US-AndrewNeural`, rate `+4%`.
+  430–470 Hindi words** (about 2:30–2:50) so it stays under YouTube Shorts' 3:00 limit. Hindi narration, voice `hi-IN-MadhurNeural`, rate `+4%`.
+  (Hindi uses more words than English for the same time; trust the measured length from the GitHub build over the word count.)
 
 ## The hook (first 15 seconds)
 1. Open on the most dramatic *real* moment: a date, a place, a person, something going wrong.
@@ -39,13 +43,20 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 - Avoid politics, religion, war glorification, and tragedies told for shock.
 
 ## Writing for the voice
-- Short sentences. Write numbers as words except years ("ninety-six minutes", "1957").
-- Spell abbreviations the way they should be spoken ("TCP slash IP").
+- Natural spoken Hindi, the way a good Hindi YouTube explainer talks: short sentences, common words
+  (use everyday loanwords like कंप्यूटर, इंटरनेट, डेटा, पेटेंट rather than rare Sanskrit coinages). Use "आप" for the
+  viewer and respectful plural (वे/उन्होंने) for people in the story.
+- Write every number, including years, as Hindi words so the voice reads it correctly
+  ("उन्नीस सौ अठहत्तर", "दो हज़ार बारह", "चार सौ तीस मिलियन डॉलर"). On screen, years and figures can be digits.
+- Write abbreviations and English terms in Devanagari the way they are spoken ("सीएसआईआरओ", "वाई-फ़ाई",
+  "टी सी पी स्लैश आई पी", "एट ओ टू डॉट इलेवन ए").
+- Sentences end with "।". cue() phrases must be Hindi words copied exactly from that scene's narration, in order.
 - One idea per scene; each scene 12–30 seconds of narration.
 
 ## Visual style (pipeline/style.py)
 - Dark navy background, cream text, amber accent; red = danger/failure, green = success.
-- Titles in Anton, body in Fira Sans, code/terminal text in DejaVu Sans Mono.
+- Titles in Khand Bold, body in Hind (both Devanagari; set automatically when script.json says `"language": "hi"`),
+  code/terminal text in DejaVu Sans Mono. Hindi labels are wider than English: keep them short.
 - Flat shapes, diagrams, maps, nodes, timelines. No copyrighted images, logos, characters or film clips.
 - Keep everything above y = -2.6 (captions live at the bottom).
 - Keep important content within x = -6 … 6: the vertical short crops the sides.
@@ -55,7 +66,7 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 ## Title + thumbnail (they work as a pair)
 - Every episode has a `Thumbnail(Scene)` class in scenes.py: a designed 1280x720 image,
   not a video frame. ONE focal object (big, slightly tilted, high contrast) on one side,
-  max 3–4 huge words in Anton on the other, plus an optional small amber pill (year/place).
+  max 3–4 huge Hindi words (Khand Bold) on the other, plus an optional small amber pill (year/place).
   Must read clearly at phone size (about 1/8 scale). No small text.
 - The title and thumbnail must NOT repeat each other. Thumbnail = the emotional moment
   ("IT CRASHED"); title = the curious fact that makes you need the story
@@ -63,8 +74,11 @@ Open a new question every 30–60 seconds ("But there was a problem nobody saw c
 - Title: under 60 characters, specific, true, no clickbait lies, no ALL CAPS.
 
 ## Metadata
-- Description: 2-sentence summary, `{chapters}` placeholder, sources, and the line
-  "Narration uses an AI voice. Script researched and reviewed by the channel creator."
+- Everything in Hindi: title (under 60 characters), description, chapters, short title/overlay, most tags
+  (a few English tags help search). Hashtags: one English topic tag + one Hindi one (e.g. `["#wifi", "#वाईफाई"]`).
+- Description: 2-sentence Hindi summary, `{chapters}` placeholder, "स्रोत (Sources)" with the sources
+  (titles can stay in their original language), and the line
+  "नैरेशन AI आवाज़ में है। स्क्रिप्ट की रिसर्च और जाँच चैनल के निर्माता ने की है।"
 
 ## Vertical version (TikTok, Instagram Reels, YouTube Shorts)
 Built automatically from the core scenes (cropped to 9:16 with a title band and big captions,

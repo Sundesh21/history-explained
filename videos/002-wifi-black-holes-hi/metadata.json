@@ -1,0 +1,39 @@
+{
+  "title": "ब्लैक होल की वो खोज, जिसने वाई-फ़ाई को तेज़ बनाया",
+  "description": "1978 में रेडियो इंजीनियर जॉन ओ'सुलिवन ने आसमान में फटते हुए छोटे ब्लैक होल ढूँढे, और उन्हें कुछ नहीं मिला। लेकिन उस खोज का गणित, फ़ास्ट फ़ूरिये ट्रांसफ़ॉर्म, 1990 के दशक में CSIRO की उस तरकीब की चाबी बना, जिसने कमरे के अंदर वायरलेस को तेज़ बनाया, और जो आज अरबों वाई-फ़ाई डिवाइसों में है।\n\nइस वीडियो में: स्टीफ़न हॉकिंग की 1974 की भविष्यवाणी, फटते ब्लैक होल की रेडियो खोज, फ़ूरिये ट्रांसफ़ॉर्म चिप, कमरे के अंदर गूँज की समस्या, डेटा को कई फ़्रीक्वेंसियों में बाँटना (OFDM), CSIRO का वायरलेस LAN पेटेंट और अदालती लड़ाइयाँ, और ये मिथक कि वाई-फ़ाई अकेले ऑस्ट्रेलिया ने बनाया।\n\n{chapters}\n\nस्रोत (Sources)\n- J. D. O'Sullivan, R. D. Ekers & P. A. Shaver, \"Limits on cosmic radio bursts with microsecond time scales\", Nature 276, 590–591 (1978)\n- S. W. Hawking, \"Black hole explosions?\", Nature 248, 30–31 (1974)\n- John O'Sullivan, talk slides, CSIRO Australia Telescope National Facility (2023): atnf.csiro.au/research/colearnia/public/20230622_JohnOSullivan.pdf\n- CSIRO, \"Wireless LAN\" and \"The story of WiFi\" (csiro.au)\n- National Museum of Australia, \"Defining Moments: Wi-Fi\" (nma.gov.au)\n- US Patent 5,487,069, \"Wireless LAN\" (granted 23 January 1996)\n- Patentology, \"The story behind CSIRO's Wi-Fi patent\" (2012)\n- Science in Public, \"How astronomy freed the computer from its chains\" (2010)\n- IEEE 802.11 standards history (802.11-1997, 802.11a-1999)\n\nनैरेशन AI आवाज़ में है। स्क्रिप्ट की रिसर्च और जाँच चैनल के निर्माता ने की है।",
+  "tags": [
+    "वाई-फ़ाई का इतिहास",
+    "वाई-फ़ाई किसने बनाया",
+    "ब्लैक होल",
+    "स्टीफ़न हॉकिंग",
+    "फ़ूरिये ट्रांसफ़ॉर्म",
+    "टेक इतिहास हिंदी",
+    "history of wifi",
+    "CSIRO",
+    "John O'Sullivan",
+    "OFDM",
+    "how wifi works"
+  ],
+  "category_id": "27",
+  "language": "hi",
+  "chapters": {
+    "Hook": "ब्लैक होल की खोज",
+    "Hawking": "हॉकिंग की भविष्यवाणी",
+    "Fourier": "फ़ूरिये ट्रांसफ़ॉर्म",
+    "Cables": "बिना केबल का सपना",
+    "Echoes": "गूँज की समस्या",
+    "Split": "हल",
+    "Patent": "पेटेंट",
+    "Court": "अदालती लड़ाई",
+    "Twist": "क्या ऑस्ट्रेलिया ने वाई-फ़ाई बनाया?",
+    "Today": "आपका राउटर ये कैसे करता है"
+  },
+  "hashtags": [
+    "#wifi",
+    "#वाईफाई"
+  ],
+  "short": {
+    "title": "ब्लैक होल की नाकाम खोज और तेज़ वाई-फ़ाई का राज़",
+    "overlay": "ब्लैक होल की खोज और वाई-फ़ाई का राज़"
+  }
+}

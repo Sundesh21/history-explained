@@ -35,9 +35,10 @@ async def _edge(text, voice, rate, out_path):
     return words
 
 
-def _espeak(text, out_path):
+def _espeak(text, out_path, voice="en-US"):
     wav = out_path + ".wav"
-    subprocess.run(["espeak-ng", "-v", "en-us", "-s", "165", "-w", wav, text], check=True)
+    lang = "hi" if voice.startswith("hi-") else "en-us"
+    subprocess.run(["espeak-ng", "-v", lang, "-s", "165", "-w", wav, text], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, out_path], check=True)
     os.remove(wav)
     return None  # word times estimated below
@@ -71,7 +72,7 @@ def synthesize(scenes, voice, rate, out_dir, engine=None):
                 print(f"WARNING: edge-tts unavailable ({e.__class__.__name__}); using espeak preview voice")
                 used = "espeak"
         if used != "edge":
-            _espeak(text, path)
+            _espeak(text, path, voice)
             used = "espeak"
         dur = audio_duration(path)
         if not words:

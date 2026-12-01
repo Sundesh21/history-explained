@@ -4,7 +4,7 @@ Claude takes the first unchecked topic, makes the episode, and ticks it with the
 Add, remove or reorder freely.
 
 - [x] How a crash created the internet (ARPANET, packets, TCP/IP) → videos/001-internet-origin
-- [x] Astronomers, exploding black holes and the invention of Wi-Fi (CSIRO) → videos/002-wifi-black-holes
+- [x] Astronomers, exploding black holes and the invention of Wi-Fi (CSIRO) → videos/002-wifi-black-holes-hi (Hindi; English version: release 002-wifi-black-holes)
 - [ ] Why the keyboard is QWERTY
 - [ ] The Ariane 5 rocket destroyed by one line of code
 - [ ] How Enigma was broken (Polish codebreakers first, then Bletchley Park)

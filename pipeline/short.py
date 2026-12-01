@@ -15,6 +15,7 @@ import json
 import os
 import re
 import subprocess
+import unicodedata
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -31,7 +32,19 @@ CAPTION_Y = VID_Y + VID_H + 70
 
 
 def _norm(w):
-    return re.sub(r"[^a-z0-9]", "", w.lower())
+    s = unicodedata.normalize("NFKD", w.lower())
+    return "".join(c for c in s if unicodedata.category(c)[0] in "LNM" and c not in "\u093c\u0301")
+
+
+# Fonts and fixed texts per language (set from metadata.json "language" in build_short).
+LANGS = {
+    "en": {"title": "Anton-Regular.ttf", "bold": "FiraSans-Bold.ttf", "semi": "FiraSans-SemiBold.ttf",
+           "caption": "Fira Sans", "follow": "FOLLOW FOR MORE", "lh": 1.08},
+    "hi": {"title": "Khand-Bold.ttf", "bold": "Hind-Bold.ttf", "semi": "Hind-SemiBold.ttf",
+           "caption": "Hind", "follow": "और कहानियों के लिए फ़ॉलो करें", "lh": 1.3},
+}
+L = dict(LANGS["en"], code="en")
+BREAKS = ".,?!:;\u0964"  # \u0964 = Devanagari danda
 
 
 def _ff(*args):
@@ -59,7 +72,11 @@ def find_phrase(words, phrase, start=0):
 
 
 def _font(name, size):
-    return ImageFont.truetype(os.path.join(FONTS, name), size)
+    name = L.get(name, name)
+    try:  # Raqm shapes Devanagari (conjuncts, vowel signs) correctly
+        return ImageFont.truetype(os.path.join(FONTS, name), size, layout_engine=ImageFont.Layout.RAQM)
+    except Exception:
+        return ImageFont.truetype(os.path.join(FONTS, name), size)
 
 
 def _wrap(draw, text, font, max_w):
@@ -84,22 +101,22 @@ def _centered(draw, y, text, font, fill, shadow=True):
 def make_overlay(text, channel, path):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    pill_f = _font("FiraSans-Bold.ttf", 34)
+    pill_f = _font("bold", 34)
     label = channel["name"].upper()
     tw = d.textlength(label, font=pill_f)
     d.rounded_rectangle(((W - tw) / 2 - 24, 120, (W + tw) / 2 + 24, 176), radius=28, fill=ACCENT)
     d.text(((W - tw) / 2, 126), label, font=pill_f, fill=BG)
     size = 112
     while size > 60:
-        f = _font("Anton-Regular.ttf", size)
+        f = _font("title", size)
         lines = _wrap(d, text.upper(), f, 960)
-        if len(lines) * size * 1.08 <= VID_Y - 240:
+        if len(lines) * size * L["lh"] <= VID_Y - 240:
             break
         size -= 6
-    y = 210 + (VID_Y - 230 - len(lines) * size * 1.08) / 2
+    y = 210 + (VID_Y - 230 - len(lines) * size * L["lh"]) / 2
     for i, line in enumerate(lines):
         _centered(d, y, line, f, ACCENT if i == len(lines) - 1 else INK)
-        y += size * 1.08
+        y += size * L["lh"]
     img.save(path)
 
 
@@ -114,10 +131,10 @@ def make_outro_card(thumb, channel, path):
         mask = Image.new("L", (size, size), 0)
         ImageDraw.Draw(mask).ellipse((0, 0, size, size), fill=255)
         img.paste(l, ((W - size) // 2, 230), mask)
-    _centered(d, 820, "FOLLOW FOR MORE", _font("Anton-Regular.ttf", 112), INK)
-    _centered(d, 960, channel["name"].upper(), _font("Anton-Regular.ttf", 150), ACCENT)
-    _centered(d, 1150, channel.get("tagline", "Hidden history behind everyday tech"),
-              _font("FiraSans-SemiBold.ttf", 44), MUTED, shadow=False)
+    _centered(d, 820, L["follow"], _font("title", 112 if len(L["follow"]) < 20 else 88), INK)
+    _centered(d, 960, channel["name"].upper(), _font("title", 150), ACCENT)
+    _centered(d, 1150, channel.get("tagline_" + L["code"], channel.get("tagline", "")),
+              _font("semi", 44), MUTED, shadow=False)
     img.save(path)
 
 
@@ -139,7 +156,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Fira Sans,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,0,8,60,60,{CAPTION_Y},1
+Style: Cap,{L["caption"]},74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,0,8,60,60,{CAPTION_Y},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -148,7 +165,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for i, (w, t) in enumerate(words):
         chunk.append((w, t))
         last = i == len(words) - 1
-        if len(chunk) >= max_words or w[-1] in ".,?!:;" or last:
+        if len(chunk) >= max_words or w[-1] in BREAKS or last:
             end = words[i + 1][1] if not last else total
             text = " ".join(x for x, _ in chunk).replace("{", "").replace("}", "")
             lines.append(f"Dialogue: 0,{_ass_time(chunk[0][1])},{_ass_time(end)},Cap,,0,0,0,,{text}")
@@ -163,6 +180,9 @@ def build_short(meta, channel, segments, timings, out_dir, voice, rate, final_en
     from pipeline.tts import synthesize
     final_enc = final_enc or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
     tmp_enc = tmp_enc or ["-c:v", "libx264", "-preset", "veryfast", "-crf", "12"]
+    lang = meta.get("language", "en")
+    L.clear()
+    L.update(LANGS.get(lang, LANGS["en"]), code=lang)
     spec = meta["short"]
     work = os.path.join(out_dir, "short")
     os.makedirs(work, exist_ok=True)

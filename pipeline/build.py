@@ -36,8 +36,15 @@ def ff(*args):
     run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *args])
 
 
+def video_lang(video_dir):
+    try:
+        return json.load(open(os.path.join(video_dir, "script.json"))).get("language", "en")
+    except (OSError, ValueError):
+        return "en"
+
+
 def render_scene(video_dir, scene_id, media_dir, res, fps, timings_path):
-    env = dict(os.environ, TIMINGS_JSON=timings_path, PYTHONPATH=ROOT)
+    env = dict(os.environ, TIMINGS_JSON=timings_path, PYTHONPATH=ROOT, VIDEO_LANG=video_lang(video_dir))
     proc = subprocess.run([sys.executable, "-m", "manim", "render", "--disable_caching", "--progress_bar", "none",
                            "-r", res, "--fps", str(fps), "--media_dir", media_dir, "-o", scene_id,
                            os.path.join(video_dir, "scenes.py"), scene_id], env=env, cwd=ROOT,
@@ -56,7 +63,7 @@ def render_scene(video_dir, scene_id, media_dir, res, fps, timings_path):
 
 def render_still(video_dir, media_dir, out_png):
     """Render the episode's Thumbnail scene as a 1280x720 PNG."""
-    env = dict(os.environ, PYTHONPATH=ROOT)
+    env = dict(os.environ, PYTHONPATH=ROOT, VIDEO_LANG=video_lang(video_dir))
     run([sys.executable, "-m", "manim", "render", "-s", "--disable_caching", "--progress_bar", "none",
          "-r", "1280,720", "--media_dir", media_dir, "-o", "Thumbnail",
          os.path.join(video_dir, "scenes.py"), "Thumbnail"], env=env, cwd=ROOT, stdout=subprocess.DEVNULL)
@@ -94,7 +101,7 @@ def write_captions(scene_ids, timings, offsets, lengths, path, max_words=6):
         for i, (w, t) in enumerate(words):
             chunk.append((w, t))
             last = i == len(words) - 1
-            if len(chunk) >= max_words or w[-1] in ".,?!:;" or last:
+            if len(chunk) >= max_words or w[-1] in ".,?!:;\u0964" or last:
                 start = off + chunk[0][1]
                 end = off + (words[i + 1][1] if not last else min(timings[sid]["duration"], length))
                 cues.append((start, end, " ".join(x for x, _ in chunk)))
@@ -154,7 +161,8 @@ def build(video_dir, quality="final", only=None):
 
     total = sum(lengths)
     fonts = os.path.join(ROOT, "assets", "fonts")
-    style = ("FontName=Fira Sans,Bold=1,FontSize=13,PrimaryColour=&H00FFFFFF,"
+    cap_font = "Hind" if script.get("language") == "hi" else "Fira Sans"
+    style = (f"FontName={cap_font},Bold=1,FontSize=13,PrimaryColour=&H00FFFFFF,"
              "OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,MarginV=16")
     vf = f"subtitles={srt}:fontsdir={fonts}:force_style='{style}'"
     final = os.path.join(out, "final.mp4")
@@ -199,7 +207,8 @@ def build(video_dir, quality="final", only=None):
             chapters.append(f"{m}:{sec:02d} {name}")
     if chapters:
         chapters[0] = "0:00" + chapters[0][chapters[0].index(" "):]
-    description = meta["description"].replace("{chapters}", "Chapters\n" + "\n".join(chapters) if chapters else "")
+    heading = "अध्याय" if script.get("language") == "hi" else "Chapters"
+    description = meta["description"].replace("{chapters}", heading + "\n" + "\n".join(chapters) if chapters else "")
     with open(os.path.join(out, "build.json"), "w") as f:
         json.dump({"voice_engine": engine, "duration": total, "quality": quality,
                    "short_duration": short_len, "description": description}, f, indent=1)

@@ -11,11 +11,12 @@ Two versions of every episode, built from the same scenes:
 **Language: Hindi.** Narration, captions, on-screen text, titles, descriptions and the thumbnail are all in Hindi
 (Devanagari). script.json has `"language": "hi"` and `"voice": "hi-IN-MadhurNeural"`; metadata.json has
 `"language": "hi"`. (Episode 001 is the old English format; don't copy its language, only its structure.)
-- **YouTube episode:** 6–8 minutes, 16:9, 4K. 18–26 scenes, about 1150–1350 Hindi words of narration.
+- **YouTube episode:** 6–8 minutes, 16:9, 4K. 18–26 scenes, about 1000–1150 Hindi words of narration.
 - **Vertical version** (TikTok, Instagram Reels, YouTube Shorts, the same file on all three):
   every scene marked `"core": true` in script.json, in order. **Core narration must total
-  430–470 Hindi words** (about 2:30–2:50) so it stays under YouTube Shorts' 3:00 limit. Hindi narration, voice `hi-IN-MadhurNeural`, rate `+4%`.
-  (Hindi uses more words than English for the same time; trust the measured length from the GitHub build over the word count.)
+  360–385 Hindi words** (about 2:40–2:50) so it stays under YouTube Shorts' 3:00 limit. Hindi narration, voice `hi-IN-MadhurNeural`, rate `+12%`.
+  The real Hindi voice is SLOWER than the espeak preview voice: a preview vertical video of 2:30 becomes about 2:50 on GitHub.
+  Trust the measured length from the GitHub build over the word count.
 
 ## The hook (first 15 seconds)
 1. Open on the most dramatic *real* moment: a date, a place, a person, something going wrong.

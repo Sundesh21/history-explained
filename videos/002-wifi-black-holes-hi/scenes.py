@@ -229,7 +229,7 @@ class Hawking(TimedScene):
         lens = VGroup(Circle(radius=0.55, color=INK, stroke_width=5),
                       Line(ORIGIN, DR * 0.5, color=INK, stroke_width=7).shift(DR * 0.42))
         lens.move_to(noise.get_left() + RIGHT * 0.6 + UP * 0.1)
-        hunt = label("रेडियो शोर के पहाड़", 30, INK).next_to(noise, UP, buff=0.6)
+        hunt = label("रेडियो शोर के ढेर", 30, INK).next_to(noise, UP, buff=0.6)
         self.play(FadeIn(lens), FadeIn(hunt))
         self.play(lens.animate.shift(RIGHT * 8.2), run_time=2.4, rate_func=there_and_back)
         self.finish()
@@ -332,7 +332,7 @@ class Fourier(TimedScene):
         self.cue("फ़ास्ट फ़ूरिये")
         self.play(FadeIn(head, shift=DOWN * 0.2))
 
-        self.cue("उलझा")
+        self.cue("उलझे")
         mess = messy_wave(3.8).move_to(LEFT * 3.8 + DOWN * 0.3)
         mt = label("उलझा हुआ सिग्नल", 26, MUTED).next_to(mess, DOWN, buff=0.5)
         self.play(Create(mess), FadeIn(mt), run_time=1.0)
@@ -457,7 +457,7 @@ class Cables(TimedScene):
         self.play(LaggedStart(*[Create(a) for a in arcs], lag_ratio=0.2))
 
         self.cue("रफ़्तार")
-        goal = label("…केबल जितना तेज़", 40, ACCENT, BOLD).move_to(RIGHT * 2.2 + UP * 0.9)
+        goal = label("…केबल जितनी रफ़्तार", 40, ACCENT, BOLD).move_to(RIGHT * 2.2 + UP * 0.9)
         self.play(FadeIn(goal, shift=UP * 0.2))
         self.finish()
 
@@ -657,7 +657,7 @@ class SameMath(TimedScene):
     def construct(self):
         c = chip("FFT", 1.8).move_to(UP * 0.6)
         self.play(FadeIn(c, scale=0.6))
-        self.cue("फ़्रीक्वेंसियों")
+        self.cue("इन्हें")
         data = VGroup(*[Square(0.28, stroke_width=0, fill_color=ACCENT, fill_opacity=1) for _ in range(8)])
         data.arrange(RIGHT, buff=0.06).move_to(LEFT * 4.3 + UP * 0.6)
         lines = VGroup(*[wave(2 + i, 0.08, 3.0, [BLUE_C, GREEN_C, PURPLE_C, ACCENT][i % 4], 3)

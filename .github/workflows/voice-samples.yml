@@ -2,6 +2,10 @@ name: Voice samples
 
 on:
   workflow_dispatch:
+    inputs:
+      samples:
+        description: "english (all English voices) or hindi (Hindi passage in hi-IN + multilingual voices)"
+        default: hindi
   push:
     branches: [main]
     paths: ["scripts/voice_samples.py"]
@@ -20,6 +24,8 @@ jobs:
       - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - run: pip install "edge-tts>=7.0"
       - run: python scripts/voice_samples.py voice_samples
+        env:
+          SAMPLES: ${{ inputs.samples || 'hindi' }}
       - name: Publish as a release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -27,5 +33,7 @@ jobs:
           gh release delete voice-samples -y --cleanup-tag 2>/dev/null || true
           rm -f voice_samples/_gap.mp3
           (cd voice_samples && zip -q ../each-voice.zip [!A_]*.mp3)
+          notes="Same line in every voice. Start with the ALL_* files."
+          [ -f voice_samples/ORDER.txt ] && notes="$notes"$'\n\nOrder in ALL_hindi.mp3:\n'"$(cat voice_samples/ORDER.txt)"
           gh release create voice-samples voice_samples/ALL_*.mp3 each-voice.zip --title "Voice samples" \
-            --notes "Same opening line in every English voice (+ Nepali, Hindi). Start with the ALL_* files." --prerelease
+            --notes "$notes" --prerelease

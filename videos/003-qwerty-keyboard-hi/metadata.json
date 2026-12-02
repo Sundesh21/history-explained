@@ -1,0 +1,39 @@
+{
+  "title": "आपका कीबोर्ड ABC क्रम में क्यों नहीं है?",
+  "description": "आपके कीबोर्ड पर अक्षर Q-W-E-R-T-Y के अजीब क्रम में क्यों हैं? मशहूर कहानी कहती है कि ये टाइपिस्ट को धीमा करने के लिए बना था, पर सबूत कुछ और बताते हैं: टेलीग्राफ़ ऑपरेटरों की ज़रूरतें, सालों की आज़माइश, और रेमिंगटन की एक सेल्स तरकीब।\n\nइस वीडियो में: 1867 में मिलवॉकी में क्रिस्टोफ़र लैथम शोल्स का टाइप-राइटर, पियानो जैसा पहला कीबोर्ड, टाइपबार फँसने वाला मिथक, क्योटो यूनिवर्सिटी के यासुओका का टेलीग्राफ़ वाला तर्क, 1873 का रेमिंगटन क़रार, 1878 का पेटेंट, 1893 में QWERTY का स्टैंडर्ड बनना, और डवोरक कीबोर्ड पर बहस।\n\n{chapters}\n\nस्रोत (Sources)\n- Koichi Yasuoka & Motoko Yasuoka, \"On the Prehistory of QWERTY\", ZINBUN 42, Kyoto University (2011)\n- Smithsonian Magazine, \"Fact of Fiction? The Legend of the QWERTY Keyboard\" (2013)\n- Library of Congress, Inside Adams blog, \"QWERTY\" (2023)\n- University of Wisconsin–Madison (Wisconsin 101), \"Was QWERTY designed to slow down the typist, or was it a deliberate design for telegraphers?\"\n- Hagley Museum and Library, \"Date: 1878\" (U.S. Patent 207,559)\n- Sholes and Glidden typewriter: Wikipedia (Remington contract of 1 March 1873, market date 1 July 1874, price, sales) and Smithsonian National Museum of American History, Sholes, Glidden & Soule patent model\n- U.S. Patent 79,265 (23 June 1868) and U.S. Patent 207,559 (27 August 1878), C. L. Sholes\n- U.S. Patent 2,040,248 (May 1936), A. Dvorak & W. L. Dealey\n- Paul A. David, \"Clio and the Economics of QWERTY\", American Economic Review (1985)\n- S. J. Liebowitz & S. E. Margolis, \"The Fable of the Keys\", Journal of Law and Economics (1990)\n\nनैरेशन AI आवाज़ में है। स्क्रिप्ट की रिसर्च और जाँच चैनल के निर्माता ने की है।",
+  "tags": [
+    "QWERTY कीबोर्ड",
+    "कीबोर्ड का इतिहास",
+    "टाइपराइटर का इतिहास",
+    "क्यूवर्टी",
+    "टेक इतिहास हिंदी",
+    "मोर्स कोड",
+    "history of qwerty",
+    "why is the keyboard qwerty",
+    "Christopher Latham Sholes",
+    "Dvorak keyboard",
+    "typewriter history"
+  ],
+  "category_id": "27",
+  "language": "hi",
+  "chapters": {
+    "Hook": "1873 का क़रार",
+    "Milwaukee": "शोल्स का टाइप-राइटर",
+    "Myth": "धीमा करने का मिथक",
+    "Telegraph": "टेलीग्राफ़ ऑपरेटर",
+    "TrialError": "सालों की आज़माइश",
+    "Remington": "रेमिंगटन और R",
+    "Market": "बाज़ार में",
+    "Standard": "QWERTY बना स्टैंडर्ड",
+    "Dvorak": "डवोरक की चुनौती",
+    "Computers": "कंप्यूटर से फ़ोन तक"
+  },
+  "hashtags": [
+    "#keyboard",
+    "#कीबोर्ड"
+  ],
+  "short": {
+    "title": "कीबोर्ड पर QWERTY क्यों? मशहूर कहानी ग़लत है",
+    "overlay": "QWERTY धीमा करने के लिए नहीं बना"
+  }
+}

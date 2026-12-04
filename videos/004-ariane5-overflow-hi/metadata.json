@@ -1,0 +1,41 @@
+{
+  "title": "एक संख्या, जिसने यूरोप का नया रॉकेट गिरा दिया",
+  "description": "4 जून 1996 को यूरोप का नया एरियन 5 रॉकेट अपनी पहली उड़ान के 37 सेकंड बाद मुड़ा और नष्ट हो गया। वजह न इंजन थी, न मौसम: एरियन 4 से लिया गया सॉफ़्टवेयर एक ऐसी संख्या को 16 बिट के छोटे डिब्बे में डाल रहा था, जो उसमें समा ही नहीं सकती थी।\n\nइस वीडियो में: इनर्शियल रेफ़रेंस सिस्टम कैसे काम करता है, 64 बिट से 16 बिट का कन्वर्ज़न और ओवरफ़्लो, अलाइनमेंट फ़ंक्शन जिसका उड़ान में कोई काम नहीं था, दोनों सिस्टम का 72 मिलीसेकंड के फ़ासले पर बंद होना, जाक-लुई लियों की जाँच रिपोर्ट, और एरियन 5 की वापसी।\n\n{chapters}\n\nस्रोत (Sources)\n- ARIANE 5 Flight 501 Failure, Report by the Inquiry Board (Chairman Prof. J. L. Lions), Paris, 19 July 1996\n- ESA Press Release N° 20-1996, \"Flight 501 failure - first information\" (6 June 1996)\n- ESA Press Release N° 33-1996, \"Ariane 501 - Presentation of Inquiry Board report\"\n- James Gleick, \"A Bug and a Crash\", The New York Times Magazine (1 December 1996)\n- ESA, \"Ariane 5 bows out in style: dual payloads, perfect delivery\" (5 July 2023)\n- ESA, \"Webb liftoff on Ariane 5 to unlock secrets of the Universe\" (25 December 2021)\n- ESA Science: Cluster mission pages (Cluster II launches on Soyuz-Fregat, 2000)\n- Wikipedia, \"Ariane flight V88\" (loss estimate of more than US$370 million)\n\nनैरेशन AI आवाज़ में है। स्क्रिप्ट की रिसर्च और जाँच चैनल के निर्माता ने की है।",
+  "tags": [
+    "एरियन 5",
+    "एरियन 5 हादसा",
+    "सॉफ़्टवेयर बग",
+    "ओवरफ़्लो",
+    "रॉकेट का इतिहास",
+    "टेक इतिहास हिंदी",
+    "Ariane 5",
+    "Ariane 5 flight 501",
+    "integer overflow",
+    "famous software bugs",
+    "ESA"
+  ],
+  "category_id": "27",
+  "language": "hi",
+  "chapters": {
+    "Hook": "4 जून 1996",
+    "ArianeFour": "एरियन 4 से 5 तक",
+    "Compass": "रॉकेट की दिशा कौन बताता है",
+    "Alignment": "अलाइनमेंट",
+    "Boxes": "संख्याओं के डिब्बे",
+    "Conversion": "64 से 16 बिट",
+    "Unprotected": "तीन खुले बदलाव",
+    "Shutdown": "36.7 सेकंड",
+    "Breakup": "रॉकेट नष्ट",
+    "Inquiry": "जाँच रिपोर्ट",
+    "Lesson": "सबक़",
+    "Comeback": "एरियन 5 की वापसी"
+  },
+  "hashtags": [
+    "#ariane5",
+    "#सॉफ्टवेयरबग"
+  ],
+  "short": {
+    "title": "एक संख्या ने उड़ा दिया यूरोप का रॉकेट",
+    "overlay": "एक संख्या ने रॉकेट गिरा दिया"
+  }
+}

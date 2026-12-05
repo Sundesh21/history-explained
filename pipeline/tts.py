@@ -17,12 +17,12 @@ def audio_duration(path):
     return float(out.stdout.strip())
 
 
-async def _edge(text, voice, rate, out_path):
+async def _edge(text, voice, rate, out_path, pitch="+0Hz"):
     import edge_tts
     try:
-        com = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+        com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     except TypeError:  # older edge-tts
-        com = edge_tts.Communicate(text, voice, rate=rate)
+        com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
     words = []
     with open(out_path, "wb") as f:
         async for chunk in com.stream():
@@ -35,12 +35,12 @@ async def _edge(text, voice, rate, out_path):
     return words
 
 
-def _edge_retry(text, voice, rate, path, tries=5):
+def _edge_retry(text, voice, rate, path, tries=5, pitch="+0Hz"):
     """The free voice service sometimes drops a connection (ConnectionClosedBeforeAudio); wait and retry."""
     import time
     for attempt in range(tries):
         try:
-            return asyncio.run(_edge(text, voice, rate, path))
+            return asyncio.run(_edge(text, voice, rate, path, pitch))
         except Exception as e:
             if attempt == tries - 1:
                 raise
@@ -68,7 +68,7 @@ def _estimate_words(text, duration):
     return words
 
 
-def synthesize(scenes, voice, rate, out_dir, engine=None):
+def synthesize(scenes, voice, rate, out_dir, engine=None, pitch="+0Hz"):
     engine = engine or os.environ.get("TTS_ENGINE", "auto")
     os.makedirs(out_dir, exist_ok=True)
     timings, used = {}, None
@@ -78,7 +78,7 @@ def synthesize(scenes, voice, rate, out_dir, engine=None):
         words = None
         if engine in ("edge", "auto") and used != "espeak":
             try:
-                words = _edge_retry(text, voice, rate, path, tries=5 if engine == "edge" else 1)
+                words = _edge_retry(text, voice, rate, path, tries=5 if engine == "edge" else 1, pitch=pitch)
                 used = "edge"
             except Exception as e:
                 if engine == "edge":

@@ -1,0 +1,41 @@
+{
+  "title": "Why Europe's New Rocket Blew Itself Up After 37 Seconds",
+  "description": "On June 4, 1996, Europe's brand new Ariane 5 rocket veered off course 37 seconds into its first flight and destroyed itself. No engine failed. The cause was a single number, copied over in software from Ariane 4, that no longer fit in its 16-bit box.\n\nIn this case file: how a rocket's inertial reference system works, 64-bit to 16-bit conversion and integer overflow, the alignment routine that had no job after liftoff, two backup computers failing 72 milliseconds apart, the Lions inquiry report, and how Ariane 5 came back to launch the James Webb Space Telescope.\n\n{chapters}\n\nSources\n- ARIANE 5 Flight 501 Failure, Report by the Inquiry Board (Chairman Prof. J. L. Lions), Paris, 19 July 1996\n- ESA Press Release N° 20-1996, \"Flight 501 failure - first information\" (6 June 1996)\n- ESA Press Release N° 33-1996, \"Ariane 501 - Presentation of Inquiry Board report\"\n- James Gleick, \"A Bug and a Crash\", The New York Times Magazine (1 December 1996)\n- ESA, \"Ariane 5 bows out in style: dual payloads, perfect delivery\" (5 July 2023)\n- ESA, \"Webb liftoff on Ariane 5 to unlock secrets of the Universe\" (25 December 2021)\n- ESA Science: Cluster mission pages (Cluster II launches on Soyuz-Fregat, 2000)\n- Wikipedia, \"Ariane flight V88\" (loss estimate of more than US$370 million)\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
+  "tags": [
+    "Ariane 5",
+    "Ariane 5 explosion",
+    "Ariane 5 flight 501",
+    "integer overflow",
+    "famous software bugs",
+    "most expensive bug",
+    "software engineering history",
+    "rocket failure",
+    "ESA",
+    "tech history",
+    "case file"
+  ],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "37 seconds",
+    "CaseFile": "Case file: Ariane 501",
+    "Brain": "The rocket's sense of balance",
+    "Alignment": "A routine with no job",
+    "Boxes": "Numbers live in boxes",
+    "Conversion": "One line of code",
+    "Unprotected": "Three exposed numbers",
+    "Shutdown": "T+36.7 seconds",
+    "Breakup": "Self-destruct",
+    "Irony": "The strangest page",
+    "Inquiry": "The inquiry",
+    "Comeback": "The comeback"
+  },
+  "hashtags": [
+    "#ariane5",
+    "#softwarebug"
+  ],
+  "short": {
+    "title": "This Rocket Was Destroyed by One Number",
+    "overlay": "Destroyed by one number"
+  }
+}

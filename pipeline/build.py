@@ -132,7 +132,8 @@ def build(video_dir, quality="final", only=None):
 
     print(f"[{slug}] narration ({len(scenes)} scenes)")
     timings, engine = synthesize(scenes, script.get("voice", "en-US-AndrewNeural"),
-                                 script.get("rate", "+0%"), os.path.join(out, "audio"))
+                                 script.get("rate", "+0%"), os.path.join(out, "audio"),
+                                 pitch=script.get("pitch", "+0Hz"))
     timings_path = os.path.join(out, "audio", "timings.json")
 
     print(f"[{slug}] rendering scenes at {res}@{fps}")
@@ -166,11 +167,13 @@ def build(video_dir, quality="final", only=None):
              "OutlineColour=&H00000000,BorderStyle=1,Outline=2,Shadow=0,MarginV=16")
     vf = f"subtitles={srt}:fontsdir={fonts}:force_style='{style}'"
     final = os.path.join(out, "final.mp4")
-    music = pick_music(slug)
+    # script.json may name its own track ("music": "assets/music/moods/x.mp3") and level ("music_volume").
+    music = os.path.join(ROOT, script["music"]) if script.get("music") else pick_music(slug)
+    music_vol = script.get("music_volume", 0.07)
     args = ["-i", joined]
     if music:
         args += ["-stream_loop", "-1", "-i", music, "-filter_complex",
-                 f"[0:v]{vf}[v];[1:a]volume=0.07,afade=t=out:st={max(total - 3, 0):.2f}:d=3[m];"
+                 f"[0:v]{vf}[v];[1:a]volume={music_vol},afade=t=out:st={max(total - 3, 0):.2f}:d=3[m];"
                  f"[0:a][m]amix=inputs=2:duration=first:normalize=0[a]",
                  "-map", "[v]", "-map", "[a]"]
     else:

@@ -1,0 +1,126 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "-4%",
+  "pitch": "-4Hz",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "narration": "June fourth, 1996. Kourou, French Guiana. Europe's new rocket, Ariane 5, lifts off for the very first time. For thirty-seven seconds, everything is perfect. Then it turns sideways... and tears itself apart.",
+      "core": true
+    },
+    {
+      "id": "Reveal",
+      "narration": "No engine failed. The weather was fine. The rocket was brought down by a single number. A number that did not fit in its box. To understand how, we have to open the file.",
+      "core": true
+    },
+    {
+      "id": "CaseFile",
+      "narration": "Case file: Ariane five oh one. Europe's most powerful rocket yet, built to lift the heaviest satellites into orbit. According to the writer James Gleick, it took about ten years and seven billion dollars to develop."
+    },
+    {
+      "id": "Payload",
+      "narration": "On board were four identical satellites: the European Space Agency's Cluster mission. Flying in formation, they were meant to study how the solar wind slams into Earth's magnetic shield."
+    },
+    {
+      "id": "Brain",
+      "narration": "Every rocket has an inner sense of balance: a small computer full of sensors that knows which way it is pointing, and how fast it is moving. On Ariane 5, its software was borrowed from the older Ariane 4.",
+      "core": true
+    },
+    {
+      "id": "HowItSteers",
+      "narration": "Engineers call it the inertial reference system. Laser gyroscopes measure every turn. Accelerometers measure every change in speed. There were two of them: one working, one waiting as a backup. Both fed the main flight computer, which steered the rocket by swiveling its engine nozzles."
+    },
+    {
+      "id": "Reuse",
+      "narration": "Reusing that code made perfect sense. It had flown on Ariane 4 for years without a single problem. Why rewrite something that had never failed? But nobody checked one thing. Ariane 5 would not fly like Ariane 4."
+    },
+    {
+      "id": "Alignment",
+      "narration": "Hidden in that code was a routine called alignment. Its job was to set the rocket's sense of direction before launch. On Ariane 4, it kept running for about forty seconds after liftoff, so that a countdown stopped at the last moment could restart quickly. On Ariane 5, it had no job at all once the rocket left the pad. It kept running anyway."
+    },
+    {
+      "id": "Boxes",
+      "narration": "Here is the hidden flaw. Inside a computer, every number lives in a box of a fixed size. A sixty-four bit box can hold enormous numbers. A sixteen bit box can hold nothing bigger than thirty-two thousand, seven hundred and sixty-seven.",
+      "core": true
+    },
+    {
+      "id": "Odometer",
+      "narration": "Think of an old car odometer with only five digits. After ninety-nine thousand, nine hundred and ninety-nine miles, it rolls back to zero. Some programs let numbers wrap around silently like that. Ariane's code, written in a language called Ada, did not stay silent. It raised an error."
+    },
+    {
+      "id": "Conversion",
+      "narration": "Deep inside the borrowed code, one line took a number linked to the rocket's sideways speed, and squeezed it from the big box into the small one. On Ariane 4, that number never came close to the limit.",
+      "core": true
+    },
+    {
+      "id": "Faster",
+      "narration": "But Ariane 5 was far more powerful. The inquiry later found that its sideways speed built up five times faster. The number grew, and grew, until it no longer fit. Programmers call it an overflow.",
+      "core": true
+    },
+    {
+      "id": "Unprotected",
+      "narration": "The number even had a name: horizontal bias. Engineers had found seven risky conversions like this one. Four were protected. Three were left exposed, to keep the computer's workload under eighty percent, and because everyone assumed those numbers could never get that big. So when the error came, nothing was there to catch it."
+    },
+    {
+      "id": "Shutdown",
+      "narration": "Thirty-six point seven seconds after launch. Overflow. The backup system shuts itself down. Seventy-two milliseconds later, the main system follows, for the same reason. They were running identical software.",
+      "core": true
+    },
+    {
+      "id": "Garbage",
+      "narration": "As it died, the system sent out an error code. The flight computer read it as real flight data, and swung the engine nozzles hard to one side.",
+      "core": true
+    },
+    {
+      "id": "Breakup",
+      "narration": "The rocket pitched more than twenty degrees off course. The air tore at its structure, and its own self-destruct system finished the job. About four kilometers above the ground.",
+      "core": true
+    },
+    {
+      "id": "Loss",
+      "narration": "The four Cluster satellites were lost with it. No one was on board. But the loss is often estimated at more than three hundred and seventy million dollars, which puts it among the most expensive software bugs in history."
+    },
+    {
+      "id": "Irony",
+      "narration": "And here is the strangest page in the file. The calculation that failed was only needed before launch. Once Ariane 5 left the ground, it served no purpose at all.",
+      "core": true
+    },
+    {
+      "id": "Inquiry",
+      "narration": "On July nineteenth, 1996, the inquiry board delivered its report. It was chaired by the French mathematician Jacques-Louis Lions. Its very first recommendation: switch off the alignment routine right after liftoff. And never let a sensor stop sending its best data."
+    },
+    {
+      "id": "Testing",
+      "narration": "The report found one more gap. Ariane 5's own flight path was never part of the software's requirements. Had the whole system been tested on the ground against that real trajectory, the report says, the fault could have been caught before launch."
+    },
+    {
+      "id": "Lesson",
+      "narration": "The lesson still haunts engineers today. Before you trust old code inside a new machine, test it against the new machine's reality."
+    },
+    {
+      "id": "Classroom",
+      "narration": "Today the report is taught in software engineering classes around the world. Not because of one careless programmer. There wasn't one. Every decision made sense on its own. The failure was hiding in the gaps between them."
+    },
+    {
+      "id": "Comeback",
+      "narration": "And Ariane 5? It came back. It flew a hundred and seventeen times, and on Christmas Day, 2021, it launched the James Webb Space Telescope.",
+      "core": true
+    },
+    {
+      "id": "Cluster",
+      "narration": "The Cluster mission came back too. Four new satellites were built, and in 2000 they were launched in pairs on Russian Soyuz rockets. Ariane 5 made its final flight on July fifth, 2023."
+    },
+    {
+      "id": "Ending",
+      "narration": "Years of work. Billions of dollars. Brought down by a number too big for its box, in a calculation nobody needed. Case closed.",
+      "core": true
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: a machine whose code was called unbreakable, and the three Polish mathematicians who broke it first."
+    }
+  ]
+}

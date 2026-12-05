@@ -6,6 +6,8 @@
 2. AI4Bharat Indic Parler-TTS (Apache-2.0, free, runs on the runner's CPU): Hindi speakers
    steered by a plain-language description. The model is gated on Hugging Face: it needs the
    HF_TOKEN secret from an account that has accepted the model's terms; without it this part is skipped.
+3. Fish Audio (API, needs the FISH_API_KEY secret): each voice in FISH_VOICES below, on the free
+   developer model, at normal speed and a little slower.
 
 Writes one mp3 per voice plus ALL_voices.mp3 (all back to back, in the order in ORDER.txt).
 """
@@ -37,6 +39,13 @@ PARLER = [
      "Aman speaks slowly with a low-pitched, deep and expressive voice. "
      "The recording is very clear and close, with no background noise."),
 ]
+
+
+# Fish Audio voice IDs: open a voice on fish.audio; the ID is the long code in its web address.
+FISH_VOICES = [
+    # ("short name", "voice id"),
+]
+FISH_MODEL = "s3-pro-free"
 
 
 def opening_text():
@@ -117,11 +126,42 @@ def parler(out, text, files, order):
         print(f"ok {name} in {time.time() - t0:.0f}s")
 
 
+def fish(out, text, files, order):
+    import urllib.request
+    key = os.environ.get("FISH_API_KEY")
+    if not key:
+        order.append("(Fish Audio skipped: no FISH_API_KEY secret yet)")
+        return
+    if not FISH_VOICES:
+        order.append("(Fish Audio skipped: no voice IDs in FISH_VOICES yet)")
+        return
+    for vname, vid in FISH_VOICES:
+        for speed in (1.0, 0.9):
+            name = f"Fish {vname}, speed {speed}"
+            body = json.dumps({"text": text, "reference_id": vid, "format": "mp3", "latency": "normal",
+                               "prosody": {"speed": speed}}).encode()
+            req = urllib.request.Request("https://api.fish.audio/v1/tts", data=body, method="POST", headers={
+                "Authorization": f"Bearer {key}", "Content-Type": "application/json", "model": FISH_MODEL})
+            path = os.path.join(out, f"{len(files) + 1:02d}-{re.sub(r'[^A-Za-z0-9]+', '-', name).strip('-')}.mp3")
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r, open(path, "wb") as f:
+                    f.write(r.read())
+            except Exception as e:
+                detail = e.read().decode(errors="replace")[:200] if hasattr(e, "read") else ""
+                order.append(f"({name} failed: {e} {detail})")
+                print("fish failed", name, e, detail)
+                continue
+            files.append(path)
+            order.append(f"{len(files)}. {name} (model {FISH_MODEL}, voice {vid})")
+            print("ok", name)
+
+
 def main(out):
     os.makedirs(out, exist_ok=True)
     text = opening_text()
     files, order = [], []
     asyncio.run(edge(out, text, files, order))
+    fish(out, text, files, order)
     parler(out, text, files, order)
     gap = os.path.join(out, "_gap.mp3")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",

@@ -1,0 +1,44 @@
+name: Hindi voice test
+
+# Records episode 004's opening in several candidate Hindi voices and publishes them
+# as the "voice-test-hi" release. Re-run from the Actions tab after adding the HF_TOKEN secret.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/voice_test_hi.py", ".github/workflows/voice-test.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Install voices
+        run: |
+          pip install "edge-tts>=7.0" soundfile numpy
+          if [ -n "$HF_TOKEN" ]; then
+            pip install torch --index-url https://download.pytorch.org/whl/cpu
+            pip install git+https://github.com/huggingface/parler-tts.git
+          fi
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      - run: python scripts/voice_test_hi.py voice_test
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      - name: Publish as a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete voice-test-hi -y --cleanup-tag 2>/dev/null || true
+          (cd voice_test && zip -q ../each-voice.zip [0-9]*.mp3)
+          notes="Episode 004's opening in each candidate voice. Start with ALL_voices.mp3."$'\n\nOrder:\n'"$(cat voice_test/ORDER.txt)"
+          gh release create voice-test-hi voice_test/ALL_voices.mp3 each-voice.zip --title "Hindi voice test" \
+            --notes "$notes" --prerelease

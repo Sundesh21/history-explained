@@ -1,7 +1,6 @@
 {
-  "voice": "en-US-AndrewMultilingualNeural",
-  "rate": "-4%",
-  "pitch": "-4Hz",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
   "language": "en",
   "music": "assets/music/moods/mystery-drone.mp3",
   "music_volume": 0.12,

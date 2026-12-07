@@ -1,0 +1,44 @@
+{
+  "title": "एनिग्मा को पहली बार ब्रिटेन ने नहीं, पोलैंड ने तोड़ा था",
+  "description": "दिसंबर 1932 में, युद्ध शुरू होने से क़रीब सात साल पहले, पोलैंड के गणितज्ञ मारियान रेयेव्स्की ने काग़ज़ और पेंसिल से जर्मन एनिग्मा मशीन की अंदरूनी वायरिंग खोज ली। ये कहानी है तीन पोलिश गणितज्ञों की, जिनके काम पर बाद में ब्लेचली पार्क में एलन ट्यूरिंग ने अपनी बॉम्ब मशीन बनाई।\n\nइस वीडियो में: एनिग्मा कैसे काम करती थी (रोटर, प्लगबोर्ड, रिफ़्लेक्टर), दो बार टाइप की गई चाबी वाली गलती, अक्षरों की कड़ियाँ, हांस-टीलो श्मिट के दस्तावेज़, पोलिश बोम्बा और ज़िगाल्स्की शीट, दिसंबर 1938 के दो नए रोटर, पीरी की बैठक (जुलाई 1939), ट्यूरिंग की बॉम्ब, क्रिब, और वेल्चमैन का डायगोनल बोर्ड।\n\n{chapters}\n\nस्रोत (Sources)\n- GCHQ, \"The Pyry Forest meeting\" (gchq.gov.uk)\n- UK National Archives blog, \"What's the context? Polish cryptologists reveal they have cracked the Enigma code, 26 July 1939\" (2019)\n- Polish Foreign Intelligence Agency (Agencja Wywiadu), \"Enigma decryption\" (aw.gov.pl)\n- The National Museum of Computing, \"The Turing-Welchman Bombe\" (tnmoc.org)\n- Crypto Museum, \"Bombe\" (cryptomuseum.com)\n- Jack Copeland, \"Alan Turing: The codebreaker who saved millions of lives\" (alanturing.net)\n- PBS NOVA, \"How the Enigma Works\"\n- Bill Casselman, \"The Polish Attack on Enigma II: Zygalski sheets\", AMS Feature Column (2013)\n- Culture.pl, \"The Hacker Who Saved Thirty Million Lives\" (Marian Rejewski)\n- German Patent and Trade Mark Office (DPMA), \"Cryptography and war: Enigma\"\n- Wikipedia: \"Bomba (cryptography)\", \"Hans-Thilo Schmidt\"\n\nनैरेशन AI आवाज़ में है। स्क्रिप्ट की रिसर्च और जाँच चैनल के निर्माता ने की है।",
+  "tags": [
+    "एनिग्मा",
+    "एनिग्मा मशीन",
+    "मारियान रेयेव्स्की",
+    "एलन ट्यूरिंग",
+    "कोड ब्रेकिंग",
+    "क्रिप्टोग्राफ़ी",
+    "टेक इतिहास हिंदी",
+    "Enigma",
+    "Marian Rejewski",
+    "Bletchley Park",
+    "Enigma machine explained"
+  ],
+  "category_id": "27",
+  "language": "hi",
+  "chapters": {
+    "Hook": "दिसंबर 1932",
+    "Scherbius": "एनिग्मा का जन्म",
+    "HowItWorks": "एनिग्मा कैसे काम करती थी",
+    "Codebreakers": "भाषा नहीं, गणित",
+    "Mathematicians": "तीन पोलिश गणितज्ञ",
+    "Mistake": "दो बार टाइप की गई चाबी",
+    "SpyHelp": "वायरिंग खुली",
+    "Bomba": "बोम्बा और छेद वाली शीटें",
+    "FiveRotors": "पाँच रोटर",
+    "Pyry": "पीरी के जंगल की बैठक",
+    "Bletchley": "ट्यूरिंग की बॉम्ब",
+    "Crib": "क्रिब",
+    "Lesson": "एनिग्मा क्यों हारी",
+    "Secret": "छिपा हुआ योगदान",
+    "NextTime": "अगली बार"
+  },
+  "hashtags": [
+    "#enigma",
+    "#एनिग्मा"
+  ],
+  "short": {
+    "title": "एनिग्मा को पहली बार पोलैंड ने तोड़ा था",
+    "overlay": "पेंसिल से तोड़ी गई मशीन"
+  }
+}

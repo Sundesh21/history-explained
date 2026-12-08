@@ -7,7 +7,7 @@ Add, remove or reorder freely.
 - [x] Astronomers, exploding black holes and the invention of Wi-Fi (CSIRO) → videos/002-wifi-black-holes-hi (Hindi; English version: release 002-wifi-black-holes)
 - [x] Why the keyboard is QWERTY → videos/003-qwerty-keyboard-hi
 - [x] The Ariane 5 rocket destroyed by one line of code → videos/004-ariane5-overflow-hi (Hindi), videos/004-ariane5-overflow-en (English, case-file style)
-- [x] How Enigma was broken (Polish codebreakers first, then Bletchley Park) → videos/005-enigma-poland-hi
+- [x] How Enigma was broken (Polish codebreakers first, then Bletchley Park) → videos/005-enigma-poland-en (English), videos/005-enigma-poland-hi (old Hindi version)
 - [ ] Why Nepal was never colonized
 - [ ] The first computer bug (Grace Hopper's moth) and what "debugging" really means
 - [ ] How GPS works, and why it needs Einstein

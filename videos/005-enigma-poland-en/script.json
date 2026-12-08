@@ -1,0 +1,126 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "narration": "December 1932. Warsaw. A twenty-seven-year-old mathematician sits with paper and a pencil, staring at German army messages nobody can read. Within weeks, he will uncover the secret wiring of the machine that made them.",
+      "core": true
+    },
+    {
+      "id": "Reveal",
+      "narration": "The popular story says Enigma was cracked in Britain, by Alan Turing. But years earlier, three young Polish mathematicians had already done it. To understand how, we have to go back to the beginning.",
+      "core": true
+    },
+    {
+      "id": "Scherbius",
+      "narration": "In 1918, the German engineer Arthur Scherbius applied for a patent on a cipher machine. It became Enigma. At first it was sold to businesses that wanted to protect their secrets. Then the German navy adopted it in 1926, and the army in 1928."
+    },
+    {
+      "id": "HowItWorks",
+      "narration": "Enigma looked like a typewriter. Press a key, and current ran through three spinning wheels called rotors, bounced back, and lit up a different letter. With every key press, a rotor clicked forward. So the same letter came out differently every time.",
+      "core": true
+    },
+    {
+      "id": "Plugboard",
+      "narration": "At the front was a plugboard, where cables swapped pairs of letters. At the far end sat a reflector, which sent the current back through the rotors by a different path. That design had a strange side effect: a letter could never be encrypted as itself. An A never became an A. Remember that. It will matter later."
+    },
+    {
+      "id": "Settings",
+      "narration": "Every day the settings changed: which rotors, in what order, starting where. The combinations were astronomical. German officers were convinced nobody could break it.",
+      "core": true
+    },
+    {
+      "id": "Codebreakers",
+      "narration": "Add the plugboard, and a later army Enigma had about a hundred and fifty-nine million million million possible settings. Poland's Cipher Bureau had always relied on language experts. But Enigma messages didn't look like any language at all, just endless rows of random letters. So the bureau made an unusual bet, on mathematics students from the University of Poznań."
+    },
+    {
+      "id": "Mathematicians",
+      "narration": "In 1932, Poland's Cipher Bureau brought in three young mathematicians: Marian Rejewski, Jerzy Różycki, and Henryk Zygalski. Their job was to understand a machine whose inner wiring nobody outside Germany knew.",
+      "core": true
+    },
+    {
+      "id": "Mistake",
+      "narration": "Rejewski spotted a habit. Before each message, the operator typed a three-letter key twice. So the first and fourth letters stood for the same letter. So did the second and fifth. That repetition was a crack in the armour.",
+      "core": true
+    },
+    {
+      "id": "Cycles",
+      "narration": "Using all the messages from a single day, Rejewski built chains of letters: A leads to D, D leads to K, and K leads back to A. The lengths of these chains depended only on the rotor positions, not on the plugboard. Suddenly a puzzle with astronomical possibilities shrank to about a hundred thousand rotor positions."
+    },
+    {
+      "id": "SpyHelp",
+      "narration": "But the wiring inside the rotors was still unknown. Then French intelligence passed along documents from a German informant, including a few months of settings. Rejewski fed them into his equations, and in December 1932, the wiring fell out.",
+      "core": true
+    },
+    {
+      "id": "Schmidt",
+      "narration": "The informant was Hans-Thilo Schmidt, who worked at the German army's cipher office. He sold the French instruction manuals and lists of key settings. But none of those papers contained the rotor wiring. Only mathematics could reveal that."
+    },
+    {
+      "id": "Replicas",
+      "narration": "Poland then had its own copies of Enigma built by a Warsaw company called AVA. For the next several years, the bureau kept reading German messages. Rejewski also built a device called the cyclometer, and used it to compile a huge card catalogue of chain patterns for every rotor position."
+    },
+    {
+      "id": "Bomba",
+      "narration": "The Germans kept changing their procedures. So by 1938, Poland built machines that spun through rotor positions automatically, hunting for the right setting. They called the machine the bomba.",
+      "core": true
+    },
+    {
+      "id": "Sheets",
+      "narration": "Six bombas were built. Zygalski added another trick: perforated paper sheets. Each sheet had holes where that repeated-key pattern could appear. Stack the sheets on top of each other and shine a light from below. Where the light shines all the way through, the right setting is hiding."
+    },
+    {
+      "id": "FiveRotors",
+      "narration": "Then, in December 1938, the Germans added two new rotors. The work grew tenfold, and Poland simply didn't have the resources to keep up.",
+      "core": true
+    },
+    {
+      "id": "SixToSixty",
+      "narration": "Now any three of five rotors could be chosen, so the possible rotor orders jumped from six to sixty. To keep up, the Poles would have needed ten times as many bombas, and ten times as many sheets."
+    },
+    {
+      "id": "Pyry",
+      "narration": "So Poland made a remarkable decision. In July 1939, in a forest outside Warsaw, it revealed everything to British and French codebreakers, and promised each of them a replica Enigma. Five weeks later, the war began.",
+      "core": true
+    },
+    {
+      "id": "Escape",
+      "narration": "At that meeting were Alastair Denniston and Dilly Knox from Britain, and Gustave Bertrand from France. In September 1939, the Polish team escaped the country and kept working from France. In January 1940, Alan Turing travelled to Paris to meet them."
+    },
+    {
+      "id": "Bletchley",
+      "narration": "At Bletchley Park in England, Alan Turing took the work further. His machine, the Bombe, hunted for the settings using a word guessed to be in the message, like a weather report. The first Bombe went into action in March 1940.",
+      "core": true
+    },
+    {
+      "id": "Crib",
+      "narration": "That guessed word was called a crib. And here that strange side effect paid off: a letter never encrypts as itself. Slide the crib along under the message. Wherever a letter lines up with itself, that position is impossible. That threw out huge numbers of wrong guesses before the machine even started."
+    },
+    {
+      "id": "Welchman",
+      "narration": "The mathematician Gordon Welchman added a diagonal board, which cut the number of false results dramatically. That improved machine arrived in August 1940. By the end of the war, more than two hundred Bombes had been built."
+    },
+    {
+      "id": "Lesson",
+      "narration": "So why did Enigma lose? One design flaw: a letter could never become itself. And human habits, like repeating the key. Modern encryption is built on that lesson: assume the enemy knows exactly how your machine works. The only secret should be the key.",
+      "core": true
+    },
+    {
+      "id": "Secret",
+      "narration": "Yet Poland's part in this story stayed hidden for decades. It only came out properly in the 1970s. Marian Rejewski died in Poland in 1980. Today, Bletchley Park itself honours the three Polish mathematicians."
+    },
+    {
+      "id": "Callback",
+      "narration": "December 1932. A desk, some paper, a pencil. The first time Enigma broke, it wasn't a machine that broke it. It was mathematics.",
+      "core": true
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: a country that no European empire ever managed to rule. Nepal. How did it pull that off?"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Enigma Was First Cracked in Poland, Not Britain",
+  "title": "Everyone Credits Turing. But Poland Broke Enigma First",
   "description": "In December 1932, almost seven years before the war began, a 27-year-old Polish mathematician named Marian Rejewski worked out the secret wiring of the German army's Enigma machine with paper, a pencil and the mathematics of permutations. This is the story of the three Polish codebreakers whose work Alan Turing later built on at Bletchley Park.\n\nIn this episode: how Enigma worked (rotors, plugboard, reflector), the doubled message key that gave it away, Rejewski's letter chains, Hans-Thilo Schmidt's documents, the Polish bomba and Zygalski sheets, the two extra rotors of December 1938, the Pyry forest meeting of July 1939, Turing's Bombe, cribs, and Welchman's diagonal board.\n\n{chapters}\n\nSources\n- GCHQ, \"The Pyry Forest meeting\" (gchq.gov.uk)\n- UK National Archives blog, \"What's the context? Polish cryptologists reveal they have cracked the Enigma code, 26 July 1939\" (2019)\n- Polish Foreign Intelligence Agency (Agencja Wywiadu), \"Enigma decryption\" (aw.gov.pl)\n- The National Museum of Computing, \"The Turing-Welchman Bombe\" (tnmoc.org)\n- Crypto Museum, \"Bombe\" (cryptomuseum.com)\n- Jack Copeland, \"Alan Turing: The codebreaker who saved millions of lives\" (alanturing.net)\n- PBS NOVA, \"How the Enigma Works\"\n- Bill Casselman, \"The Polish Attack on Enigma II: Zygalski sheets\", AMS Feature Column (2013)\n- Culture.pl, \"The Hacker Who Saved Thirty Million Lives\" (Marian Rejewski)\n- German Patent and Trade Mark Office (DPMA), \"Cryptography and war: Enigma\"\n- Wikipedia: \"Bomba (cryptography)\", \"Hans-Thilo Schmidt\"\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
   "tags": [
     "Enigma",
@@ -38,7 +38,7 @@
     "#cryptography"
   ],
   "short": {
-    "title": "Enigma Was First Cracked in Poland, Not Britain",
-    "overlay": "Cracked with a pencil"
+    "title": "Turing Gets the Credit. Poland Cracked Enigma First",
+    "overlay": "It wasn't Turing"
   }
 }

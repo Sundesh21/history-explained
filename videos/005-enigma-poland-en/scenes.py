@@ -823,28 +823,34 @@ class NextTime(TimedScene):
 
 
 class Thumbnail(Scene):
-    """Designed 1280x720 thumbnail: one focal image + max 4 big words."""
+    """Designed 1280x720 thumbnail: the crossed-out 'genius' vs. the forgotten one. Max 3 big words."""
     def construct(self):
         self.camera.background_color = BG
-        center = RIGHT * 3.3 + DOWN * 0.1
-        glow = VGroup(*[Circle(radius=r, stroke_width=0, fill_color=ACCENT, fill_opacity=0.06)
-                        for r in np.linspace(1.4, 4.8, 9)]).move_to(center)
+        # right side: glowing amber codebreaker in front, grey crossed-out figure behind
+        hero_c = RIGHT * 4.3 + DOWN * 0.5
+        glow = VGroup(*[Circle(radius=r, stroke_width=0, fill_color=ACCENT, fill_opacity=0.07)
+                        for r in np.linspace(1.2, 4.6, 10)]).move_to(hero_c + UP * 0.4)
         self.add(glow)
-        rs = VGroup(*[rotor(c, 4.8, INK, 1.35) for c in "PLX"]).arrange(RIGHT, buff=0.22).rotate(-0.18).move_to(center)
-        for r in rs:
-            r.body.set_stroke(width=8)
-            r.win.set_stroke(width=6)
-        self.add(rs)
-        crack = polyline([[1.2, 3.2, 0], [2.4, 1.6, 0], [1.9, 0.8, 0], [3.3, -0.4, 0], [2.9, -1.4, 0], [4.4, -3.0, 0]], RED_C, 14)
-        self.add(crack)
-        yr = Text("1932", font=TITLE_FONT, font_size=60, color=BG, weight=TITLE_WEIGHT)
+        ghost = person(MUTED, 3.6).set_opacity(0.85).move_to(RIGHT * 1.7 + UP * 0.6)
+        x = VGroup(Line(UL, DR), Line(UR, DL)).set_stroke(RED_C, 22).scale(1.35).move_to(ghost)
+        self.add(ghost, x)
+        hero = person(ACCENT, 4.6).move_to(hero_c)
+        self.add(hero)
+        rs = VGroup(*[rotor(c, 2.0, INK, 0.62) for c in "PL"]).arrange(RIGHT, buff=0.1).rotate(-0.25)
+        rs.move_to(hero_c + RIGHT * 1.55 + DOWN * 1.25)
+        crack = polyline([[0, 0.9, 0], [0.35, 0.2, 0], [0.05, -0.2, 0], [0.4, -0.95, 0]], RED_C, 10).move_to(rs)
+        self.add(rs, crack)
+        q = Text("?", font=TITLE_FONT, font_size=170, color=ACCENT, weight=TITLE_WEIGHT).move_to(hero_c + UP * 2.6 + LEFT * 1.0).rotate(0.15)
+        self.add(q)
+        # left side: 3 huge words + pill
+        yr = Text("POLAND · 1932", font=TITLE_FONT, font_size=50, color=BG, weight=TITLE_WEIGHT)
         p = RoundedRectangle(corner_radius=0.15, width=yr.width + 0.6, height=yr.height + 0.35,
                              stroke_width=0, fill_color=ACCENT, fill_opacity=1)
         tag = VGroup(p, yr.move_to(p))
-        words = VGroup(Text("CRACKED", font=TITLE_FONT, font_size=150, color=INK, weight=TITLE_WEIGHT),
-                       Text("BY PENCIL", font=TITLE_FONT, font_size=150, color=RED_C, weight=TITLE_WEIGHT))
-        words.arrange(DOWN, buff=0.1, aligned_edge=LEFT)
-        left = VGroup(tag, words).arrange(DOWN, buff=0.3, aligned_edge=LEFT).to_edge(LEFT, buff=0.55)
-        if left.width > 6.2:
-            left.scale_to_fit_width(6.2).to_edge(LEFT, buff=0.55)
+        words = VGroup(Text("IT WASN'T", font=TITLE_FONT, font_size=150, color=INK, weight=TITLE_WEIGHT),
+                       Text("HIM!", font=TITLE_FONT, font_size=250, color=RED_C, weight=TITLE_WEIGHT))
+        words.arrange(DOWN, buff=0.05, aligned_edge=LEFT)
+        left = VGroup(words, tag).arrange(DOWN, buff=0.3, aligned_edge=LEFT).to_edge(LEFT, buff=0.5)
+        if left.width > 6.0:
+            left.scale_to_fit_width(6.0).to_edge(LEFT, buff=0.5)
         self.add(left)

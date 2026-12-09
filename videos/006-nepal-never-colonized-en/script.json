@@ -1,0 +1,117 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "narration": "October 1814. A hill fort called Nalapani, near Dehradun in today's India. A few hundred Nepali defenders, women and children among them, face thousands of East India Company soldiers. On the first day, the British general leading the attack is shot dead.",
+      "core": true
+    },
+    {
+      "id": "Reveal",
+      "narration": "Nepal lost that war, and much of its land. Yet unlike India next door, Nepal was never ruled as a British colony. How? To understand, we have to go back almost fifty years, to a hill town called Gorkha.",
+      "core": true
+    },
+    {
+      "id": "Gorkha",
+      "narration": "The Himalayan foothills were then split into dozens of small kingdoms. Prithvi Narayan Shah, king of Gorkha, set out to unite them. In 1768 he took Kathmandu and announced a new kingdom: Nepal.",
+      "core": true
+    },
+    {
+      "id": "Valley",
+      "narration": "The Kathmandu Valley was then three rich city-states: Kathmandu, Patan and Bhaktapur. Prithvi Narayan's campaign had started back in 1744, with the hill town of Nuwakot. Patan fell in 1768 too, and Bhaktapur in 1769. When he died in 1775, aged fifty-two, the valley and much of the hills were one kingdom."
+    },
+    {
+      "id": "Gourd",
+      "narration": "He left advice for future rulers, the Dibya Upadesh. In one famous line, he says this country is like a gourd between two rocks: the Emperor of China to the north, the British East India Company to the south. Keep the peace with both, he advised.",
+      "core": true
+    },
+    {
+      "id": "Merchants",
+      "narration": "He was especially wary of trade from the south. Do not let the merchants of Hindustan come up from the border, he wrote, or they will make the people poor. He had reason to worry. In Bengal, the East India Company had arrived as traders, and stayed as rulers."
+    },
+    {
+      "id": "Expansion",
+      "narration": "The rulers after him kept expanding. Gorkhali armies pushed east into Sikkim, and west into Kumaon and Garhwal, in today's India. At its peak, Nepal was far bigger than it is today."
+    },
+    {
+      "id": "China",
+      "narration": "They also pushed north, into Tibet. That brought a Chinese army over the mountains in 1792, deep into Nepal, towards Nuwakot, not far from Kathmandu. The two sides made peace. Every five years, Nepal would send a mission with gifts to the Chinese emperor. Beijing called it tribute. Nepal called it gifts. The missions stopped in the early 1900s."
+    },
+    {
+      "id": "Clash",
+      "narration": "Meanwhile, the Company was expanding north across India. The two powers met along the Terai, a flat strip of farmland at the foot of the hills. Border quarrels turned into war in 1814.",
+      "core": true
+    },
+    {
+      "id": "Nalapani",
+      "narration": "That brings us back to Nalapani. The fort was commanded by Balbhadra Kunwar. The British general, Robert Rollo Gillespie, was killed in the first assault, on the thirty-first of October. For a month the fort held. Then the British cut off its water. At the end of November, Balbhadra and about seventy survivors broke out and escaped."
+    },
+    {
+      "id": "Terrain",
+      "narration": "Why was Nepal so hard to conquer? Steep ridges and narrow paths made it hard to haul cannons uphill. And in the lowlands, malaria struck the invading troops.",
+      "core": true
+    },
+    {
+      "id": "Ochterlony",
+      "narration": "The British only began to win under General David Ochterlony, who advanced slowly and carefully through the hills. In May 1815, the Nepali commanders in the west agreed to withdraw. Early the next year, Ochterlony marched towards Kathmandu, and after a battle at Makwanpur, Nepal asked for peace."
+    },
+    {
+      "id": "Sugauli",
+      "narration": "Still, the Company won. Under the Treaty of Sugauli, signed in March 1816, Nepal gave up Sikkim, Kumaon, Garhwal and the Terai lowlands, and accepted a permanent British representative in Kathmandu, the Resident. Nepal shrank to roughly today's borders.",
+      "core": true
+    },
+    {
+      "id": "Resident",
+      "narration": "The first Resident was Edward Gardner, a Company official. His job was to keep a close eye on the Nepali court. Nepal dates its formal relations with Britain to that same year, 1816. And in December 1816, the Company handed back part of the Terai, between the Rapti and Koshi rivers."
+    },
+    {
+      "id": "Question",
+      "narration": "So why didn't the Company take the whole country? Because ruling these mountains would cost far more than it was worth. And what the British really wanted from Nepal, they could get without conquest.",
+      "core": true
+    },
+    {
+      "id": "Soldiers",
+      "narration": "Above all, soldiers. Nepali troops had impressed the British so much that, even during the war, British officers began recruiting them. They became known as Gurkhas, after Gorkha, and have served in the British Army ever since.",
+      "core": true
+    },
+    {
+      "id": "Gurkhas",
+      "narration": "The surrender terms in the west in 1815 even said Nepali troops were free to enter British service. After India became independent, four Gurkha regiments moved to the British Army in 1948 and formed the Brigade of Gurkhas. Young Nepalis still compete for a place in it today."
+    },
+    {
+      "id": "Buffer",
+      "narration": "There was more. Through Nepal ran trade routes to Tibet. And a friendly Nepal kept a wall of mountains between British India and the Chinese empire. The gourd survived by being useful to both rocks.",
+      "core": true
+    },
+    {
+      "id": "Rebellion",
+      "narration": "Nepal's rulers learned that lesson well. In 1857, when a huge uprising broke out against Company rule in India, Nepal's powerful prime minister, Jang Bahadur Rana, sent troops to help the British. In return, in 1860, Britain gave back the western Terai. Nepalis still call that land Naya Muluk, the new country."
+    },
+    {
+      "id": "Myth",
+      "narration": "So was Nepal never colonized? Britain never ruled it, that's true. But independence had a price: lost land, a British Resident watching the court, and young men fighting in British wars. Some historians call Nepal a British protectorate in practice.",
+      "core": true
+    },
+    {
+      "id": "Treaty",
+      "narration": "Full recognition took more than a century. On the twenty-first of December 1923, in Kathmandu's Singha Durbar palace, Britain and Nepal signed a treaty of friendship. Each side promised to respect the other's independence, both internal and external. For the first time, a treaty with Britain said it plainly."
+    },
+    {
+      "id": "Signatures",
+      "narration": "Nepal's prime minister, Chandra Shumsher Rana, signed for Nepal, and the British envoy, Lieutenant-Colonel O'Connor, signed for Britain. In 1925 the treaty was registered with the League of Nations. Now it was on paper too: Nepal was a fully independent state."
+    },
+    {
+      "id": "Callback",
+      "narration": "Today, near Nalapani, two small stone obelisks still stand. One remembers the British general. The other, raised by the British, honours their enemy: our brave adversary, Bul Buddur, and his gallant men. Nepal lost that war. But too costly to conquer, and too useful to destroy, it stayed its own country.",
+      "core": true
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: a moth, a logbook, and the real story behind the first computer bug."
+    }
+  ]
+}

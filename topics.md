@@ -9,7 +9,7 @@ Add, remove or reorder freely.
 - [x] The Ariane 5 rocket destroyed by one line of code → videos/004-ariane5-overflow-hi (Hindi), videos/004-ariane5-overflow-en (English, case-file style)
 - [x] How Enigma was broken (Polish codebreakers first, then Bletchley Park) → videos/005-enigma-poland-en (English), videos/005-enigma-poland-hi (old Hindi version)
 - [x] Why Nepal was never colonized → videos/006-nepal-never-colonized-en
-- [ ] The first computer bug (Grace Hopper's moth) and what "debugging" really means
+- [x] The first computer bug (Grace Hopper's moth) and what "debugging" really means → videos/007-first-computer-bug-en
 - [ ] How GPS works, and why it needs Einstein
 - [ ] The Y2K problem: disaster that didn't happen, and why
 - [ ] How the barcode was invented on a beach

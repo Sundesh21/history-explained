@@ -1,0 +1,116 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "narration": "September the ninth, 1947. Harvard University. A giant calculating machine, the Mark II, is giving wrong answers. In the afternoon, the team opens Panel F, checks relay number seventy, and finds the problem. It has wings.",
+      "core": true
+    },
+    {
+      "id": "Reveal",
+      "narration": "A moth. They taped it into the logbook, and wrote: first actual case of bug being found. It's often called the first computer bug. But that note hides a joke, and a myth. To understand both, we have to go back three years.",
+      "core": true
+    },
+    {
+      "id": "Hopper",
+      "narration": "Meet Grace Hopper, a mathematician with a PhD from Yale, who taught at Vassar College. During World War Two she joined the US Navy Reserve, and in 1944 the Navy sent her to Harvard, to program a brand new machine: the Harvard Mark I.",
+      "core": true
+    },
+    {
+      "id": "MarkOne",
+      "narration": "The Mark I was a giant. Howard Aiken dreamed it up, and IBM built it. It was fifty-one feet long, weighed about five tons, and had seven hundred and fifty thousand parts, joined by five hundred miles of wire. Adding two numbers took a third of a second. Multiplying took a whole second."
+    },
+    {
+      "id": "Manual",
+      "narration": "Hopper became one of its first programmers. She worked out Navy calculations on it, and wrote its manual, published in 1946, often called the first computer manual. When the war ended she stayed at Harvard as a civilian research fellow."
+    },
+    {
+      "id": "MarkTwo",
+      "narration": "The Navy wanted something faster. So Harvard built the Mark II, about twelve times faster than the Mark I. By the summer of 1947 it was running, with Hopper on the team. And like its older brother, it was built from relays.",
+      "core": true
+    },
+    {
+      "id": "Relay",
+      "narration": "A relay is a switch that flips itself. Electricity flows through a coil, the coil becomes a magnet, and the magnet pulls a metal arm until two contacts touch. Contacts closed: current flows, a one. Contacts open: no current, a zero. Thousands of them, clicking all day long.",
+      "core": true
+    },
+    {
+      "id": "WhyMoth",
+      "narration": "Now imagine a moth getting in between two of those contacts. The arm can't close properly. The current can't flow. The machine does its arithmetic with a broken switch, and the answers come out wrong.",
+      "core": true
+    },
+    {
+      "id": "Logbook",
+      "narration": "Operators kept a log of everything the machine did: each run, each test, each failure. The entry for that afternoon, timed fifteen forty-five, reads: relay number seventy, panel F, moth in relay. Below it, the moth itself, held down by strips of tape."
+    },
+    {
+      "id": "Joke",
+      "narration": "Now read that note again. First actual case of bug being found. Actual. The team wasn't inventing a new word. Bug was already what engineers called a hidden fault. For once, they had found a real one. That's the joke.",
+      "core": true
+    },
+    {
+      "id": "Edison",
+      "narration": "How old was the word? In 1878, Thomas Edison wrote to an associate, Theodore Puskas. Bugs, as such little faults and difficulties are called, show themselves.",
+      "core": true
+    },
+    {
+      "id": "Intuition",
+      "narration": "He was describing how every invention goes. First an idea arrives in a burst. Then things start to go wrong. And it takes months of watching, study and work before you know if it will succeed or fail. Those small things going wrong were the bugs."
+    },
+    {
+      "id": "OldBugs",
+      "narration": "By the twentieth century, bug was everyday engineering slang. A telephone company magazine ran a cartoon about a bug hunter in 1924. A pinball game in 1931 promised: no bugs in this game. And in World War Two, problems with military equipment were called bugs."
+    },
+    {
+      "id": "Debug",
+      "narration": "Even the word debugging is older than the moth. The Oxford English Dictionary traces it to 1945, in a journal of the Royal Aeronautical Society, describing aircraft engines going through type test, flight test, and debugging."
+    },
+    {
+      "id": "Myth",
+      "narration": "So here is the myth. Grace Hopper did not invent the word bug. She did not find this moth either. The Smithsonian says the logbook was probably not even hers. But she loved the story, and told it for decades, and that's how it spread.",
+      "core": true
+    },
+    {
+      "id": "DateMix",
+      "narration": "Even the date got scrambled. Many retellings say 1945. But the Mark II wasn't complete until the summer of 1947, and the logbook page is dated 1947. In 1981, Hopper's own short account, The First Bug, appeared in a computing history journal."
+    },
+    {
+      "id": "RealDebug",
+      "narration": "So what does debugging really mean? A bug is when a computer does exactly what it was built or told to do, but not what you meant. Debugging is detective work: make the problem happen again, narrow down where it hides, fix it, and test again.",
+      "core": true
+    },
+    {
+      "id": "PanelF",
+      "narration": "That's exactly what the Mark II team did. Not the whole machine, one panel. Not the whole panel, one relay. Not the relay's design, one insect. Step by step, each guess ruled something out, until only one suspect was left. Every programmer today still hunts the same way."
+    },
+    {
+      "id": "Modern",
+      "narration": "Today's bugs hide in code, not in relays. Programmers pause a running program at a breakpoint to look inside it, step through it one line at a time, and write logs of what it did. Some bugs take minutes to find. Some take weeks. A logbook, just like the one on that afternoon in 1947."
+    },
+    {
+      "id": "Compiler",
+      "narration": "Hopper's real legacy is bigger than a moth. In 1949 she joined the company building UNIVAC, one of the first commercial computers. She built one of the first compilers, programs that turn human-friendly instructions into machine code, and helped create COBOL in 1959."
+    },
+    {
+      "id": "Nanosecond",
+      "narration": "She was famous for explaining things simply. When people asked why computers couldn't be faster, she handed out pieces of wire about thirty centimetres long. That, she said, is how far electricity travels in a nanosecond, one billionth of a second."
+    },
+    {
+      "id": "Admiral",
+      "narration": "She retired from the Navy in 1986 as a rear admiral, aged seventy-nine, the oldest commissioned officer in the US Navy. She died on New Year's Day 1992. In 2016 she was awarded the Presidential Medal of Freedom, and a Navy destroyer carries her name."
+    },
+    {
+      "id": "Callback",
+      "narration": "The logbook went with the Navy, and later to the Smithsonian's National Museum of American History. The moth is still taped to its page. It wasn't the first bug. Engineers had been chasing those for seventy years. It was just the first actual one.",
+      "core": true
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: why the GPS in your phone would drift by kilometres a day, without Albert Einstein."
+    }
+  ]
+}

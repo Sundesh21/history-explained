@@ -1,0 +1,44 @@
+{
+  "title": "The First Computer Bug Was Actually a Joke",
+  "description": "In September 1947, the team running Harvard's Mark II computer found a moth stuck in a relay, taped it into the logbook and wrote \"First actual case of bug being found.\" It's called the first computer bug, but engineers had been chasing \"bugs\" since at least Thomas Edison in 1878. This is the real story of the moth, the joke hidden in that note, the myths around Grace Hopper, and what debugging actually means.\n\nIn this episode: Grace Hopper and the Harvard Mark I (1944), the Mark II and how a relay works, the logbook entry for relay 70 in panel F, Edison's 1878 letter about \"bugs\", the 1945 origin of \"debugging\", why the 1945 date is wrong, how programmers debug today, and Hopper's real legacy: compilers, COBOL and the nanosecond wire.\n\n{chapters}\n\nSources\n- Smithsonian National Museum of American History, \"Log Book With Computer Bug\" (object 1994.0191.01) and \"Nanoseconds Associated with Grace Hopper\" (si.edu)\n- Smithsonian, \"Grace Hopper: The Navy and Computers\" (si.edu/spotlight/women-mathematicians)\n- Computer History Museum, \"This Day in History: September 9\" (computerhistory.org)\n- Naval History and Heritage Command, \"Grace Hopper\" (history.navy.mil)\n- Encyclopaedia Britannica, \"Grace Hopper\" (britannica.com)\n- Columbia University Computing History, \"The IBM Automatic Sequence Controlled Calculator\" (columbia.edu)\n- IEEE / ETHW, \"Milestones: Harvard Mark I Computer, 1944-1959\" (ethw.org)\n- \"Symposium on Large Scale Digital Calculating Machinery\", Mathematics of Computation, 1947 (ams.org)\n- Computerworld, \"Moth in the machine: Debugging the origins of 'bug'\" (computerworld.com)\n- Grace Hopper, \"The First Bug\", Annals of the History of Computing 3(3), 1981\n- Wikipedia, \"Bug (engineering)\" (Edison's 1878 letter to Theodore Puskas; OED citation for \"debugging\", 1945)\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
+  "tags": [
+    "first computer bug",
+    "Grace Hopper",
+    "Harvard Mark II",
+    "Harvard Mark I",
+    "computer bug moth",
+    "debugging",
+    "what is a bug",
+    "relay computer",
+    "Thomas Edison",
+    "computer history",
+    "COBOL",
+    "history explained"
+  ],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "September 9, 1947",
+    "Hopper": "Grace Hopper",
+    "MarkOne": "The Harvard Mark I",
+    "MarkTwo": "The Mark II",
+    "Relay": "How a relay works",
+    "Logbook": "The logbook",
+    "Joke": "The hidden joke",
+    "Edison": "Edison's bugs",
+    "Debug": "Where \"debugging\" came from",
+    "Myth": "The myth",
+    "RealDebug": "What debugging really means",
+    "Compiler": "Hopper's real legacy",
+    "Callback": "The first actual bug",
+    "NextTime": "Next time"
+  },
+  "hashtags": [
+    "#gracehopper",
+    "#computerbug"
+  ],
+  "short": {
+    "title": "The First Computer Bug Was Actually a Joke",
+    "overlay": "A moth in the machine"
+  }
+}

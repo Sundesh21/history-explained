@@ -1,0 +1,49 @@
+{
+  "title": "Your GPS Would Drift 10 km a Day Without Einstein",
+  "description": "In June 1977, a US satellite called NTS-2 carried the first cesium atomic clock into orbit, along with a switch, because some engineers weren't sure Einstein was right. This is the story of how GPS was born, from two scientists listening to Sputnik's beeps in 1957 to the 24-satellite system in your phone, and why it only works because of relativity.\n\nIn this episode: Sputnik and the Doppler effect, Frank McClure's idea and the Navy's Transit system, the 1973 Labor Day meeting that started GPS, how your phone turns time into distance, why it needs four satellites, how special and general relativity push satellite clocks 38 microseconds a day fast, the NTS-2 test that proved Einstein right, and how GPS was opened to the world.\n\n{chapters}\n\nSources\n- Neil Ashby, \"Relativity in the Global Positioning System\", Living Reviews in Relativity 6 (2003), section 5 (NTS-2, 23 June 1977; +442.5 vs +446.5 parts in 10^12; 10.22999999543 MHz)\n- Neil Ashby, \"Relativity and the Global Positioning System\", Physics Today 55(5), 2002 (orbit, 11 km/day error)\n- Richard Pogge, \"Real-World Relativity: The GPS Navigation System\", Ohio State University (7, 45 and 38 microseconds per day; about 10 km per day)\n- W. Guier and G. Weiffenbach, \"Genesis of Satellite Navigation\", Johns Hopkins APL Technical Digest 18(2), 1997\n- \"In Memoriam: William H. Guier\", Johns Hopkins APL Technical Digest 30(3), 2011\n- Smithsonian National Air and Space Museum, \"Time and Navigation\": \"Using Frequency to Find Position\" (Transit) and \"GPS Begins\" (timeandnavigation.si.edu)\n- DARPA, \"Transit: Satellite-Based Navigation\" (darpa.mil)\n- Air & Space Forces Magazine, \"The Rise of GPS\" (2017)\n- Richard Easton, \"Was GPS invented at 'Lonely Halls'?\", The Space Review (2016)\n- US Space Force, Los Angeles AFB, \"GPS Wing observes Navstar's 30th anniversary\" (2008)\n- GPS.gov, \"Selective Availability\"\n- Wikipedia, \"Bradford Parkinson\"\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
+  "tags": [
+    "how GPS works",
+    "GPS and relativity",
+    "Einstein GPS",
+    "GPS history",
+    "Sputnik Doppler",
+    "Transit satellite",
+    "Bradford Parkinson",
+    "NTS-2",
+    "atomic clock",
+    "special relativity",
+    "general relativity",
+    "history explained"
+  ],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "June 23, 1977",
+    "Sputnik": "Listening to Sputnik",
+    "McClure": "Turning it around: Transit",
+    "Problem": "Transit's limits",
+    "Idea": "The idea behind GPS",
+    "LonelyHalls": "Labor Day, 1973",
+    "Orbit": "24 satellites",
+    "Distance": "Time into distance",
+    "Fourth": "Why four satellites",
+    "SpecialRel": "Special relativity",
+    "GeneralRel": "General relativity",
+    "TenKm": "10 km a day",
+    "Doubt": "The switch",
+    "Result": "Einstein was right",
+    "Tuned": "Tuned slow on purpose",
+    "FirstNavstar": "Navstar 1",
+    "ForEveryone": "GPS for everyone",
+    "Callback": "Your blue dot",
+    "NextTime": "Next time"
+  },
+  "hashtags": [
+    "#gps",
+    "#einstein"
+  ],
+  "short": {
+    "title": "Your GPS Only Works Because Einstein Was Right",
+    "overlay": "Satellite clocks run fast"
+  }
+}

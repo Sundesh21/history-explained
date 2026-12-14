@@ -1,0 +1,121 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "core": true,
+      "narration": "June the twenty-third, 1977. A US satellite, NTS-2, goes into orbit. On board is the first cesium atomic clock ever put in space. And next to it, a switch. Because some people weren't sure Einstein was right."
+    },
+    {
+      "id": "Reveal",
+      "core": true,
+      "narration": "That switch is part of why your phone's map works. Without it, your blue dot would drift about ten kilometres every day. To understand why, we have to go back twenty years, to a beeping ball in the sky."
+    },
+    {
+      "id": "Sputnik",
+      "core": true,
+      "narration": "October 1957. The Soviets launch Sputnik. In Maryland, two scientists, William Guier and George Weiffenbach, record its radio beeps. As it came closer, the pitch rose. As it flew away, it fell, like a passing siren. From that changing pitch alone, they worked out Sputnik's orbit."
+    },
+    {
+      "id": "DopplerDetail",
+      "narration": "This is the Doppler effect. Weiffenbach had a good receiver for twenty megahertz, Sputnik's frequency, and the signal came out as a tone you could hear. Over one pass, it slid from about fifteen hundred hertz down to about five hundred. How fast it slid told them how close Sputnik passed, and when."
+    },
+    {
+      "id": "McClure",
+      "core": true,
+      "narration": "Then, in March 1958, their boss, Frank McClure, turned the idea around. If you already know where the satellite is, the changing pitch tells you where you are. That became Transit, the first satellite navigation system, built for US Navy submarines."
+    },
+    {
+      "id": "TransitDetail",
+      "narration": "Transit's first satellite went up in 1960. By 1968 a full constellation was in place, and it kept working for twenty-eight years, until 1996. Surveyors loved it too: it could pin down a spot to within tens of metres."
+    },
+    {
+      "id": "Problem",
+      "narration": "But Transit had limits. A ship had to wait for a satellite to pass overhead, then listen for about fifteen minutes to get a fix. Fine for a submarine at sea. Useless for a fast jet. The military wanted your position anywhere, at any moment."
+    },
+    {
+      "id": "Idea",
+      "core": true,
+      "narration": "Transit was too slow. So in 1973, the US military began something new: GPS. The idea: put super-precise clocks in space. Each satellite broadcasts two things: where it is, and exactly what time it is."
+    },
+    {
+      "id": "LonelyHalls",
+      "narration": "Over Labor Day weekend in 1973, an Air Force colonel, Bradford Parkinson, gathered a small team in a nearly empty Pentagon. They combined ideas from rival projects: the Air Force's Project six twenty-one B, and the Navy's Timation, led by Roger Easton. By December, they had approval."
+    },
+    {
+      "id": "Credit",
+      "narration": "So who invented GPS? People still argue. Parkinson led the program and is often called its father. Roger Easton's son argues the design owed more to his father's Timation. Ivan Getting pushed for it early too. Like most inventions, it had many parents."
+    },
+    {
+      "id": "Orbit",
+      "narration": "GPS satellites fly about twenty thousand kilometres above the ground, circling the Earth roughly twice a day. A full set is twenty-four satellites, spread out so that, from almost anywhere, at least four are in view. And each one carries atomic clocks, the most precise timekeepers we can build."
+    },
+    {
+      "id": "Distance",
+      "core": true,
+      "narration": "Your phone notes when each signal arrives. The delay, times the speed of light, gives your distance to that satellite. With several satellites, those distances cross at one point: you. A clock off by one millionth of a second puts you three hundred metres away."
+    },
+    {
+      "id": "Fourth",
+      "narration": "There is a catch. The clock in your phone is cheap, and never exactly right. So your phone listens to one more satellite, and solves for the time as well. Three for where you are, one for when. That's why GPS needs four."
+    },
+    {
+      "id": "Precision",
+      "narration": "Light is fast. In one billionth of a second, a nanosecond, it travels about thirty centimetres. So every nanosecond of clock error is thirty centimetres of map error. Grace Hopper used to hand out wires that long, to show people what a nanosecond means."
+    },
+    {
+      "id": "SpecialRel",
+      "core": true,
+      "narration": "And this is where Einstein comes in. His special relativity says moving clocks tick slower. GPS satellites race along at about fourteen thousand kilometres an hour, so their clocks lose about seven millionths of a second a day."
+    },
+    {
+      "id": "GeneralRel",
+      "core": true,
+      "narration": "But his general relativity says clocks in weaker gravity tick faster. Twenty thousand kilometres up, they gain about forty-five millionths of a second a day. Put together: thirty-eight millionths fast, every day."
+    },
+    {
+      "id": "TenKm",
+      "core": true,
+      "narration": "Multiply that by the speed of light, and it's about ten kilometres of error, piling up every day. Without Einstein, GPS would go wrong within minutes."
+    },
+    {
+      "id": "Doubt",
+      "core": true,
+      "narration": "Back to 1977. Not everyone believed it. So NTS-2 carried a switch, a frequency synthesizer, to slow its clock if needed. For about twenty days, they left it off, and watched."
+    },
+    {
+      "id": "Result",
+      "core": true,
+      "narration": "The clock ran fast, by about four hundred and forty-two parts in a trillion. Einstein's theory predicted about four hundred and forty-six. Less than one percent apart. Einstein was right, and they flipped the switch."
+    },
+    {
+      "id": "Tuned",
+      "narration": "Today no switch is needed. Each GPS clock is tuned before launch to tick slightly slow. Instead of ten point two three megahertz, it is set to ten point two two nine nine nine nine nine nine five four three. Wrong on the ground. Exactly right in orbit."
+    },
+    {
+      "id": "FirstNavstar",
+      "narration": "The first real GPS satellite, Navstar 1, launched from Vandenberg Air Force Base on the twenty-second of February, 1978. It went up forty-four months after the go-ahead, and Bradford Parkinson himself was the launch commander. More test satellites followed until 1985, proving the idea worked."
+    },
+    {
+      "id": "ForEveryone",
+      "narration": "In 1983, after a Korean airliner strayed into Soviet airspace and was shot down, President Reagan said GPS would be made available to the world. It took twelve more years. On April the twenty-seventh, 1995, GPS became fully operational, with twenty-four satellites."
+    },
+    {
+      "id": "Blur",
+      "narration": "But civilians got a blurred signal. The military added deliberate errors, called Selective Availability. On President Clinton's order, the blur was switched off just after midnight on the second of May, 2000. Overnight, ordinary receivers became accurate to ten or twenty metres. That opened the door for GPS in cars, and later in phones."
+    },
+    {
+      "id": "Callback",
+      "core": true,
+      "narration": "Today, every GPS clock is tuned slightly slow before launch, so in orbit, Einstein makes it right. Next time your phone finds you, remember that switch from 1977. A theory of light and gravity keeps your blue dot in place."
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: the Y2K bug. The disaster that never happened, and the reason why."
+    }
+  ]
+}

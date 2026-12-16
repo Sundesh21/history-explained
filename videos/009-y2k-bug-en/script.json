@@ -1,0 +1,126 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "core": true,
+      "narration": "December the thirty-first, 1999. Seven in the evening in Washington. Midnight in Greenwich. At a secret American ground station, the pictures from spy satellites suddenly stop. The satellites are fine. The computers on the ground have failed."
+    },
+    {
+      "id": "Reveal",
+      "core": true,
+      "narration": "It was the Y2K bug, the one the whole world feared. Yet almost everywhere else, the lights stayed on. So was it all a hoax? To find out, we have to go back, to a small piece of card."
+    },
+    {
+      "id": "Cards",
+      "core": true,
+      "narration": "In the 1950s and sixties, data often lived on punched cards, just eighty columns wide, and memory was expensive. So programmers dropped the nineteen. 1957 became fifty-seven. Back then, it was a sensible choice."
+    },
+    {
+      "id": "Bemer",
+      "narration": "One man saw the danger early. In the late fifties, Bob Bemer of IBM helped a group of Mormons who wanted computers for a huge family history project. Family trees cross centuries, so two digits were useless. Bemer found a way to store all four. He warned about the year 2000 in print in 1971, and again in 1979. Hardly anyone listened."
+    },
+    {
+      "id": "Standard",
+      "narration": "The US government had its chance too. In 1967, the White House asked its standards bureau to settle how dates should be written. According to Time magazine, the Pentagon pushed back, and the bureau kept two digits. Thirty-two years later, it was the Pentagon whose satellite pictures went dark."
+    },
+    {
+      "id": "Maths",
+      "core": true,
+      "narration": "Here's the trap. To work out your age, a computer subtracts. Born in sixty-five, and it's now ninety-nine? Thirty-four. Correct. One second later, the year is zero zero. To the computer, that looks like 1900. Your age? Minus sixty-five."
+    },
+    {
+      "id": "Bandar",
+      "core": true,
+      "narration": "It was already going wrong. In the early nineties, in Winona, Minnesota, Mary Bandar was invited to kindergarten. The computer saw a birth year ending in eighty-eight. Mary was a hundred and four years old."
+    },
+    {
+      "id": "Early",
+      "narration": "She wasn't alone. In 1997, Newsweek reported that computers at Marks and Spencer, in Britain, had ordered tons of corned beef destroyed, believing it was more than a hundred years old. And Visa had to tell its banks to stop issuing cards that expired after 1999, because some shop machines couldn't read them."
+    },
+    {
+      "id": "Chrysler",
+      "core": true,
+      "narration": "In 1997, the car maker Chrysler ran a test. At a plant in Michigan, they set the clocks to December the thirty-first, 1999. The security system locked down. Nobody could get in or out."
+    },
+    {
+      "id": "DeJager",
+      "narration": "The alarm had been ringing for a while. In September 1993, a consultant named Peter de Jager published a three-page warning in the magazine Computerworld. Its title was Doomsday 2000. His first guess was that repairs would cost fifty to seventy billion dollars. It was far too low. Later estimates for the whole world ran from three hundred to five hundred billion."
+    },
+    {
+      "id": "Scale",
+      "core": true,
+      "narration": "The fix sounds easy: just add two digits. But dates were buried in billions of lines of old code, often written by people long gone. And this was one deadline nobody could move."
+    },
+    {
+      "id": "SocialSecurity",
+      "narration": "The ones who started early did best. America's Social Security Administration began in 1989, with a whole decade to spare. It had more than three hundred critical systems, over thirty-five million lines of code, and seven hundred programmers. By October 1998, every payment was already running through repaired computers."
+    },
+    {
+      "id": "Fixes",
+      "core": true,
+      "narration": "There were two main fixes. The proper way: rewrite every date with four digits. Slow, and expensive. Or a shortcut, called windowing. Pick a cut-off, like twenty. Below it means two thousand and something. Anything else, nineteen hundred and something."
+    },
+    {
+      "id": "Cost",
+      "core": true,
+      "narration": "In the United States alone, the repairs cost about a hundred billion dollars. Programmers checked banks, power stations, phones and planes, one date at a time."
+    },
+    {
+      "id": "Koskinen",
+      "narration": "President Clinton put one man in charge: John Koskinen, known as the Y2K czar. To prove it was safe to fly, he announced he would spend New Year's Eve in the air, on the last flight of 1999 from Washington to New York. In the government's coordination centre, about a hundred information desks were ready."
+    },
+    {
+      "id": "Midnight",
+      "core": true,
+      "narration": "Then the night arrived. New Zealand was the first industrial nation to reach midnight. The lights stayed on. Then Australia. Japan. Europe. America. Planes kept flying. No disaster."
+    },
+    {
+      "id": "Satellite",
+      "core": true,
+      "narration": "Except at that ground station. The pictures were gone for hours, and it took about two days to get back to normal. The Pentagon's explanation? The Y2K repair itself. They had tested it piece by piece, but never the whole system together."
+    },
+    {
+      "id": "Small",
+      "narration": "There were smaller slips too. Near Albany, New York, a man returned a video, and the computer said it was a hundred years late. The fee: ninety-one thousand, two hundred and fifty dollars. And for about forty-five minutes, a countdown website of the US Naval Observatory, the home of America's master clock, gave the year as nineteen thousand, one hundred."
+    },
+    {
+      "id": "Serious",
+      "narration": "Some were more serious. Computer scientist Martyn Thomas lists fifteen nuclear reactor shutdowns, in Spain, Ukraine, Japan and the United States. In Britain, systems that measure visibility on runways stopped at four in the morning, with no risk to any aircraft. These were real failures. They were just small enough, and few enough, to handle."
+    },
+    {
+      "id": "LeapDay",
+      "narration": "And there was a second trap, two months later. Century years are normally not leap years. 1900 wasn't one. But if the year divides by four hundred, it is. So 2000 had a February the twenty-ninth, and any program that knew only half the rule would get it wrong. That day had been tested for, too."
+    },
+    {
+      "id": "Hoax",
+      "core": true,
+      "narration": "Because so little broke, many people decided Y2K had been a hoax. But when prevention works, nothing happens. And then it looks as if there was never any danger."
+    },
+    {
+      "id": "Debate",
+      "narration": "Was some of the money wasted? Almost certainly. Leon Kappelman, an expert who worked on Y2K, estimated that eighty to ninety percent was well spent. So some wasn't. And places that started late often got off lightly, partly because they could use fixes and tools that others had already paid for."
+    },
+    {
+      "id": "Meters",
+      "narration": "And the shortcut came back to bite. Many of those windows had been set to run out in 2020. That New Year's Day, old date limits broke software again. In New York City, about fourteen thousand parking meters stopped taking cards, because of a security setting that ended on the first of January, 2020."
+    },
+    {
+      "id": "Y2038",
+      "narration": "The next one already has a date. Many older systems count time as seconds since 1970, in a number with only thirty-two bits. On the nineteenth of January 2038, at three fourteen and seven seconds, that counter is full. One second later, it jumps back to December 1901. Engineers are already moving to sixty-four bits."
+    },
+    {
+      "id": "Callback",
+      "core": true,
+      "narration": "So remember that silent ground station. It's a glimpse of what could have happened everywhere. It didn't, because thousands of people spent years fixing dates. Nobody throws a parade for the crash that never came. Maybe we should."
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: a young inventor on a Miami beach drags his fingers through the sand, and draws something that's now on almost everything you buy."
+    }
+  ]
+}

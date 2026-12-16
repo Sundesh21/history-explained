@@ -1,0 +1,30 @@
+{
+  "title": "Was Y2K a Hoax? Ask America's Spy Satellites",
+  "description": "At midnight Greenwich time on New Year's Eve 1999, a secret US ground station stopped processing pictures from spy satellites. Almost everywhere else, the lights stayed on. This is the true story of the Y2K bug: where it came from, how it was fixed, and why a disaster that didn't happen got called a hoax.\n\nIn this episode: 80-column punched cards and the missing \"19\", Bob Bemer's early warnings, the 104-year-old invited to kindergarten, the Chrysler plant that locked its doors, how windowing works, the roughly $100 billion US repair bill, what really broke on January 1, 2000, the leap-year trap, and the next date problem in 2038.\n\n{chapters}\n\nSources\n- US Department of Defense news briefings, 1 and 4 January 2000 (via Federation of American Scientists, sgp.fas.org)\n- Steven Lee Myers, The New York Times, 2 January 2000 (via sgp.fas.org): ground station failure at 7 p.m. Eastern, midnight GMT\n- Voice of America, 13 January 2000 (via irp.fas.org): Pentagon spokesman Ken Bacon on the Y2K patch\n- Martyn Thomas, \"What Really Happened in Y2K?\", Gresham College lecture, 4 April 2017\n- Chris Taylor, \"The History and the Hype\", TIME, 18 January 1999\n- Computer History Museum, Guide to the Robert (Bob) Bemer papers\n- The Irish Times, \"The return of a living legend\", 11 May 1998 (Chrysler test, Bemer)\n- Steven Levy, \"The Day the World Shuts Down\", Newsweek, 2 June 1997\n- Computerworld: \"Early warning signs: Y2K glitches\"; \"Have we learned nothing from Y2K?\" (1 January 2000); \"Y2K glitch a 'black eye' for Naval Observatory\" (1 January 2000); \"Senate: Y2K fixes worth the billions spent\" (6 March 2000)\n- US Social Security Administration, \"SSA is Y2K OK\", 21 December 1999, and testimony of 14 May 1996\n- US Department of Commerce, \"The Economics of Y2K and the Impact on the United States\", 17 November 1999\n- Farhad Manjoo, \"Was Y2K a Waste?\", Slate, 11 November 2009\n- Government Executive, \"Y2K czar to fly New Year's Eve\", 22 March 1999; Nextgov, \"John Koskinen: Y2K revisited\", 2012\n- Deseret News / AP, \"Y2K bug tags video with 100-year late fee\", 4 January 2000\n- RNZ, \"Inside RNZ on the night of Y2K\", 28 December 2024\n- NBC New York, 3 January 2020, and The New Stack, 19 January 2020 (parking meters, 2020 windows)\n- Wikipedia, \"Peter de Jager\" and \"Year 2038 problem\"\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
+  "tags": ["Y2K", "Y2K bug", "millennium bug", "year 2000 problem", "was Y2K a hoax", "Y2K explained", "Bob Bemer", "Peter de Jager", "spy satellites", "windowing", "year 2038 problem", "computer history", "history explained"],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "December 31, 1999",
+    "Cards": "The missing 19",
+    "Bemer": "The man who warned us",
+    "Maths": "Why 00 breaks things",
+    "Bandar": "Kindergarten at 104",
+    "Chrysler": "The locked car plant",
+    "Scale": "The immovable deadline",
+    "Fixes": "How it was fixed",
+    "Cost": "The bill",
+    "Koskinen": "The Y2K czar",
+    "Midnight": "Midnight",
+    "Satellite": "Why the pictures stopped",
+    "Small": "What else broke",
+    "LeapDay": "The leap-year trap",
+    "Hoax": "Was it a hoax?",
+    "Meters": "The shortcut bites back",
+    "Y2038": "The next one: 2038",
+    "Callback": "The crash that never came",
+    "NextTime": "Next time"
+  },
+  "hashtags": ["#y2k", "#computerhistory"],
+  "short": {"title": "Y2K Wasn't a Hoax. Ask the Spy Satellites", "overlay": "Y2K was not a hoax"}
+}

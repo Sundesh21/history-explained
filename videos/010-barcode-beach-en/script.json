@@ -1,0 +1,117 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "core": true,
+      "narration": "June the twenty-sixth, 1974. Eight in the morning, in Troy, Ohio. At a Marsh supermarket, a pack of Juicy Fruit gum slides over a small glass window. A red light flickers. Beep. Sixty-seven cents appears on the till. Nobody typed a thing."
+    },
+    {
+      "id": "Reveal",
+      "core": true,
+      "narration": "It was the first product ever sold with a scanned barcode. But those stripes were invented twenty-six years earlier, by a man sitting on a beach. To understand how, we have to go back to Philadelphia, in 1948."
+    },
+    {
+      "id": "Problem",
+      "core": true,
+      "narration": "At the Drexel Institute of Technology, a student named Bernard Silver overheard the boss of a supermarket chain asking a dean for a machine that could read what shoppers bought, automatically. The dean said no. Silver told his friend, Joe Woodland."
+    },
+    {
+      "id": "Checkout",
+      "narration": "Why did a grocer care so much? Because every checkout was a human calculator. The cashier read a price sticker, typed it in by hand, and moved to the next item. Every mistake cost the shop money. And every queue made customers wait."
+    },
+    {
+      "id": "Ink",
+      "narration": "Silver and Woodland's first idea was ink that glows under ultraviolet light. It worked, sort of. But the ink faded, and it was expensive. Woodland was convinced the problem could be solved. So he took some money he had made on the stock market, quit his teaching job, and moved into his grandfather's apartment in Florida, to think."
+    },
+    {
+      "id": "Morse",
+      "core": true,
+      "narration": "Woodland knew Morse code, where just two shapes, a dot and a dash, can spell every letter. One winter day in Florida, sitting on the beach, he pushed four fingers into the sand and drew dots and dashes."
+    },
+    {
+      "id": "Sand",
+      "core": true,
+      "narration": "Then he pulled his fingers down towards him. As he later put it, I just extended the dots and dashes downwards and made narrow lines and wide lines out of them. The first barcode, drawn in sand."
+    },
+    {
+      "id": "Bullseye",
+      "core": true,
+      "narration": "But a can can face any way. So Woodland bent the lines into circles, like a target. A bullseye looks the same from every direction."
+    },
+    {
+      "id": "Prototype",
+      "narration": "To read it, the pair borrowed an idea from the cinema. In early sound films, the soundtrack was a strip of light and dark printed beside the pictures. Silver and Woodland shone a five-hundred-watt bulb at their stripes, onto an RCA nine-three-five tube from that world of movie sound. It worked, but the light was so hot it nearly set the paper on fire."
+    },
+    {
+      "id": "Patent",
+      "core": true,
+      "narration": "They filed a patent in October 1949, granted in 1952. But reading it needed a huge lamp and expensive electronics, and no shop had a computer. So they sold the patent, for fifteen thousand dollars."
+    },
+    {
+      "id": "Silver",
+      "narration": "The buyer was the electronics company Philco, which sold it to RCA the same year. Then the story went quiet. Bernard Silver died in 1963, aged just thirty-eight. He never saw a barcode in a shop. The patent ran out in 1969."
+    },
+    {
+      "id": "KarTrak",
+      "narration": "Meanwhile, stripes did go to work, on the railways. An engineer named David Collins, at Sylvania, designed coloured stripe labels for freight wagons, called KarTrak. From 1967, American railroads required them. But trains are dirty. Too many labels couldn't be read, and by about 1977 the system was abandoned."
+    },
+    {
+      "id": "Laser",
+      "narration": "What changed? First, the laser, built in 1960. A mirror could sweep its thin, bright beam across a label in a split second, and a light sensor saw the reflection: dark bar, white gap, dark bar. Second, computers became small and cheap enough to look up a price instantly. Suddenly, supermarkets wanted barcodes badly."
+    },
+    {
+      "id": "Kroger",
+      "narration": "In 1970, the American grocery industry set up a committee to agree on one code for every product. RCA, now owner of the bullseye idea, was ready. In July 1972, it began an eighteen-month test of bullseye scanners in a Kroger store in Cincinnati."
+    },
+    {
+      "id": "Smudge",
+      "core": true,
+      "narration": "By the early 1970s, lasers and cheaper computers had made scanning possible. But the bullseye had a weakness. Printing presses smear ink in the direction the paper runs, and a smeared circle is misread. IBM engineer George Laurer used straight bars instead. Printed along the run, a smear just makes them longer."
+    },
+    {
+      "id": "UPC",
+      "core": true,
+      "narration": "In April 1973, the American grocery industry chose IBM's design: the Universal Product Code. Woodland, by then at IBM, had helped. His beach idea, in a straight line."
+    },
+    {
+      "id": "HowItWorks",
+      "core": true,
+      "narration": "Under the stripes are twelve digits: the type of product, five for the maker, five for the item, and a check digit. Each digit is two bars and two gaps. The laser just measures their widths."
+    },
+    {
+      "id": "CheckDigit",
+      "narration": "That last check digit catches mistakes. Add up the digits in the odd positions and multiply by three. Add the even ones. The check digit is whatever brings the total up to a round ten. If one stripe is misread, the sum no longer fits, and the scanner simply tries again."
+    },
+    {
+      "id": "Upside",
+      "narration": "And the bullseye's old problem, direction, was solved another way. The tall bars at the edges and in the middle tell the scanner where the code starts. The digits on the left are drawn slightly differently from those on the right. So even upside down, the scanner knows which way it is reading."
+    },
+    {
+      "id": "FirstScan",
+      "core": true,
+      "narration": "Which brings us back to Troy, Ohio. That morning, the store had brand new laser scanners. The gum slid across the glass, and the computer found sixty-seven cents. A pack of gum had become history."
+    },
+    {
+      "id": "Slow",
+      "narration": "Not everyone cheered. Some shoppers feared they would no longer see prices, and some even called the code the mark of the beast. Shops hesitated too. By the end of the 1970s, only about one percent had scanners. Around a decade later, more than half of American grocery stores were using them."
+    },
+    {
+      "id": "Woodland",
+      "narration": "Joe Woodland stayed at IBM until 1987. In 1992, he received America's National Medal of Technology. He died in December 2012, aged ninety-one, long after his lines in the sand had covered the world."
+    },
+    {
+      "id": "Today",
+      "core": true,
+      "narration": "Today, barcodes are scanned about ten billion times a day, on food, parcels, medicines and boarding passes. And every beep began with four fingers in the sand."
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: why every town once had its own noon, and how the railways forced the whole world to set its clocks by time zones."
+    }
+  ]
+}

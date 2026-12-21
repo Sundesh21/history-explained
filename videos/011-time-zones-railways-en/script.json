@@ -1,0 +1,120 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "core": true,
+      "narration": "November the eighteenth, 1883. In Room forty-eight of the Western Union building in New York, James Hamblet stops the pendulum of the clock that sets the city's time. It hangs still for three minutes and fifty-eight seconds. Then he lets it swing again."
+    },
+    {
+      "id": "Reveal",
+      "core": true,
+      "narration": "He had just moved New York onto a new time. That day, across America, noon came twice. It was the birth of time zones. To understand why, we have to go back to when every town had its own noon."
+    },
+    {
+      "id": "SunTime",
+      "core": true,
+      "narration": "For most of history, noon was simple: the moment the sun stood highest in your sky. But the Earth turns, so that moment slides west, about four minutes for every degree. A town a little further east had an earlier noon."
+    },
+    {
+      "id": "TownClock",
+      "narration": "So every town set its own clocks by the sun, often with a sundial. The clock on the church or the town hall was the official time, and everyone set their watches by it. Your time was your town's time, and that was enough, because almost nobody travelled fast."
+    },
+    {
+      "id": "Bristol",
+      "narration": "In England, Bristol lies about two and a half degrees west of London, so its clocks ran about ten minutes behind. Plymouth was about sixteen and a half minutes behind. For centuries, nobody minded. A coach between the cities took many hours. Ten minutes were lost in the dust of the road."
+    },
+    {
+      "id": "Trains",
+      "core": true,
+      "narration": "Then came the railways. Now a train crossed a country in hours, and every station kept its own clock. Timetables turned into puzzles, and passengers missed trains. On a single track, two trains on different times could meet head on."
+    },
+    {
+      "id": "GreatWestern",
+      "narration": "Britain fixed it first. In November 1840, the Great Western Railway put its timetable on London time. In 1845, Henry Booth, a railway man from Liverpool, asked Parliament for one uniform time. And in 1847, the Railway Clearing House asked every station to use Greenwich time."
+    },
+    {
+      "id": "TwoHands",
+      "narration": "Some towns resisted giving up their own time. The clock on the Exchange in Bristol got a second minute hand: one for Bristol, one for London. Still, by the mid eighteen-fifties, almost every town had switched, and in 1880, Greenwich Mean Time became the legal time of Great Britain."
+    },
+    {
+      "id": "America",
+      "core": true,
+      "narration": "America was a much bigger problem. Across the country, the sun's noon differs by almost four hours. Thousands of towns kept their own time, and railroads ran on dozens more. From Boston to the west coast, you could pass through about twenty different times."
+    },
+    {
+      "id": "Clocks",
+      "narration": "Michigan alone had twenty-seven local times. Illinois had twenty-seven. Indiana had twenty-three. A railroad timetable had to say whose time it was using, and travellers had to do the sums themselves."
+    },
+    {
+      "id": "Fleming",
+      "core": true,
+      "narration": "In 1876, Canadian railway engineer Sandford Fleming missed a train in Ireland: the printed timetable said p.m. instead of a.m. He began campaigning for one time system for the whole world, with twenty-four zones."
+    },
+    {
+      "id": "CosmicTime",
+      "narration": "His first idea was a single twenty-four hour clock for the whole planet, which he called cosmic time. Then he added local zones, one for each hour, each fifteen degrees wide. He even had a watch made that showed both. In America, a school principal named Charles Dowd had been pushing railroad zones since around 1870."
+    },
+    {
+      "id": "Allen",
+      "core": true,
+      "narration": "In the end, the railroads didn't wait for governments. Their General Time Convention asked its secretary, William F. Allen, for a plan. In October 1883, in Chicago, they voted for it. The new time would start on November the eighteenth."
+    },
+    {
+      "id": "HowZones",
+      "core": true,
+      "narration": "Here is how it works. The Earth turns three hundred and sixty degrees in twenty-four hours: fifteen degrees every hour. So pick a line every fifteen degrees, and everyone near it uses that line's sun time. Neighbouring zones are exactly one hour apart."
+    },
+    {
+      "id": "Meridians",
+      "narration": "Allen's zones were set by the sun on lines seventy-five, ninety, one hundred and five, and one hundred and twenty degrees west of Greenwich: Eastern, Central, Mountain and Pacific, plus one more for eastern Canada. The borders bent to follow railroad junctions, not straight lines."
+    },
+    {
+      "id": "TwoNoons",
+      "core": true,
+      "narration": "New York sits just east of the seventy-five degree line, so its new time was almost four minutes behind the old. At noon by the old time, church bells rang. Four minutes later, they rang again, and a ball dropped on the Western Union building. Noon, again."
+    },
+    {
+      "id": "Newspaper",
+      "narration": "The New York Times described the change. Hamblet, the superintendent of the Time Telegraph Company, had stopped his standard clock at nine o'clock, local time. The New York Central Railroad switched at ten. And the Western Union time ball fell at the new twelve o'clock, so that ships in the harbour could set their clocks too."
+    },
+    {
+      "id": "Telegraph",
+      "narration": "To get every clock right, observatories sent the exact time down the telegraph wires. The Naval Observatory in Washington and the Allegheny Observatory in Pittsburgh helped send the signal. In Boston, a time ball dropped and fire alarm bells sounded the new noon."
+    },
+    {
+      "id": "NotALaw",
+      "narration": "But here's the strange part. None of this was a law. It was the railroads' decision. Some towns kept their own time for years. The United States only made time zones official in 1918, with the Standard Time Act. The same law also brought daylight saving time to America for the first time."
+    },
+    {
+      "id": "Meridian",
+      "core": true,
+      "narration": "In October 1884, twenty-six countries met in Washington and chose Greenwich as the world's prime meridian, by twenty-two votes to one. Many people say this conference created the world's time zones. It didn't. Countries adopted them one by one, over decades."
+    },
+    {
+      "id": "Votes",
+      "narration": "The one vote against came from San Domingo, today the Dominican Republic. France and Brazil abstained. And the conference said clearly that each country could keep its own local time if it wished."
+    },
+    {
+      "id": "India",
+      "narration": "India adopted Indian Standard Time, five and a half hours ahead of Greenwich, on the first of January 1906. Its line runs near Mirzapur, in Uttar Pradesh. But Calcutta kept its own time until 1948, and Bombay until 1955."
+    },
+    {
+      "id": "Nepal",
+      "narration": "And Nepal? Until 1920 it used Kathmandu's own sun time, then India's. In 1986 it moved its clocks fifteen minutes forward, to five hours and forty-five minutes ahead of Greenwich, set by a line through the peak of Gauri Shankar. It is one of the very few zones on a quarter hour."
+    },
+    {
+      "id": "Today",
+      "core": true,
+      "narration": "Today, your phone changes time zone the moment you land. It is following an idea from the railways, and from the day a man in New York stopped a clock, and noon came twice."
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: the very first email, and how a little-used key on the keyboard, the at sign, ended up in every address on Earth."
+    }
+  ]
+}

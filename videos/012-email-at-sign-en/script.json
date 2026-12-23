@@ -1,0 +1,121 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "core": true,
+      "narration": "Late 1971, Massachusetts. Two big computers stand in one room, about ten feet apart. An engineer types a line of gibberish on one keyboard, rolls his chair across the room, and checks the other."
+    },
+    {
+      "id": "Reveal",
+      "core": true,
+      "narration": "That gibberish was the first email sent from one computer to another. The engineer was Ray Tomlinson, and to address it, he rescued a forgotten symbol: the at sign. To understand why, we have to go back a few years."
+    },
+    {
+      "id": "TimeSharing",
+      "core": true,
+      "narration": "In the 1960s, a computer filled a room and cost a fortune. So dozens of people shared one machine, each typing at their own terminal. It was called time-sharing."
+    },
+    {
+      "id": "Mailbox",
+      "core": true,
+      "narration": "On a shared machine, leaving a note was easy. In 1965 at MIT, Tom Van Vleck and Noel Morris wrote a MAIL command that dropped your message into a file in another user's folder. So email already existed, but only inside one computer."
+    },
+    {
+      "id": "Arpanet",
+      "narration": "Then, in 1969, the ARPANET switched on, a network paid for by the US Defense Department to link research computers. Each site plugged in through a small machine called an IMP, a kind of early router. A company in Massachusetts built those IMPs. It was called BBN."
+    },
+    {
+      "id": "Problem",
+      "core": true,
+      "narration": "Then networks arrived, and the ARPANET linked computers across America. That raised a new question: how do you send a note to someone whose mailbox sits on a different computer, hundreds of miles away?"
+    },
+    {
+      "id": "Ray",
+      "narration": "Ray Tomlinson was born in 1941 in Amsterdam, a small town in New York State. He studied at MIT and joined BBN in 1967. There he worked on TENEX, an operating system for big DEC computers called PDP-10s, the same machines that sat on the ARPANET. In 1971, his job was to find something interesting to do with that network."
+    },
+    {
+      "id": "TwoPrograms",
+      "core": true,
+      "narration": "At BBN, Tomlinson had two programs in front of him. SNDMSG left messages for people on the same machine. CPYNET copied files from one computer to another across the network. In late 1971, he joined the two together."
+    },
+    {
+      "id": "Machines",
+      "narration": "His test lab was simple. One PDP-10, called BBN A, had sixty-four thousand words of memory. The smaller one, BBN B, had forty-eight thousand. They were connected only through the ARPANET, so a message had to leave one machine, travel the network, and come back into the other. The two keyboards were about ten feet apart, so he could wheel his chair from one to the other."
+    },
+    {
+      "id": "Address",
+      "core": true,
+      "narration": "But now an address needed two parts: who the person is, and which computer they are on. He needed one character to sit between them, a character that would never appear in anyone's name."
+    },
+    {
+      "id": "Keyboard",
+      "core": true,
+      "narration": "He looked at his keyboard, a Teletype Model 33. Above the letter P sat a symbol almost nobody used: the at sign, an old merchants' sign. It made perfect sense. The user is at that host. Name, at sign, computer."
+    },
+    {
+      "id": "WhyAt",
+      "narration": "Why not another key? Tomlinson said he could have used an equals sign, but that would not have made much sense. The at sign was, as he put it, the only preposition on the keyboard. It even reads like a sentence: Ray, at BBN."
+    },
+    {
+      "id": "Multics",
+      "narration": "But one group was not happy. On another big system called Multics, the at sign already had a job: pressing it deleted the whole line you were typing. Multics users could not simply type an address. They had to send their mail with a workaround instead."
+    },
+    {
+      "id": "Gibberish",
+      "core": true,
+      "narration": "So what did the first message say? Nobody knows. Tomlinson later said the test messages were entirely forgettable, and so he forgot them. Most likely something like QWERTYUIOP, the top row of letters. The famous first words are only a guess."
+    },
+    {
+      "id": "Spread",
+      "core": true,
+      "narration": "But it worked. The feature shipped with the next version of TENEX in early 1972, and people across the network began writing to each other. Email quickly became one of the main reasons people used the ARPANET."
+    },
+    {
+      "id": "Standard",
+      "narration": "Others built on it. New programs let you list your messages, reply with one command, and file them away. And in 1973, network designers agreed on one rule for mail across the whole network: the address would be written user, at sign, host."
+    },
+    {
+      "id": "Lapi",
+      "narration": "But where did the at sign come from? One famous early example is a letter written on the fourth of May, 1536, by Francesco Lapi, a merchant from Florence. Writing from Seville, he reported that an amphora of wine sold for seventy or eighty ducats, and for amphora, he wrote at sign."
+    },
+    {
+      "id": "Arroba",
+      "narration": "In Spanish and Portuguese, the sign is still called arroba, an old unit of weight of about twenty-five pounds, from the Arabic for a quarter. A mark like it appears in a register from Aragon in 1448, recording a shipment of wheat. Traders across the Mediterranean knew it long before computers."
+    },
+    {
+      "id": "Amen",
+      "narration": "There may be even older relatives. In a Bulgarian translation of a Greek chronicle, made in 1345, the first letter of the word amen is drawn with a curl that looks just like an at sign. Whether it is the same symbol or just a fancy letter, nobody can say for sure."
+    },
+    {
+      "id": "Merchants",
+      "narration": "For centuries, traders used it for prices: twelve apples at sign one dollar meant twelve apples at the rate of one dollar each. That is how it reached the typewriter. One appears on an 1889 Hammond typewriter, and from 1900 on the popular Underwood Number 5. Then it came to computer keyboards."
+    },
+    {
+      "id": "Names",
+      "narration": "Thanks to email, the whole world now types it, and almost every language gave it a nickname. In Italian it is a snail. In Dutch, a monkey's tail. In German, a spider monkey. In Hebrew, a strudel. In Danish, an elephant's trunk."
+    },
+    {
+      "id": "HowItWorks",
+      "core": true,
+      "narration": "It still works the same way. In an address like ravi at example dot com, the part before the at sign is the person. The part after is where their mailbox lives. Your mail server finds that domain's mail server and hands the message over."
+    },
+    {
+      "id": "Legacy",
+      "narration": "In 2010, the Museum of Modern Art in New York added the at sign to its design collection. In 2012, Tomlinson joined the first class of the Internet Hall of Fame. He died in March 2016, aged seventy-four."
+    },
+    {
+      "id": "Callback",
+      "core": true,
+      "narration": "So the next time you type an email address, remember that room in 1971. Two computers, ten feet apart, a forgotten test message, and a forgotten symbol that got a new job: telling the world where you are."
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: November 1988. A student's small program escapes onto the internet, copies itself again and again, and thousands of computers slow to a crawl. The story of the Morris worm, the day the internet got sick."
+    }
+  ]
+}

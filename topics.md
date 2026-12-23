@@ -14,7 +14,7 @@ Add, remove or reorder freely.
 - [x] The Y2K problem: disaster that didn't happen, and why → videos/009-y2k-bug-en
 - [x] How the barcode was invented on a beach → videos/010-barcode-beach-en
 - [x] Why time zones exist (railways and "noon chaos") → videos/011-time-zones-railways-en
-- [ ] How the first email got its @ sign
+- [x] How the first email got its @ sign → videos/012-email-at-sign-en
 - [ ] The Morris worm: the day the internet got sick (1988)
 - [ ] How Unicode saved every language on your phone
 - [ ] Why planes don't crash into each other: the birth of air traffic control

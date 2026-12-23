@@ -1,0 +1,57 @@
+{
+  "title": "The First Email Was Gibberish. Its @ Was Centuries Old",
+  "description": "In late 1971, Ray Tomlinson sent a forgettable test message between two computers ten feet apart, and the first network email was born. To address it, he picked a little-used symbol from his Teletype keyboard, a merchants' sign that is centuries old: @.\n\nIn this episode: time-sharing computers, the 1965 MIT MAIL command, the ARPANET and BBN's IMPs, how SNDMSG and CPYNET became network email, why @ won over the equals sign, the Multics users who could not type it, the myth of \"QWERTYUIOP\", Francesco Lapi's 1536 letter about amphorae of wine, the Spanish arroba, a curly amen from 1345, @ on typewriters, its nicknames around the world, and how an email address works today.\n\n{chapters}\n\nSources\n- Wikipedia: \"Ray Tomlinson\", \"SNDMSG\", \"At sign\", \"History of email\"\n- Tom Van Vleck, \"The History of Electronic Mail\" (multicians.org/thvv/mail-history.html)\n- Internet Hall of Fame (Internet Society), article on Ray Tomlinson by Cade Metz (30 July 2012)\n- NPR, \"The Man Who Made You Put Away Your Pen\" (15 November 2009)\n- NPR, \"In Memoriam: Ray Tomlinson, Who Put The @ Sign In Your Email\" (7 March 2016)\n- InfoWorld, \"Ray Tomlinson, email inventor who picked the @ sign for addresses, dies\" (7 March 2016)\n- Smithsonian Magazine, \"The Accidental History of the @ Symbol\" (September 2012)\n- Keith Houston, Shady Characters, \"The @ symbol, part 2 of 2\" (2011)\n- Word to the Wise, \"The origins of network mail\" (2014)\n- History-Computer, \"The First E-mail Message of Ray Tomlinson\"\n- MoMA, Paola Antonelli, \"@ at MoMA\"; NPR, \"Museum's New Acquisition: The 'At' Sign\" (24 March 2010)\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
+  "tags": [
+    "email history",
+    "first email",
+    "who invented email",
+    "Ray Tomlinson",
+    "at sign",
+    "@ symbol history",
+    "why email uses @",
+    "ARPANET",
+    "BBN",
+    "TENEX",
+    "SNDMSG",
+    "QWERTYUIOP",
+    "arroba",
+    "how email works",
+    "history explained"
+  ],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "Late 1971",
+    "TimeSharing": "One computer, many people",
+    "Mailbox": "Email before networks",
+    "Arpanet": "The ARPANET and BBN",
+    "Problem": "A new question",
+    "Ray": "Ray Tomlinson",
+    "TwoPrograms": "SNDMSG + CPYNET",
+    "Machines": "Two machines, ten feet apart",
+    "Address": "An address needs two parts",
+    "Keyboard": "The key above P",
+    "WhyAt": "Why not the equals sign?",
+    "Multics": "The users who couldn't type @",
+    "Gibberish": "What did the first email say?",
+    "Spread": "It worked",
+    "Standard": "user@host becomes the rule",
+    "Lapi": "A letter from 1536",
+    "Arroba": "The arroba",
+    "Amen": "A 1345 amen",
+    "Merchants": "At the rate of",
+    "Names": "Snail, monkey, strudel",
+    "HowItWorks": "How an address works today",
+    "Legacy": "A sign in a museum",
+    "Callback": "Where you are",
+    "NextTime": "Next time"
+  },
+  "hashtags": [
+    "#email",
+    "#techhistory"
+  ],
+  "short": {
+    "title": "Why Every Email Address Has an @",
+    "overlay": "Nobody remembers the first email"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "language": "en",
+  "music": "assets/music/moods/mystery-drone.mp3",
+  "music_volume": 0.12,
+  "scenes": [
+    {
+      "id": "Hook",
+      "core": true,
+      "narration": "November 1988, a Wednesday evening. In computer rooms across America, machines start to slow down. Then slower. Then they stop answering at all. Engineers kill a strange program, and minutes later it is back."
+    },
+    {
+      "id": "Reveal",
+      "core": true,
+      "narration": "Nobody was breaking in by hand. A program was copying itself from computer to computer, all on its own. It was a worm, written by a student. To understand how, we have to go back to the internet of 1988."
+    },
+    {
+      "id": "Internet1988",
+      "core": true,
+      "narration": "Back then, the internet was small and friendly. Perhaps sixty thousand computers, mostly at universities and research labs. People knew each other, many machines trusted their neighbours, and security was an afterthought."
+    },
+    {
+      "id": "WormVsVirus",
+      "narration": "Newspapers called it a virus, but that is not quite right. A virus hides inside another program and waits for you to run it. A worm is a complete program that travels on its own, through the network, from one machine to the next, with nobody clicking anything."
+    },
+    {
+      "id": "Morris",
+      "core": true,
+      "narration": "At Cornell University, a first-year graduate student named Robert Tappan Morris wrote a small program with one job: get into another computer, copy itself there, and then do it again."
+    },
+    {
+      "id": "Father",
+      "narration": "There was an irony. His father, also named Robert Morris, had worked on the Unix operating system at Bell Labs. In 1988 he was chief scientist at the National Computer Security Center, part of America's National Security Agency. His son was about to show how weak computer security really was."
+    },
+    {
+      "id": "Doors",
+      "core": true,
+      "narration": "To get in, the worm tried several doors. A debug mode in sendmail, the program that delivered email. A flaw in finger, a service that shows who is logged in. Computers that trusted each other without passwords. And weak passwords it could guess."
+    },
+    {
+      "id": "Sendmail",
+      "narration": "The first door was sendmail. On many machines its debug mode was switched on by default. Through it, a stranger could hand sendmail a list of commands instead of a letter, and sendmail would run them. The worm used it to send a tiny grappling hook program, which then pulled over the rest of the worm."
+    },
+    {
+      "id": "Finger",
+      "narration": "The second door was finger. It read your request into a fixed-size box of memory without checking its length. The worm sent a request far too long. The extra bytes spilled past the box and overwrote what the computer would do next. This trick is called a buffer overflow."
+    },
+    {
+      "id": "Passwords",
+      "narration": "The third trick was guessing. The worm tried no password at all, then the user's name, the name twice, the name backwards. Then it worked through its own list of four hundred and thirty-two words, and finally the computer's whole dictionary."
+    },
+    {
+      "id": "Hiding",
+      "narration": "It also tried to hide. It named itself s h, like the ordinary command shell, so it looked harmless in the list of running programs. It deleted its own files after starting, and every few minutes it split into a fresh copy, so no single program ran for long."
+    },
+    {
+      "id": "Mistake",
+      "core": true,
+      "narration": "Morris built in a check: is a copy already running here? But he feared people would fake the answer. So one time in seven, the new copy stayed anyway. That one choice turned a quiet experiment into a flood."
+    },
+    {
+      "id": "Launch",
+      "core": true,
+      "narration": "On the evening of November second, the worm was launched through a computer at MIT. Within hours, machines were running copy after copy. Each one stole a little power, until the computers could do nothing else."
+    },
+    {
+      "id": "Night",
+      "narration": "That night, system managers watched their machines grind to a halt. Some unplugged from the network entirely. Morris realised something had gone wrong, and a friend sent out an anonymous message explaining how to stop the worm. But with the network clogged, few people saw it in time."
+    },
+    {
+      "id": "Fightback",
+      "core": true,
+      "narration": "Overnight, programmers at Berkeley and MIT caught copies and took them apart. Just before six the next morning, Keith Bostic at Berkeley posted the first fix. But many sites had cut themselves off, so help arrived slowly."
+    },
+    {
+      "id": "Decompiled",
+      "narration": "By the morning of November fourth, the teams had turned the worm's machine code back into readable instructions. Inside, they found no code to wipe disks or steal files. The worm was not built to destroy anything. All the damage came from its own copies piling up."
+    },
+    {
+      "id": "HowMany",
+      "core": true,
+      "narration": "How many computers were hit? You will often hear six thousand, a tenth of the internet. But Paul Graham, a friend of Morris, says that number was a guess. Others counted a couple of thousand. Nobody really knows."
+    },
+    {
+      "id": "Cost",
+      "narration": "The cost was just as fuzzy. Cleaning one site was estimated at anywhere from two hundred to fifty-three thousand dollars. For a government report, the astronomer Clifford Stoll put the total between a hundred thousand and ten million dollars."
+    },
+    {
+      "id": "Trial",
+      "core": true,
+      "narration": "Morris was charged under a new law, the Computer Fraud and Abuse Act of 1986. In January 1990, a jury found him guilty, the first felony conviction under that law. He got three years of probation, four hundred hours of community service and a ten thousand dollar fine."
+    },
+    {
+      "id": "CornellReport",
+      "narration": "Cornell investigated too. Its commission said the worm was neither the creation of a genius nor the act of a criminal. It said Morris probably did not want to clog the computers, but that he clearly should have known the worm would spread out of control."
+    },
+    {
+      "id": "Cert",
+      "core": true,
+      "narration": "The attack also changed how the internet defends itself. The Pentagon's research agency asked Carnegie Mellon University to set up a computer emergency response team, called CERT, a model for response teams around the world."
+    },
+    {
+      "id": "Afterlife",
+      "narration": "Morris's own story went on. He finished a PhD at Harvard and co-founded the online store builder Viaweb with Paul Graham, which Yahoo bought in 1998. In 2005 they started Y Combinator, a startup funder, and Morris became a professor at MIT."
+    },
+    {
+      "id": "Today",
+      "narration": "The doors the worm used still matter. Buffer overflows remain one of the most common security bugs. That is why your devices get updates: each patch closes a door before a worm can find it. And services no longer trust a neighbour just because it asks nicely."
+    },
+    {
+      "id": "Callback",
+      "core": true,
+      "narration": "So the next time your phone asks to install a security update, remember that Wednesday night in 1988. One small program, one careless rule, and the young internet learned it could not trust everyone."
+    },
+    {
+      "id": "NextTime",
+      "narration": "Next time: how do you fit every language on Earth, from Hindi to Chinese, into one phone? The story of Unicode, the code that taught computers to write."
+    }
+  ]
+}

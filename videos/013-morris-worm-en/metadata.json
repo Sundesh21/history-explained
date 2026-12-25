@@ -1,0 +1,57 @@
+{
+  "title": "The First Internet Worm Had One Fatal Rule: 1 in 7",
+  "description": "On the evening of 2 November 1988, a self-copying program written by Cornell graduate student Robert Tappan Morris spread across the young internet and slowed thousands of computers to a crawl. It was the first worm to hit the real internet this hard, and one careless rule inside it, \"stay anyway, one time in seven\", turned an experiment into a flood.\n\nIn this episode: the trusting internet of 1988, why it was a worm and not a virus, the four ways in (sendmail's debug mode, the finger buffer overflow, trusted logins, and password guessing with a 432-word list), how the worm hid as \"sh\", the night it was launched through a computer at MIT, the anonymous warning that came too late, Berkeley and MIT taking it apart, Keith Bostic's first fix, why \"6,000 computers\" is only a guess, the cost estimates, the first felony conviction under the Computer Fraud and Abuse Act, Cornell's verdict, the birth of CERT, and what the worm still teaches us.\n\n{chapters}\n\nSources\n- Mark W. Eichin and Jon A. Rochlis (MIT), \"With Microscope and Tweezers: An Analysis of the Internet Virus of November 1988\" (February 1989)\n- MIT, Eichin and Rochlis, \"Strategies\" and \"Defenses\" (web.mit.edu/~eichin/www/virus/)\n- Wikipedia: \"Morris worm\" (including Clifford Stoll's and Paul Graham's accounts of the infection estimates), \"Robert Tappan Morris\"\n- Lawrence Livermore National Laboratory, \"1988: Morris worm, the internet's first cyberattack\"\n- Cornellians (Cornell University), \"The Morris Worm\"\n- Carnegie Mellon University Software Engineering Institute, \"Fostering Growth in Professional Cyber Incident Management\"\n- Computer History Museum, Revolution exhibit, \"Robert T. Morris\"\n- Associated Press in The Roanoke Times, sentencing report from Syracuse (5 May 1990)\n- Associated Press in The Harvard Crimson, \"Cornell Report Reviews Morris Computer Virus\" (3 April 1989)\n\nNarration uses an AI voice. Script researched and reviewed by the channel creator. Music: original ambient track made for this channel.",
+  "tags": [
+    "Morris worm",
+    "first computer worm",
+    "Robert Tappan Morris",
+    "1988 internet",
+    "internet history",
+    "computer worm vs virus",
+    "buffer overflow explained",
+    "sendmail",
+    "finger",
+    "cybersecurity history",
+    "Computer Fraud and Abuse Act",
+    "CERT",
+    "Cornell",
+    "Paul Graham",
+    "history explained"
+  ],
+  "category_id": "27",
+  "language": "en",
+  "chapters": {
+    "Hook": "A Wednesday evening, 1988",
+    "Internet1988": "The friendly internet",
+    "WormVsVirus": "Worm, not virus",
+    "Morris": "Robert Tappan Morris",
+    "Father": "An irony",
+    "Doors": "Four ways in",
+    "Sendmail": "Door 1: sendmail",
+    "Finger": "Door 2: buffer overflow",
+    "Passwords": "Trick 3: guessing passwords",
+    "Hiding": "Hiding as sh",
+    "Mistake": "One time in seven",
+    "Launch": "Launch",
+    "Night": "That night",
+    "Fightback": "The fightback",
+    "Decompiled": "Inside the worm",
+    "HowMany": "How many computers?",
+    "Cost": "The cost",
+    "Trial": "The trial",
+    "CornellReport": "Cornell's verdict",
+    "Cert": "The birth of CERT",
+    "Afterlife": "What happened next",
+    "Today": "The doors today",
+    "Callback": "Trust no one by default",
+    "NextTime": "Next time"
+  },
+  "hashtags": [
+    "#cybersecurity",
+    "#techhistory"
+  ],
+  "short": {
+    "title": "The 1988 Worm That Made the Internet Sick",
+    "overlay": "One rule made the internet sick"
+  }
+}

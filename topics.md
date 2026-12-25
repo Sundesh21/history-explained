@@ -15,6 +15,6 @@ Add, remove or reorder freely.
 - [x] How the barcode was invented on a beach → videos/010-barcode-beach-en
 - [x] Why time zones exist (railways and "noon chaos") → videos/011-time-zones-railways-en
 - [x] How the first email got its @ sign → videos/012-email-at-sign-en
-- [ ] The Morris worm: the day the internet got sick (1988)
+- [x] The Morris worm: the day the internet got sick (1988) → videos/013-morris-worm-en
 - [ ] How Unicode saved every language on your phone
 - [ ] Why planes don't crash into each other: the birth of air traffic control

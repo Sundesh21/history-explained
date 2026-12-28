@@ -1,6 +1,6 @@
 # Topic queue
 
-Claude takes the first unchecked topic, makes the episode, and ticks it with the folder name.
+Claude takes the first unchecked topic, makes a cartoon episode (see cartoon/RUN.md), and ticks it with the folder name.
 Add, remove or reorder freely.
 
 - [x] How a crash created the internet (ARPANET, packets, TCP/IP) → videos/001-internet-origin
@@ -14,7 +14,20 @@ Add, remove or reorder freely.
 - [x] The Y2K problem: disaster that didn't happen, and why → videos/009-y2k-bug-en
 - [x] How the barcode was invented on a beach → videos/010-barcode-beach-en
 - [x] Why time zones exist (railways and "noon chaos") → videos/011-time-zones-railways-en
-- [x] How the first email got its @ sign → videos/012-email-at-sign-en
-- [x] The Morris worm: the day the internet got sick (1988) → videos/013-morris-worm-en
+- [x] How the first email got its @ sign → videos/012-email-at-sign-en, cartoon/001-first-email
+- [x] The Morris worm: the day the internet got sick (1988) → videos/013-morris-worm-en, cartoon/episodes/002-internet-worm
 - [ ] How Unicode saved every language on your phone
 - [ ] Why planes don't crash into each other: the birth of air traffic control
+- [ ] The first webcam watched a coffee pot (Cambridge, 1991)
+- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
+- [ ] Why Bluetooth is named after a Viking king
+- [ ] The glue that failed and became the Post-it note
+- [ ] How the QR code was born in a car parts factory
+- [ ] The first text message said "Merry Christmas" (1992)
+- [ ] Bubble Wrap was supposed to be wallpaper
+- [ ] The computer mouse was a wooden box with wheels
+- [ ] The first traffic light blew up (London, 1868)
+- [ ] Velcro: a walk with a dog and a coat full of burrs
+- [ ] How proving you are not a robot helped digitise old books (reCAPTCHA)
+- [ ] The five-minute shortcut that became Ctrl+Alt+Delete
+- [ ] Who drew the first emoji? (the answer keeps changing)

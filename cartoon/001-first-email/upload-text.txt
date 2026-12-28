@@ -1,0 +1,55 @@
+TITLE (pick one)
+1. He Invented Email, Then Said "Don't Tell Anyone"
+2. The First Email Was So Boring, Its Inventor Forgot It
+3. Why Every Email Address Has an @
+
+DESCRIPTION
+In 1971, an engineer named Ray Tomlinson joined two programs together and sent the first email between two computers. Nobody had assigned it to him. He told a colleague "don't tell anyone", and later forgot what the first message said.
+
+This is the true story of how email began, and why every address on Earth has a strange little sign that is centuries older than computers.
+
+CHAPTERS
+0:00 Don't tell anyone
+0:27 What was Ray's real job?
+1:04 When everyone shared one computer
+1:25 The first MAIL command (1965)
+1:43 The ARPANET switches on (1969)
+2:02 Two programs, one idea
+2:44 The missing symbol
+3:17 The first network email
+3:30 What did it say?
+3:43 The people who hated @
+3:59 Email spreads
+4:22 A sign from 1536
+5:04 Snail, monkey, strudel, elephant
+5:18 The @ in a museum
+5:44 Next time
+
+SOURCES
+- Wikipedia: Ray Tomlinson, SNDMSG, At sign, History of email, ARPANET
+- Tom Van Vleck, The History of Electronic Mail (multicians.org/thvv/mail-history.html)
+- NPR, The Man Who Made You Put Away Your Pen (2009)
+- NPR, In Memoriam: Ray Tomlinson (2016)
+- CSMonitor, Remembering Ray Tomlinson (2016)
+- Internet Hall of Fame
+- Smithsonian Magazine, The Accidental History of the @ Symbol (2012)
+- Shady Characters, The @ symbol, part 2 (2011)
+- NPR, Museum's New Acquisition: The 'At' Sign (2010)
+
+Cartoon re-creation: the characters are not real likenesses, and some visual jokes (the fire, the storm, the burnt hair, the spilled coffee, the crowd at the window) are made up.
+Narration uses an AI voice.
+
+#techhistory #email #history
+
+TAGS (paste into the Tags box)
+first email, who invented email, history of email, Ray Tomlinson, at sign, @ symbol history, why email uses @, ARPANET, QWERTYUIOP, SNDMSG, BBN, how email works, tech history, history of the internet, invention stories, animated history, cartoon history, history documentary, everyday inventions, strange history
+
+SETTINGS
+- Thumbnail: youtube-thumbnail-1280x720.jpg ("DON'T TELL ANYONE")
+- Category: Education. Language: English. Not made for kids.
+- Subtitles: upload first-email-captions.srt
+- End screen: use the last 8 seconds. Put a video card on the left and the subscribe button on the right.
+- On the Short: set "Related video" to this episode after it is public.
+
+PINNED COMMENT
+What was your very first email address? Be honest.

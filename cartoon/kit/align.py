@@ -5,16 +5,23 @@ import sys,json,re,os,numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 from pocketsphinx import Decoder
 D=os.path.abspath(sys.argv[1]); L=json.load(open(D+'/lines.json')); SR=48000
+PRON={'tomlinson':'T AA M L IH N S AH N','email':'IY M EY L','arpanet':'AA R P AH N EH T','massachusetts':'M AE S AH CH UW S AH T S','scribbled':'S K R IH B AH L D','bbn':'B IY B IY EH N','vleck':'V L EH K','multics':'M AH L T IH K S','lapi':'L AA P IY','francesco':'F R AE N CH EH S K OW','amphoras':'AE M F ER AH Z','seville':'S AH V IH L'}
+
 GAP=[l.get('gap',.5) for l in L]; t=.45; out=[]; words=[]
 for l,g in zip(L,GAP):
     x,sr=sf.read(f"{D}/voice/{l['id']}.wav"); y=resample_poly(x,16000,sr); pcm=(np.clip(y/np.abs(y).max()*.9,-1,1)*32767).astype(np.int16).tobytes()
     ws=[re.sub(r"[^a-z']","",w.lower()) for w in l['text'].split()]
     d=Decoder(lm=None,loglevel='FATAL')
     for w in ws:
-        if d.lookup_word(w) is None: d.add_word(w,{'tomlinson':'T AA M L IH N S AH N','email':'IY M EY L','arpanet':'AA R P AH N EH T','massachusetts':'M AE S AH CH UW S AH T S'}[w] if w in('tomlinson','email','arpanet','massachusetts') else 'S K R IH B AH L D' if w=='scribbled' else 'AH',True); print('added',w)
+        if d.lookup_word(w) is None: d.add_word(w,PRON.get(w,'AH'),True); w in PRON or print('no pronunciation for',w)
     d.set_align_text(' '.join(ws)); d.start_utt(); d.process_raw(pcm,full_utt=True); d.end_utt()
     segs=[(s.word,s.start_frame/100,(s.end_frame+1)/100) for s in d.seg() if not s.word.startswith('<') and s.word!='(NULL)' and not s.word.startswith('[')]
-    assert len(segs)==len(ws),(l['id'],segs,ws)
+    if len(segs)!=len(ws):   # alignment slipped: keep what matched, spread the rest over the remaining time
+        ok=0
+        while ok<min(len(segs),len(ws)) and segs[ok][0].split('(')[0]==ws[ok]: ok+=1
+        a0=segs[ok-1][2] if ok else 0; rest=ws[ok:]; tot=sum(len(w)+2 for w in rest); T1=len(x)/sr-.08; c=a0; segs=segs[:ok]
+        for w in rest: e=c+(T1-a0)*(len(w)+2)/tot; segs.append((w,c,e)); c=e
+        print('estimated the last',len(rest),'word(s) of',l['id'])
     for (w,a,b),orig in zip(segs,l['text'].split()): words.append({'w':orig,'t0':round(t+a,3),'t1':round(t+b,3),'line':l['id']})
     out.append((t,resample_poly(x,SR,sr))); t+=len(x)/sr+g
 DUR=round(t,2); buf=np.zeros(int(DUR*SR))

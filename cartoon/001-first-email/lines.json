@@ -1,0 +1,422 @@
+[
+ {
+  "id": "l0",
+  "text": "This man is about to change how the entire world talks.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.55
+ },
+ {
+  "id": "l1",
+  "text": "And he will not remember a single word he wrote.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l2",
+  "text": "Cambridge, Massachusetts. Late nineteen seventy one.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.75
+ },
+ {
+  "id": "l3",
+  "text": "Ray Tomlinson is an engineer. And nobody has asked him to invent email.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l4",
+  "text": "So when he finally shows a colleague, he tells him: don't tell anyone.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l5",
+  "text": "This isn't what we're supposed to be working on.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.45
+ },
+ {
+  "id": "l6",
+  "text": "His actual job? Find something interesting to do with the Arpanet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l7",
+  "text": "A strange new network, linking giant computers all across America.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l8",
+  "text": "And yes, you could already leave someone a message. But only if they used the same computer as you.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l9",
+  "text": "If they used a different machine, your message went nowhere.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.75
+ },
+ {
+  "id": "l10",
+  "text": "So Ray took two programs that were never meant to meet, and smashed them together.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.35
+ },
+ {
+  "id": "l11",
+  "text": "And it worked. Almost.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l12",
+  "text": "Because the computer still had one question. Who is this for? And where are they?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.6
+ },
+ {
+  "id": "l13",
+  "text": "But to see why that little key mattered, we have to go back. To the nineteen sixties.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l14",
+  "text": "Back then, a computer filled a whole room, and cost a fortune.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l15",
+  "text": "So nobody got their own. Dozens of people shared one machine, each typing at their own terminal.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l16",
+  "text": "And when people share a machine, they start leaving each other notes.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l17",
+  "text": "In nineteen sixty five, at MIT, two programmers, Tom Van Vleck and Noel Morris, wrote a command called mail.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.3
+ },
+ {
+  "id": "l18",
+  "text": "It dropped your message into a file, waiting in another person's folder.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l19",
+  "text": "So electronic mail already existed. It just could not leave the computer.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l20",
+  "text": "Then, in nineteen sixty nine, the Arpanet switched on. Paid for by the US Defense Department, it joined research computers through machines the size of a fridge.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l21",
+  "text": "The company that built those machines was called BBN. And that is where Ray Tomlinson worked.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l22",
+  "text": "Now, by late nineteen seventy one, Ray had two programs in front of him. One left notes for people on the same machine. The other copied files from one machine to another.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l23",
+  "text": "Nobody told him to combine them. He later said it just seemed like a neat idea.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l24",
+  "text": "His test lab was two computers, in one room, about ten feet apart.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l25",
+  "text": "They were practically neighbors. But the only thing connecting them was the Arpanet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l26",
+  "text": "So a message had to leave one machine, go out to the network, and come back in to the one right next to it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l27",
+  "text": "And Ray would type on one keyboard, roll his chair across the room, and check the other.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l28",
+  "text": "Which brings us back to the question. Who is this for, and where are they?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l29",
+  "text": "He needed one character to sit between the two. And it had only one job. It must never, ever, appear in somebody's name.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l30",
+  "text": "So every letter was out. What about an equals sign? He said that would not have made much sense.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l31",
+  "text": "And then, above the letter P, he saw it. A symbol almost nobody used.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l32",
+  "text": "The at sign. And it was perfect. This person, at, that computer.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l33",
+  "text": "He called it the only preposition on the keyboard.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l34",
+  "text": "So he typed a test message, and he sent it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l35",
+  "text": "And on the machine beside him, it arrived. The first email ever sent from one computer to another, across a network.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l36",
+  "text": "So, what did it say?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l37",
+  "text": "Nobody knows. People love to say it was the top row of the keyboard. But Ray said his test messages were entirely forgettable. And so, he forgot them.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l38",
+  "text": "Not everyone was happy. On another big system, called Multics, the at sign already had a job. It deleted the entire line you were typing.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l39",
+  "text": "So imagine trying to write somebody's address.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.6
+ },
+ {
+  "id": "l40",
+  "text": "But almost everyone else loved it. In early nineteen seventy two, Ray's program was released, and people all over the network began writing to each other.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l41",
+  "text": "A network built for sharing computers was suddenly full of people, chatting.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l42",
+  "text": "And in nineteen seventy three, the network's designers agreed on the rule. Person, at sign, computer.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l43",
+  "text": "But the strangest part of this story is the sign itself. Because it is centuries older than any computer.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l44",
+  "text": "On the fourth of May, fifteen thirty six, a merchant from Florence, named Francesco Lapi, wrote a letter from Seville, about the price of wine.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l45",
+  "text": "The wine came in big clay jars, called amphoras. And instead of writing out the whole word, he wrote this.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l46",
+  "text": "An a, with its own tail wrapped around it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l47",
+  "text": "For centuries, traders used that sign for prices. Twelve apples, at one dollar each.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l48",
+  "text": "That is how it got onto the typewriter. And then onto Ray's keyboard. Where it sat, waiting.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l49",
+  "text": "Today, the whole world types it. And almost every language has given it a silly name.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l50",
+  "text": "In Italian, it is a snail.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l51",
+  "text": "In Dutch, a monkey's tail.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l52",
+  "text": "In Hebrew, a strudel.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l53",
+  "text": "And in Danish, an elephant's trunk.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l54",
+  "text": "In twenty ten, the Museum of Modern Art in New York added the at sign to its collection.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l55",
+  "text": "Ray Tomlinson died in twenty sixteen. He was seventy four.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l56",
+  "text": "But every email address on Earth still works the way he chose. The person. The sign. The place.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l57",
+  "text": "He told his colleague: don't tell anyone.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l58",
+  "text": "Billions of people found out anyway.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.0
+ },
+ {
+  "id": "l59",
+  "text": "Next time. One student, one small program, and the day the internet got sick.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

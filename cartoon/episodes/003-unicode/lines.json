@@ -1,0 +1,339 @@
+[
+ {
+  "id": "l0",
+  "text": "A parcel arrives at a post office, in Russia. And the address is complete nonsense.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l1",
+  "text": "It is not Russian. It is not French. It is not any language on Earth.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l2",
+  "text": "The story goes like this. A student in Russia emails her address, to a friend in France.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l3",
+  "text": "But the friend's computer does not know Russian letters. So it shows something else.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l4",
+  "text": "The friend copies down every strange squiggle, by hand. And posts the parcel.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l5",
+  "text": "It should be lost forever. But at the post office, somebody looks closer.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l6",
+  "text": "This is not nonsense. It is Russian, in disguise. Every wrong letter is standing in for a right one.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l7",
+  "text": "So they decode the address. Letter, by letter, by letter.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l8",
+  "text": "And the parcel is delivered. It was a Harry Potter book.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.8
+ },
+ {
+  "id": "l9",
+  "text": "So how does an address put on a disguise? For that, you need one odd fact about computers.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l10",
+  "text": "They cannot store letters. Not a single one. They only store numbers.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l11",
+  "text": "So people agreed on a list. Sixty five means capital A. Sixty six means B. And so on.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l12",
+  "text": "The most famous list was American. It was called ASCII, and it had a hundred and twenty eight codes. For English, that was plenty.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l13",
+  "text": "For everybody else, it was a locked door. No accents. No Greek. No Russian, no Arabic, no Hindi. And no Chinese.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l14",
+  "text": "So everybody made their own list. And the lists used the same numbers, for different letters.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l15",
+  "text": "Meet this little fellow. He is a Russian letter. He makes the sound in the middle of the word, treasure.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l16",
+  "text": "On one popular Russian list, he was number two hundred and forty six.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l17",
+  "text": "But on the Western European list, two hundred and forty six was an O, with two dots. And on the Greek one, it was phi.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l18",
+  "text": "So he got into an email as himself. And he got out, as somebody else.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l19",
+  "text": "Japan had several lists, and they did not agree either. So the Japanese had a word for it. Mojibake. It means, transformed characters.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8,
+  "say": "Japan had several lists, and they did not agree either. So the Japanese had a word for it. Mohjeebahkay. It means, transformed characters."
+ },
+ {
+  "id": "l20",
+  "text": "One Russian list had a clever trick. If an old machine chopped the codes short, each letter turned into an English one, that sounded about right.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l21",
+  "text": "So Moscow came out like this. You could still read it. It just looked a little angry.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.2
+ },
+ {
+  "id": "l22",
+  "text": "Then, in nineteen eighty seven, three engineers started talking. Joe Becker and Lee Collins, from Xerox. And Mark Davis, from Apple.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l23",
+  "text": "Their idea was wonderfully simple. One list. For every language on Earth. Every letter gets its own number, and nobody else can have it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l24",
+  "text": "Becker gave it a name. Unicode. Unique, unified, universal.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l25",
+  "text": "But how long should the list be? In nineteen eighty eight, Becker did the sums. Sixteen bits. About sixty five thousand places.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l26",
+  "text": "That, he wrote, was more than sufficient.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.0
+ },
+ {
+  "id": "l27",
+  "text": "To be fair, he was counting modern characters. The rare ones, and the ancient ones, would have to wait outside.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l28",
+  "text": "They did not stay there. Rare Chinese characters were hiding in people's names. And then, there were the hieroglyphs.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l29",
+  "text": "So in nineteen ninety six, Unicode broke through its own ceiling. Today, there is room for more than a million.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l30",
+  "text": "But there was another problem. The simple way to store Unicode made every English file twice as big. And older programs choked on it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l31",
+  "text": "Then one afternoon, around September nineteen ninety two, a phone rang at Bell Labs. A standards committee had a plan. Would Ken Thompson and Rob Pike please check it?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l32",
+  "text": "They went out to dinner. And in a New Jersey diner, Thompson designed a better one. On a placemat.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l33",
+  "text": "Here is how it works. English letters stay exactly as they were. One letter, one byte. So old files still work.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l34",
+  "text": "Every other letter becomes a little train. The first carriage says how long the train is. And all the rest carry the same mark. It means, I am not the front.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l35",
+  "text": "So you can jump in anywhere, and still find where the next letter begins.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l36",
+  "text": "They promised the committee a working system by Monday. It was running by Friday.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l37",
+  "text": "Today, we call it UTF eight. And the placemat? Rob Pike says he wishes they had kept it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l38",
+  "text": "Now, about ninety nine percent of websites use it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l39",
+  "text": "And the list kept growing. Since nineteen ninety nine, Japanese phones had been sending tiny pictures. But every phone company used its own codes. So pictures got broken, or lost, on the way.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l40",
+  "text": "In twenty ten, Unicode took in six hundred and eight of them. All at once.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l41",
+  "text": "Which means that the smiling pile of poo has an official number. It is a hundred and twenty eight thousand, one hundred and sixty nine.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l42",
+  "text": "Today, the list holds more than a hundred and seventy two thousand characters. In September twenty twenty six, it added an ancient Chinese script, with over eleven thousand of them.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l43",
+  "text": "The ones who had to wait outside.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l44",
+  "text": "And our little fellow? He has a number of his own now. One thousand and forty six. Wherever he goes, he is himself.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l45",
+  "text": "So the next time a message reaches you, from the other side of the world, and you can simply read it, think of that post office.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l46",
+  "text": "Somebody used to do that by hand.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l47",
+  "text": "Next time. The sky is full of planes. So why do they not crash into each other?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

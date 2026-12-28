@@ -16,7 +16,7 @@ Add, remove or reorder freely.
 - [x] Why time zones exist (railways and "noon chaos") → videos/011-time-zones-railways-en
 - [x] How the first email got its @ sign → videos/012-email-at-sign-en, cartoon/001-first-email
 - [x] The Morris worm: the day the internet got sick (1988) → videos/013-morris-worm-en, cartoon/episodes/002-internet-worm
-- [ ] How Unicode saved every language on your phone
+- [x] How Unicode saved every language on your phone → cartoon/episodes/003-unicode
 - [ ] Why planes don't crash into each other: the birth of air traffic control
 - [ ] The first webcam watched a coffee pot (Cambridge, 1991)
 - [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)

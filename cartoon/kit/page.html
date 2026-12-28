@@ -7,5 +7,5 @@ for(const f of[EP+'timing.js','art.js','cast.js',EP+'film.js',...(MODE==='tall'?
 X=(MODE==='tall'?s:c).getContext('2d');if(MODE==='wide'){const f0=window.frame;window.frame=t=>{X.save();X.scale(c.width/1920,c.width/1920);f0(t);X.restore();};}
 window.length_=()=>MODE==='tall'?SHORT.end:DUR;
 window.still=(w,h,f)=>{c.width=w;c.height=h;T=1.3;f();return c.toDataURL('image/jpeg',.94);};
-window.ready=Promise.all(['Anton','Fira','Hind'].map(f=>document.fonts.load('50px '+f))).then(()=>1);
+window.ready=Promise.all(['Anton','Fira','Hind'].map(f=>document.fonts.load('50px '+f)).concat(window.fontsReady||[])).then(()=>1);
 </script>

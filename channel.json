@@ -1,11 +1,11 @@
 {
-  "name": "Origin Files",
+  "name": "Oddly Invented",
   "handle": "@OriginFiles05",
-  "brand_hashtag": "#OriginFiles",
+  "brand_hashtag": "#OddlyInvented",
   "niche_hashtags": [
     "#techhistory",
-    "#hindi",
-    "#history"
+    "#history",
+    "#animation"
   ],
   "platform_hashtags": {
     "youtube_shorts": [
@@ -21,7 +21,6 @@
     "instagram": "@filesorigin",
     "tiktok": ""
   },
-  "tagline": "Hidden history behind everyday tech",
-  "language": "hi",
-  "tagline_hi": "रोज़मर्रा की तकनीक के पीछे छिपा इतिहास"
+  "tagline": "Strange true stories behind everyday things",
+  "language": "en"
 }

@@ -1,4 +1,4 @@
-# Origin Files — automated video pipeline
+# Oddly Invented — automated video pipeline
 
 Animated history explainers, written by Claude and rendered for free on GitHub Actions.
 

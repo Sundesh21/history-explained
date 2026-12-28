@@ -1,4 +1,4 @@
-# Origin Files cartoon style (approved by Sandesh, 28 Dec 2026)
+# Oddly Invented cartoon style (approved by Sandesh, 28 Dec 2026)
 
 Look at `reference/first-minute-720p.mp4` first: every new cartoon episode should look and sound like it.
 **Making an episode? Follow `RUN.md`.** Pushing to `cartoon/episodes/` starts the "Build cartoon episodes" workflow, which publishes a Release. The old Manim episodes stay in `videos/`.

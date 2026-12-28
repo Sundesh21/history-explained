@@ -13,7 +13,7 @@ os.makedirs(H+'/out',exist_ok=True); open(H+'/out/captions.srt','w').write('\n'.
 ch=[(0 if i==0 else L[k][0]['t0'],t) for i,(k,t) in enumerate(M['chapters'])]; mm=lambda t:"%d:%02d"%(int(t)//60,int(t)%60)
 assert all(b[0]-a[0]>=10 for a,b in zip(ch,ch[1:])),'YouTube needs chapters at least 10 seconds apart: %s'%[(mm(a),b) for a,b in ch]
 tags=', '.join(M['tags']); assert len(tags)<=480,'too many tags: %d characters'%len(tags); assert len(M['title'])<=70,'title too long'
-b=lambda s:"```\n"+s.strip()+"\n```\n"; h=' '.join(M['hashtags']); S=M['short']
+b=lambda s:"```\n"+s.strip()+"\n```\n"; h=' '.join([json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','channel.json')))['brand_hashtag']]+M['hashtags']); S=M['short']
 desc=M['description'].strip()+"\n\nCHAPTERS\n"+'\n'.join(mm(t)+' '+x for t,x in ch)+"\n\nSOURCES\n"+'\n'.join('- '+x for x in M['sources'])+"\n\nCartoon re-creation: the characters are not real likenesses. "+M.get('jokes','').strip()+"\nNarration uses an AI voice.\n\n"+h
 open(H+'/out/upload.md','w').write(f"""# {M['title']}
 

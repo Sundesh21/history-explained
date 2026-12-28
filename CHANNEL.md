@@ -1,4 +1,4 @@
-# Channel style guide: Origin Files
+# Channel style guide: Oddly Invented (formerly Origin Files)
 
 Channel name, handle and hashtags live in `channel.json` (change them there only).
 

@@ -1,4 +1,4 @@
-# How to make a cartoon episode (follow this for every scheduled run)
+# Oddly Invented: how to make a cartoon episode (follow this for every scheduled run)
 
 Sandesh approved this style and voice on 28 Dec 2026. **Watch the model first:** `cartoon/reference/first-minute-720p.mp4` (take frames from it),
 and read `cartoon/episodes/002-internet-worm/` in full. It is the template: copy its structure, never its story, jokes or shots.
@@ -17,7 +17,7 @@ GitHub renders all of this and publishes a Release. The session writes the episo
    - Lines 0 to about 8 are the Short: a complete little story that starts with something going wrong and ends on a payoff. Then a gap of about 1.9.
    - Then the world before, the problem, the attempts, the twist, how it works, what happened next, and one line that ties it to the viewer's own day.
    - Dry, calm and plain. Short sentences. Write years and numbers as words. One question or surprise every 30 seconds.
-   - The last line is "Next time. ..." for the next unchecked topic, with `gap` 9.0 (room for YouTube's end screen).
+   - The last line is "Next time. ..." for the next unchecked topic, with `gap` 9.0 (room for YouTube's end screen). For those last 8 seconds show "ODDLY INVENTED" big at the top with "THANKS FOR WATCHING" smaller under it, the episode's character in the middle, and empty space left and right.
    - Add unusual names to `PRON` in `kit/align.py` (CMU phonemes). "no pronunciation for ..." in the output means you missed one.
 4. **Draw** `film.js`: 45 to 60 shots, each 2 to 9 seconds, timed with `at0(line, 'word', k)` so pictures land on words. Use what is in `kit/art.js` and `kit/cast.js`
    (`guy`, `closeup`, `head`, `crt`, `hero`, `hall`, `office`, `room`, `house`, `door`, `usmap`, `flame`, `smoke`, `sparks`, `card`, `say`, `rays`, `cam`, `scene`, ...), and add new sets, props and characters for this story.

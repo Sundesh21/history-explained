@@ -1,4 +1,4 @@
-// brand.js: channel art drawn with the same puppet kit. NAME can be changed in one place.
+// brand.js: Oddly Invented channel art (name chosen by Sandesh, 28 Dec 2026). Run: node cartoon/brand/make.js
 const NAME=['ODDLY','INVENTED'],TAG='THE STRANGE TRUE STORIES BEHIND EVERYDAY THINGS';
 const PAPER='#f7ead0',GOLD='#ffb52e';
 const zap=c=>(cx,t)=>{const P=[[-1.0,.05]];for(let i=0;i<=16;i++){const a=Math.PI*(1.02+i/16*.96),b=i%2?1.62+wig(i,.26):1.1;P.push([Math.cos(a)*b*1.04,Math.sin(a)*b*1.12-.28]);}P.push([1.0,.05],[.86,-.5],[.5,-.88],[0,-.94],[-.5,-.92],[-.86,-.5]);shp(P,c,.075);X.save();X.globalAlpha=.5;X.fillStyle='#2a1a20';for(const q of[[-.62,.5,.2,.13,.4],[.6,.72,.17,.1,-.3],[.3,-.62,.2,.08,.1]])X.fill(E(q[0]+cx*.7,q[1],q[2],q[3],q[4]));X.restore();};

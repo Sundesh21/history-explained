@@ -1,0 +1,324 @@
+[
+ {
+  "id": "l0",
+  "text": "It is a Wednesday night, in nineteen eighty eight. And the internet is about to get sick.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l1",
+  "text": "All over America, computers are slowing down. Engineers kill a strange program. And minutes later, it is back.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l2",
+  "text": "Nobody is breaking in. The program is copying itself, from machine to machine, all on its own.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l3",
+  "text": "It is called a worm. And it was written by one student, who probably never meant for this to happen.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l4",
+  "text": "His name is Robert Morris. He is a first year graduate student, at Cornell.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l5",
+  "text": "And he had given his worm one polite rule. If a copy is already running on this computer, leave.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l6",
+  "text": "But he worried that people would fake it. So he added an exception. One time in seven, stay anyway.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l7",
+  "text": "One in seven. It sounds tiny. It was a disaster.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l8",
+  "text": "Because the copies kept coming back. And every time, one in seven stayed. Until the computers could do nothing else.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.9
+ },
+ {
+  "id": "l9",
+  "text": "To see why it spread so fast, you have to meet the internet of nineteen eighty eight.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l10",
+  "text": "It was tiny. Perhaps sixty thousand computers, mostly at universities and research labs.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l11",
+  "text": "And it was friendly. People knew each other. Many computers simply trusted their neighbors. No password needed.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l12",
+  "text": "It was a small town, where nobody locks the door.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l13",
+  "text": "And the worm knew four doors.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l14",
+  "text": "Door number one. The program that delivered email. It had a debug mode, and on many machines, somebody had left it switched on.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l15",
+  "text": "So instead of a letter, the worm could send it orders. And the computer obeyed.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l16",
+  "text": "Door number two. A little service called finger, that told you who was logged in. And yes, that was its real name.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l17",
+  "text": "It kept your question in a box of a fixed size. So the worm sent a question that was far too long. It spilled over the edge, and rewrote what the computer did next.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l18",
+  "text": "Programmers call that a buffer overflow. It still causes trouble today.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l19",
+  "text": "Door number three. Trust. If one computer trusted another, the worm just walked in, like an old friend.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l20",
+  "text": "And door number four. Bad passwords. It tried no password at all. Then your name. Then your name twice. Then your name, backwards.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l21",
+  "text": "And then, its own list of four hundred and thirty two words.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l22",
+  "text": "It was good at hiding, too. It gave itself the name of a completely ordinary program. And every few minutes, it split into a fresh copy, and the old one vanished.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l23",
+  "text": "On the evening of November second, the worm was released. Morris was at Cornell. But he let it loose through a computer at MIT.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l24",
+  "text": "Within hours, machines were running copy, after copy, after copy.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l25",
+  "text": "System managers watched their computers grind to a halt. And some of them did the only thing they could think of. They pulled the plug.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l26",
+  "text": "By now, Morris had realized that something was very wrong. So a friend sent out an anonymous message, explaining how to stop the worm.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l27",
+  "text": "There was just one problem. They sent it over the network.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l28",
+  "text": "The network that was clogged with worms.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l29",
+  "text": "So that night, programmers at Berkeley and MIT caught copies of the worm, and started taking it apart.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l30",
+  "text": "Just before six in the morning, Keith Bostic, at Berkeley, posted the first fix.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l31",
+  "text": "But a lot of places had already unplugged themselves. So the cure could not reach them.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l32",
+  "text": "When the teams finally read the code, they noticed what was missing. There was nothing in it to delete your files. Nothing to steal them.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l33",
+  "text": "All of that damage came from its own copies, piling up.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l34",
+  "text": "So, how many computers got sick? You will often hear six thousand. A tenth of the whole internet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l35",
+  "text": "But Paul Graham, a friend of Morris, says that number was a guess. The truth is, nobody really knows.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l36",
+  "text": "Now, here is the awkward part. Robert Morris had a father, who was also called Robert Morris.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l37",
+  "text": "And his father was the chief scientist, at the government's National Computer Security Center.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l38",
+  "text": "The son was charged under a new law, the Computer Fraud and Abuse Act. And in nineteen ninety, a jury found him guilty. It was the first felony conviction under that law.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l39",
+  "text": "He did not go to prison. He got three years of probation, four hundred hours of community service, and a ten thousand dollar fine.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l40",
+  "text": "And the internet grew up. The Pentagon's research agency paid for an emergency team, to be ready for the next attack. They called it CERT.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l41",
+  "text": "As for Robert Morris? He finished his PhD. He helped start a company, and Yahoo bought it. And then, he became a professor.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l42",
+  "text": "At MIT.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l43",
+  "text": "So the next time your phone asks you to install an update, remember that Wednesday night.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l44",
+  "text": "Because every update is somebody, quietly, locking a door.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l45",
+  "text": "Next time. How do you fit every language on Earth, into one phone?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

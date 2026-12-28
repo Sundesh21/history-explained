@@ -1,12 +1,15 @@
 #!/bin/sh
-# usage: sh cartoon/kit/build.sh cartoon/<episode>     -> <episode>/out/film.mp4   (needs LEMO, see setup.sh)
+# sh cartoon/kit/build.sh cartoon/episodes/<name> [preview]   -> out/episode.mp4, short.mp4, thumbnail.jpg, cover.jpg, captions.srt, upload.md
+# "preview" stops after the voice, timing, stills, sound mix, art and text: check st/ and fix before the full render. Needs LEMO (kit/setup.sh).
 set -e
-K=$(cd "$(dirname "$0")" && pwd); E=$(cd "$1" && pwd); : "${LEMO:=$HOME/lemo-opuscar}"; export LEMO; mkdir -p "$E/voice" "$E/out"
-(cd "$LEMO" && .venv/bin/python core/tts/tts.py "$E/lines.json" "$E/voice")
-python3 "$K/align.py" "$E"
-"$LEMO/.venv/bin/python" "$E/audio.py"
-N=$(python3 -c "import json,sys;print(int(json.load(open(sys.argv[1]))['dur']*30))" "$E/timing.json"); H=$((N/2))
-node "$K/render.js" "$E" video 0 $H "$E/out/a.mp4" & P=$!
-node "$K/render.js" "$E" video $H $N "$E/out/b.mp4"; wait $P
-printf "file a.mp4\nfile b.mp4\n" > "$E/out/list.txt"; ffmpeg -v error -y -f concat -i "$E/out/list.txt" -c copy "$E/out/silent.mp4"
-LEMO_COLOR=bt709 sh "$LEMO/core/render/mux.sh" "$E/out/silent.mp4" "$E/out/mix.wav" "$E/out/film.mp4" 30 0
+K=$(cd "$(dirname "$0")" && pwd); E=$(cd "$1" && pwd); : "${LEMO:=$HOME/lemo-opuscar}"; export LEMO; mkdir -p "$E/voice" "$E/out"; PY="$LEMO/.venv/bin/python"
+if [ ! -f "$E/voice/.done" ] || [ "$E/lines.json" -nt "$E/voice/.done" ]; then (cd "$LEMO" && $PY core/tts/tts.py "$E/lines.json" "$E/voice" | tail -1); touch "$E/voice/.done"; fi
+python3 "$K/align.py" "$E" | grep -v @ || true
+node "$K/make.js" "$E" shots; $PY "$K/score.py" "$E"; node "$K/make.js" "$E" art; python3 "$K/pack.py" "$E"
+[ "$2" = preview ] && exit 0
+node "$K/make.js" "$E" video "$E/out/wide.mp4"; MODE=tall node "$K/make.js" "$E" video "$E/out/tall.mp4"
+S=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$E/out/tall.mp4")
+AF="loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=disabled"
+ffmpeg -v error -y -i "$E/out/wide.mp4" -i "$E/out/mix.wav" -map 0:v -map 1:a -af "$AF" -c:v copy -c:a aac -b:a 320k -ar 48000 -movflags +faststart -shortest "$E/out/episode.mp4"
+ffmpeg -v error -y -i "$E/out/tall.mp4" -i "$E/out/mix.wav" -map 0:v -map 1:a -af "atrim=0:$S,$AF,afade=t=out:st=$(python3 -c "print($S-.3)"):d=0.3" -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart -shortest "$E/out/short.mp4"
+ls -la "$E/out/episode.mp4" "$E/out/short.mp4"

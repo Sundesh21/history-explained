@@ -1,0 +1,74 @@
+name: Build cartoon episodes
+
+# Renders each cartoon episode pushed to cartoon/episodes/ and publishes a review package as a GitHub Release.
+on:
+  push:
+    branches: [main]
+    paths: ["cartoon/episodes/**"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Folder under cartoon/episodes, e.g. 002-internet-worm"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cartoon
+  cancel-in-progress: false
+
+env:
+  LEMO: /home/runner/lemo-opuscar
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Find episodes
+        id: find
+        env:
+          PICK: ${{ inputs.episode }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$PICK" ]; then list="$PICK"
+          elif [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then list=$(git diff --name-only "$BEFORE" HEAD -- cartoon/episodes/ | cut -d/ -f3 | sort -u)
+          else list=$(git diff --name-only HEAD~1 HEAD -- cartoon/episodes/ | cut -d/ -f3 | sort -u); fi
+          keep=""; for e in $list; do case "$e" in *[!A-Za-z0-9._-]*) ;; *) [ -f "cartoon/episodes/$e/film.js" ] && keep="$keep $e";; esac; done
+          echo "episodes=$keep" >> "$GITHUB_OUTPUT"; echo "episodes:$keep"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: System packages
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q pocketsphinx numpy scipy soundfile
+          npm install --no-save --prefix "$HOME/pw" playwright@1.56 && (cd "$HOME/pw" && npx playwright install --with-deps chromium)
+          echo "NODE_PATH=$HOME/pw/node_modules" >> "$GITHUB_ENV"
+      - name: Voice and instrument cache
+        uses: actions/cache@v4
+        with:
+          path: ~/lemo-opuscar
+          key: cartoon-kit-${{ hashFiles('cartoon/kit/setup.sh') }}
+      - name: Voice and instruments
+        run: sh cartoon/kit/setup.sh > setup.log 2>&1 || (tail -40 setup.log; exit 1)
+      - name: Build
+        run: |
+          for e in ${{ steps.find.outputs.episodes }}; do sh cartoon/kit/build.sh "cartoon/episodes/$e"; done
+      - name: Publish review package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for e in ${{ steps.find.outputs.episodes }}; do
+            o="cartoon/episodes/$e/out"; tag="cartoon-$e"
+            gh release delete "$tag" -y --cleanup-tag 2>/dev/null || true
+            gh release create "$tag" "$o/episode.mp4" "$o/short.mp4" "$o/thumbnail.jpg" "$o/cover.jpg" "$o/captions.srt" \
+              --title "$(python3 -c "import json;print(json.load(open('cartoon/episodes/$e/meta.json'))['title'])")" --notes-file "$o/upload.md"
+          done

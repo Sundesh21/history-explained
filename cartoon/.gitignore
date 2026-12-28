@@ -4,5 +4,5 @@ st/
 voice.wav
 timing.js
 timing.json
-__pycache__/
 shots.json
+__pycache__/

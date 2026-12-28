@@ -22,6 +22,6 @@ This folder does not start the video build (only changes in `videos/` do), and t
 Credits: audio tools from lemo-opuscar (MIT), Kokoro voice (Apache 2.0), VSCO 2 CE and VCSL samples (CC0), Anton font (OFL).
 
 ## Full episodes
-- `001-first-email/`: the first complete episode (5:59, 68 shots). `film3.js` holds the shots after 1:04; their start times come from the narration words.
+- `001-first-email/`: the first complete episode (5:59, 75 shots). `film3.js` holds the shots after 1:04; their start times come from the narration words.
 - Order of work: voice, `kit/align.py`, `node kit/preview-shots.js <episode>` (writes `shots.json`, needed by `audio.py`, and stills to check), then `audio.py`, `kit/render.js`, and the merge.
 - `audio.py` keeps sound effects about 13 dB under the voice while someone is speaking. Run it with `CHECK=1` to measure this.

@@ -1,0 +1,7 @@
+voice/
+out/
+st/
+voice.wav
+timing.js
+timing.json
+__pycache__/

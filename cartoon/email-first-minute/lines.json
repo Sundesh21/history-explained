@@ -1,0 +1,93 @@
+[
+ {
+  "id": "l0",
+  "text": "This man is about to change how the entire world talks.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.55
+ },
+ {
+  "id": "l1",
+  "text": "And he will not remember a single word he wrote.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l2",
+  "text": "Cambridge, Massachusetts. Late nineteen seventy one.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.75
+ },
+ {
+  "id": "l3",
+  "text": "Ray Tomlinson is an engineer. And nobody has asked him to invent email.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l4",
+  "text": "So when he finally shows a colleague, he tells him: don't tell anyone.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l5",
+  "text": "This isn't what we're supposed to be working on.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.45
+ },
+ {
+  "id": "l6",
+  "text": "His actual job? Find something interesting to do with the Arpanet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.35
+ },
+ {
+  "id": "l7",
+  "text": "A strange new network, linking giant computers all across America.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l8",
+  "text": "And yes, you could already leave someone a message. But only if they used the same computer as you.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l9",
+  "text": "If they used a different machine, your message went nowhere.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.75
+ },
+ {
+  "id": "l10",
+  "text": "So Ray took two programs that were never meant to meet, and smashed them together.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.35
+ },
+ {
+  "id": "l11",
+  "text": "And it worked. Almost.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l12",
+  "text": "Because the computer still had one question. Who is this for? And where are they?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.2
+ }
+]

@@ -1,0 +1,22 @@
+# Origin Files cartoon style (approved by Sandesh, 28 Dec 2026)
+
+Look at `reference/first-minute-720p.mp4` first: every new cartoon episode should look and sound like it.
+This folder does not start the video build (only changes in `videos/` do), and the scheduled episodes still use the Manim style.
+
+**Voice (approved):** Kokoro `am_michael`, speed 0.98, set per line in `lines.json`.
+
+## The style
+- Cut-out puppets: big expressive heads, thick black ink outlines, hard-edged purple shadow, black stick arms and legs, 1970s clothes.
+- Detailed, muted sets (lab, office, street, map, storm room) with slow camera pushes, dust in the light and a vignette.
+- Shots of about 3-7 seconds. The faces carry the story: eyes move first, then the head. Every shot has one event, often a dry joke.
+- Tense cold open, then the year in the sky and a drop to street level. Low strings, sly pizzicato, real sound effects. No captions in the 16:9 version.
+- Our own characters only. Never copy another channel's characters or shots. Ray is a generic cartoon, not a likeness.
+- CHANNEL.md's accuracy rules still apply. Jokes may be visual; the narration must be true.
+
+## Files
+- `kit/art.js`: `head()` (moods in `FACE`, `turn`, `look`, `open` for speech), hair styles, `torso()`, `limb()`, `mitt()`, `cabinet()`, `teletype()`, `dust()`, `vig()`.
+- `email-first-minute/film.js` and `film2.js`: 16 shots plus reusable `guy()` (full figure), `hero()` (big machine), `hall()`, `office()`, `storm()`, `usmap()`, `flame()`, `bolt()`, `smoke()`, `sparks()`. Shot start times are in `SH`.
+- `lines.json`: narration, voice and the pause after each line (`gap`). `audio.py`: score and sound effects.
+- `kit/setup.sh` installs the voice and sounds once; `kit/build.sh <episode folder>` makes the film.
+
+Credits: audio tools from lemo-opuscar (MIT), Kokoro voice (Apache 2.0), VSCO 2 CE and VCSL samples (CC0), Anton font (OFL).

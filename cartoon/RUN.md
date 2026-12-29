@@ -11,6 +11,9 @@ GitHub renders all of this and publishes a Release. The session writes the episo
 
 ## Steps
 1. **Topic.** Take the first unchecked line in `topics.md`. The folder is `cartoon/episodes/NNN-slug` (next number after the highest one).
+   **Angle (since 29 Dec 2026):** Sandesh's best-viewed videos promise a disaster or a twist ("Why Europe's New Rocket Blew Itself Up", "Everyone Credits Turing. But Poland Broke Enigma").
+   Look for that angle in every topic, lighter ones too: what went wrong, what was nearly lost, or what everyone gets wrong. Open on that moment and put it in the title and thumbnail.
+   It must be true: never exaggerate damage, blame or credit. Where people died, be respectful, make no jokes about it, and don't use it as the hook.
 2. **Research** with web search. Open at least three good sources. Check every date, name, number and quote. Where sources disagree, say so in the script or leave it out.
    Take extra care with living people: reported facts only, no invented motives or quotes. Avoid politics, religion and tragedies told for laughs.
 3. **Script** in `lines.json`: one or two sentences per line, `"voice": "am_michael", "speed": 0.98`, and `gap` = the pause after it (0.35 to 0.6; 0.8 to 1.0 at the end of a scene; 1.5 to 2.6 for a joke that needs a stare).

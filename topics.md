@@ -2,6 +2,7 @@
 
 Claude takes the first unchecked topic, makes a cartoon episode (see cartoon/RUN.md), and ticks it with the folder name.
 Add, remove or reorder freely.
+The mix since 29 Dec 2026: about two disaster or "everyone gets this wrong" stories for each lighter invention story, because those got the most views.
 
 - [x] How a crash created the internet (ARPANET, packets, TCP/IP) → videos/001-internet-origin
 - [x] Astronomers, exploding black holes and the invention of Wi-Fi (CSIRO) → videos/002-wifi-black-holes-hi (Hindi; English version: release 002-wifi-black-holes)
@@ -17,16 +18,28 @@ Add, remove or reorder freely.
 - [x] How the first email got its @ sign → videos/012-email-at-sign-en, cartoon/001-first-email
 - [x] The Morris worm: the day the internet got sick (1988) → videos/013-morris-worm-en, cartoon/episodes/002-internet-worm
 - [x] How Unicode saved every language on your phone → cartoon/episodes/003-unicode
-- [ ] Why planes don't crash into each other: the birth of air traffic control
+- [ ] Why planes don't crash into each other: the birth of air traffic control (stay respectful about real accidents)
+- [ ] The spacecraft lost because two teams used different units (Mars Climate Orbiter, 1999)
+- [ ] Everyone credits Charles Darrow for Monopoly. But Lizzie Magie got there first
 - [ ] The first webcam watched a coffee pot (Cambridge, 1991)
-- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
+- [ ] The film that was almost deleted: Toy Story 2 and the copy at home
+- [ ] How deleting 11 lines of code broke the internet (left-pad, 2016)
+- [ ] The first traffic light blew up (London, 1868)
+- [ ] The passenger jet that ran out of fuel at 41,000 feet over a units mistake, and landed on a racetrack (Gimli Glider, 1983)
+- [ ] The software mistake that cost 440 million dollars in 45 minutes (Knight Capital, 2012)
 - [ ] Why Bluetooth is named after a Viking king
+- [ ] Everyone credits Edison for the light bulb. Who really invented it?
+- [ ] The billion-dollar telescope that needed glasses (Hubble, 1990)
 - [ ] The glue that failed and became the Post-it note
+- [ ] The bridge that shook itself apart (Tacoma Narrows, 1940)
+- [ ] One line of code silenced America's phones (AT&T, 1990)
+- [ ] Bubble Wrap was supposed to be wallpaper
+- [ ] The day Facebook locked itself out (October 2021)
+- [ ] Hedy Lamarr and Wi-Fi: what the famous story gets right and wrong
+- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
 - [ ] How the QR code was born in a car parts factory
 - [ ] The first text message said "Merry Christmas" (1992)
-- [ ] Bubble Wrap was supposed to be wallpaper
 - [ ] The computer mouse was a wooden box with wheels
-- [ ] The first traffic light blew up (London, 1868)
 - [ ] Velcro: a walk with a dog and a coat full of burrs
 - [ ] How proving you are not a robot helped digitise old books (reCAPTCHA)
 - [ ] The five-minute shortcut that became Ctrl+Alt+Delete

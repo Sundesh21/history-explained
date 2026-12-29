@@ -1,0 +1,317 @@
+[
+ {
+  "id": "l0",
+  "text": "Picture two airliners, in the winter of nineteen thirty six. They are in thick cloud, on their way to Newark. And neither pilot can see the other.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l1",
+  "text": "On the ground, it is one man's job to keep them apart. There is just one problem. He cannot see them either.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l2",
+  "text": "He has no radar. And he has no radio link to the pilots. He cannot even tell them to look out.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l3",
+  "text": "What he does have, is a map. A blackboard. A telephone. And a little brass boat.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l4",
+  "text": "The boat is the airplane. It carries a card, that says which flight it is, and how high.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l5",
+  "text": "Every time a pilot reports his position, somebody passes it on. And the boat moves a little further along the map.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l6",
+  "text": "And if two boats are about to meet, at the same height? He picks up the phone. He calls somebody, who calls the pilot.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l7",
+  "text": "They called it a shrimp boat. Because it looked like one.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l8",
+  "text": "It looks like a board game. But this is how airplanes learned not to crash into each other.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.9
+ },
+ {
+  "id": "l9",
+  "text": "To see how it came to this, go back to a time when nobody was in charge of the sky.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l10",
+  "text": "In the early days, pilots had a very simple system. They looked out of the window.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l11",
+  "text": "Then, in nineteen twenty, London's airport at Croydon ordered something new. A little room, on a platform, fifteen feet up, with windows on all four sides. It is usually called the world's first airport control tower.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l12",
+  "text": "Its radio men told pilots about the weather, and roughly where they were. And an officer called Jimmy Jeffs kept track of the planes, with colored pins in a map.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l13",
+  "text": "The story goes, that the map was stuck to the back of an old cork bath mat.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.7
+ },
+ {
+  "id": "l14",
+  "text": "America's first air traffic controller had even less. His name was Archie League. He was a pilot, and a mechanic. And in nineteen twenty nine, the airport in Saint Louis gave him a job.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l15",
+  "text": "His control tower, was a wheelbarrow.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l16",
+  "text": "In it, he kept a chair, a beach umbrella, his lunch, a notepad, and two flags.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l17",
+  "text": "The checkered flag meant go. The red flag meant hold.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l18",
+  "text": "In winter, he wore a padded flying suit. And at least once, an airplane knocked down his umbrella.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.2
+ },
+ {
+  "id": "l19",
+  "text": "Another flag man, William Conrad, remembered those days at Newark. It was, he said, a free for all.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l20",
+  "text": "Then came radio. In nineteen thirty, Cleveland opened a control tower that could simply talk to the pilots. Archie got a radio too. And the wheelbarrow retired.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l21",
+  "text": "But a tower only looks after its own airport. Between the airports, there were hundreds of miles of sky. And in cloud, looking out of the window does not help.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l22",
+  "text": "By nineteen thirty five, the busy airports were getting dangerously crowded. The government wanted a control center. What it did not have, was the money.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l23",
+  "text": "So four rival airlines did it themselves. They put their controllers in one room, at Newark, and shared their flight plans.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l24",
+  "text": "And this is how a message travelled. The pilot calls his airline's radio man. The radio man calls the controller. The controller moves the boat, measures the gap, and thinks. And then, the answer goes all the way back.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l25",
+  "text": "By which time, of course, the airplane is somewhere else.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l26",
+  "text": "In nineteen thirty six, the government took over. And the little boats stayed. In fact, they stayed for decades.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l27",
+  "text": "And here is the strange part. When radar came, you would think, that was the end of the boats.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l28",
+  "text": "But early radar only showed a dot. It could not tell you whose dot. So some controllers laid the screen flat, like a table. They wrote each flight on a plastic marker. And they pushed it along behind the dot, by hand.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l29",
+  "text": "They still called it, a shrimp boat.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l30",
+  "text": "And radar only watched the sky near the big airports. In between, much of the sky still had no controller at all. The rule was, see, and be seen.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l31",
+  "text": "In June, nineteen fifty six, two airliners collided over the Grand Canyon. A hundred and twenty eight people died.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l32",
+  "text": "They were in uncontrolled airspace. Staying apart was up to the pilots. And nobody on the ground was required to warn them.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l33",
+  "text": "So the rules changed. The country paid for long range radar. And in nineteen fifty eight, it created one agency for the whole sky. Today, we call it the FAA.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l34",
+  "text": "Then the airplanes learned to introduce themselves. A box called a transponder answers the radar with a code. And a computer writes the flight, and its height, right next to the dot.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l35",
+  "text": "By the middle of the nineteen seventies, the shrimp boats were out of a job. Although some were kept. Just in case.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l36",
+  "text": "So, why do planes not crash into each other today? Because there are layers. Layer one. The sky has floors, usually a thousand feet apart. As a general rule, if you fly east, you get the odd ones. If you fly west, you get the even ones.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l37",
+  "text": "Layer two. Somebody is watching. Your flight is passed from controller to controller, like a baton. The tower. The radar room. The center. And then, all the way back down.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l38",
+  "text": "And layer three. The airplanes talk to each other. If two get too close, their computers agree on a plan. One pilot hears, climb. The other one hears, descend.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l39",
+  "text": "And yes. They still look out of the window.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l40",
+  "text": "And Archie League? He joined the government. And by nineteen sixty five, the man with the wheelbarrow was directing air traffic for the entire United States.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l41",
+  "text": "Today, that system handles more than forty four thousand flights. Every day.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l42",
+  "text": "So the next time you are up there, and there is nothing outside but white, remember. Somebody knows exactly where you are.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l43",
+  "text": "And once, that was a man, with a map, and a little brass boat.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l44",
+  "text": "Next time. A spacecraft flies all the way to Mars. And it is lost, because two teams used different units.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

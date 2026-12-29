@@ -5,7 +5,7 @@ import sys,json,re,os,numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 from pocketsphinx import Decoder
 D=os.path.abspath(sys.argv[1]); L=json.load(open(D+'/lines.json')); SR=48000
-PRON={'utf':'Y UW T IY EH F','unicode':'Y UW N IH K OW D','mojibake':'M OW JH IY B AA K EY','morris':'M AO R AH S','bostic':'B AA S T IH K','berkeley':'B ER K L IY','cornell':'K AO R N EH L','yahoo':'Y AA HH UW','phd':'P IY EY CH D IY','cert':'S ER T','tomlinson':'T AA M L IH N S AH N','email':'IY M EY L','arpanet':'AA R P AH N EH T','massachusetts':'M AE S AH CH UW S AH T S','scribbled':'S K R IH B AH L D','bbn':'B IY B IY EH N','vleck':'V L EH K','multics':'M AH L T IH K S','lapi':'L AA P IY','francesco':'F R AE N CH EH S K OW','amphoras':'AE M F ER AH Z','seville':'S AH V IH L'}
+PRON={'utf':'Y UW T IY EH F','unicode':'Y UW N IH K OW D','mojibake':'M OW JH IY B AA K EY','morris':'M AO R AH S','bostic':'B AA S T IH K','berkeley':'B ER K L IY','cornell':'K AO R N EH L','yahoo':'Y AA HH UW','phd':'P IY EY CH D IY','cert':'S ER T','tomlinson':'T AA M L IH N S AH N','email':'IY M EY L','arpanet':'AA R P AH N EH T','massachusetts':'M AE S AH CH UW S AH T S','scribbled':'S K R IH B AH L D','bbn':'B IY B IY EH N','vleck':'V L EH K','multics':'M AH L T IH K S','lapi':'L AA P IY','francesco':'F R AE N CH EH S K OW','amphoras':'AE M F ER AH Z','seville':'S AH V IH L','croydon':'K R OY D AH N','faa':'EH F EY EY'}
 
 GAP=[l.get('gap',.5) for l in L]; t=.45; out=[]; words=[]
 for l,g in zip(L,GAP):

@@ -77,6 +77,7 @@ function SHOTS(l){for(const s of l)SH.push(s);SH.sort((a,b)=>a[0]-b[0]);}
 const shotAt=t=>{let i=0;while(i+1<SH.length&&t>=SH[i+1][0])i++;return i;};
 const DUR=TIMING.dur,endOf=n=>{const l=LN['l'+n];return l[l.length-1].t1;};
 window.frame=t=>{T=t;const i=shotAt(t);X.save();X.globalAlpha=1;SH[i][1](t,t-SH[i][0],(SH[i+1]?.[0]??DUR)-SH[i][0]);X.restore();};
+const FRAME=o=>{for(const s of SH)if(o[s[1].name])s[2]=o[s[1].name];};   // crops for the 9:16 Short, by shot name
 // one-line shot helpers
 const scene=(z,push,f,o={})=>{cam(o.x??960,o.y??540,z+push,f);if(o.dust!==0)dust(o.dust||8,o.dustCol||'rgba(255,235,190,.4)');vig(o.vig??.55);};
 const rays=(c1,c2,n=18,t=0,x=960,y=540)=>{X.fillStyle=c1;X.fillRect(-900,-900,W+1800,H+1800);X.fillStyle=c2;for(let i=0;i<n;i++){const a=i/n*TAU+t;X.beginPath();X.moveTo(x,y);X.lineTo(x+Math.cos(a)*2600,y+Math.sin(a)*2600);X.lineTo(x+Math.cos(a+TAU/n/2)*2600,y+Math.sin(a+TAU/n/2)*2600);X.fill();}};

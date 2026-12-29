@@ -1,13 +1,23 @@
-// tall.js: 9:16 cut of the opening (SHORT.end seconds) with a title band and word-by-word captions.
+// tall.js: the 9:16 Short. SHORT.lines = [[first,last],...] picks the narration lines that tell the COMPLETE story; the scenes are joined and
+// followed by the "Full story on YouTube" screen. Word-by-word captions and a title band are added. FRAME({shotName:{z,x}}) sets the crop of each shot.
+const SEGS=(SHORT.lines||[[0,8]]).map(([a,b])=>{const e=endOf(b),nx=LN['l'+(b+1)]?at0(b+1):DUR,hold=SHORT.tail&&SHORT.tail[0]<nx+.01&&SHORT.tail[0]>=at0(a)?1.5:.6;return[a===0?0:at0(a),Math.min(e+hold,nx)];});
+const STORY=SEGS.reduce((p,q)=>p+q[1]-q[0],0),CTA=5.2;SHORT.end=STORY+CTA;
+const toFilm=u=>{for(const[a,b]of SEGS){if(u<b-a)return[a+u,b];u-=b-a;}return[SEGS[SEGS.length-1][1]-.01,0];};
 const V=c.getContext('2d'),M=m.getContext('2d'),src=window.frame,top0=232,hh=1210;
 const CH=(()=>{const o=[];let k=null;for(const w of TIMING.words){const z=w.w.replace(/[.,?:!]/g,'').toUpperCase();if(!k||k.end||k.line!==w.line||k.ws.length>=3||k.n+z.length>13){k={ws:[],n:0,line:w.line,end:false};o.push(k);}k.ws.push({z,t0:w.t0,t1:w.t1});k.n+=z.length+1;if(/[.,?:!]$/.test(w.w))k.end=true;}return o;})();
 function word(str,x,y,fs,col,al='center'){V.font=`${fs}px Anton`;V.textAlign=al;V.lineJoin='round';V.strokeStyle='#120c0a';V.lineWidth=fs*.22;V.strokeText(str,x,y+fs*.04);V.fillStyle=col;V.fillText(str,x,y);}
 const fit=(str,fs,w)=>{V.font=`${fs}px Anton`;const q=V.measureText(str).width;return q>w?fs*w/q:fs;};
-window.frame=t=>{src(t);const i=shotAt(t),o=SH[i][2]||{},z=o.z||1.12,fx=typeof o.x==='function'?o.x(t-SH[i][0]):o.x??960;
+const story=(t,segEnd)=>{src(t);const i=shotAt(t),o=SH[i][2]||{},z=o.z||.84,fx=typeof o.x==='function'?o.x(t-SH[i][0]):o.x??960;
   M.drawImage(s,cl(fx-304,0,1312),0,608,1080,0,0,54,96);V.imageSmoothingQuality='high';V.filter='blur(22px)';V.drawImage(m,-40,-40,1160,2000);V.filter='none';V.fillStyle='rgba(14,8,18,.62)';V.fillRect(0,0,1080,1920);
   const sw=Math.min(1920,1080/z),sh=Math.min(1080,hh/z),dh=sh*z,y0=top0+(hh-dh)/2,sx=cl(fx-sw/2,0,1920-sw),sy=(1080-sh)*(o.y??.3);V.drawImage(s,sx,sy,sw,sh,0,y0,1080,dh);V.fillStyle='#120c0a';V.fillRect(0,y0-9,1080,9);V.fillRect(0,y0+dh,1080,9);
   word(SHORT.title[0],540,118,fit(SHORT.title[0],88,960),'#f7ead0');word(SHORT.title[1],540,214,fit(SHORT.title[1],88,960),'#ffb52e');
   let k=-1;while(k+1<CH.length&&t>=CH[k+1].ws[0].t0-.05)k++;const Y=1370;
-  if(SHORT.tail&&t>=SHORT.tail[0]){const a=cl((t-SHORT.tail[0])/.18),q=Math.max(.01,pop(a));V.save();V.translate(500,Y);V.scale(q,q);word(SHORT.tail[1],0,0,fit(SHORT.tail[1],150,800),'#ffc23a');V.restore();}
+  if(SHORT.tail&&t>=SHORT.tail[0]&&t<SHORT.tail[0]+3&&segEnd-SHORT.tail[0]<3&&segEnd>SHORT.tail[0]){const a=cl((t-SHORT.tail[0])/.18),q=Math.max(.01,pop(a));V.save();V.translate(500,Y);V.scale(q,q);word(SHORT.tail[1],0,0,fit(SHORT.tail[1],150,800),'#ffc23a');V.restore();}
   else if(k>=0){const K=CH[k],L=K.ws[K.ws.length-1];if(t<L.t1+.7){let fs=132;V.font=`${fs}px Anton`;const W0=()=>K.ws.reduce((p,q)=>p+V.measureText(q.z).width,0)+fs*.26*(K.ws.length-1);let w=W0();if(w>800){fs*=800/w;V.font=`${fs}px Anton`;w=W0();}const a=cl((t-K.ws[0].t0+.05)/.12);V.save();V.translate(500,Y);const q=.82+.18*eo(a);V.scale(q,q);let x=-w/2;K.ws.forEach((o,j)=>{const on=t>=o.t0-.05&&(j+1>=K.ws.length||t<K.ws[j+1].t0-.05);V.font=`${fs}px Anton`;const ww=V.measureText(o.z).width;word(o.z,x,0,fs,on?'#ffc23a':'#fff8e8','left');x+=ww+fs*.26;});V.restore();}}
-  const e=(t-(SHORT.end-.25))/.25;if(e>0){V.fillStyle=`rgba(6,3,8,${cl(e)})`;V.fillRect(0,0,1080,1920);} };
+};
+const INV=(()=>{const zap=(cx)=>{const P=[[-1.0,.05]];for(let i=0;i<=16;i++){const a=Math.PI*(1.02+i/16*.96),b=i%2?1.62+wig(i,.26):1.1;P.push([Math.cos(a)*b*1.04,Math.sin(a)*b*1.12-.28]);}P.push([1.0,.05],[.86,-.5],[.5,-.88],[0,-.94],[-.5,-.92],[-.86,-.5]);shp(P,'#c9562c',.075);ink([[-1.02,-.62],[0,-.78],[1.02,-.62]],.17,{flat:1,col:'#4a3226'});for(const k of[-1,1]){shp(E(k*.36+cx*.8,-.72,.33,.28),'#b98a2f',.08);shp(E(k*.36+cx*.8,-.72,.22,.18),'#7fd0d6',.05);X.fillStyle='rgba(255,255,255,.7)';X.fill(E(k*.36+cx*.8-.07,-.78,.07,.05));}};return{hair:'#c9562c',browT:.13,front:zap,skin:'#eccfae'};})();
+function ctaScreen(u){T=u+400;const X0=X;X=V;V.save();rays('#e8872a','#f5a238',18,u*.12,540,1180);const p=k=>Math.max(.01,pop(seg(u,k,k+.28)));
+  at(540,1180,()=>{closeup(INV,0,0,205,{col:'#efe7d6',tie:'#3e8f8c',f:u<1.1?'stare':'sly',look:[0,-.75],mouth:u<1.1?'teeth':'smirk'});});for(const k of[-1,1]){const w=16*Math.sin(u*7+k);limb([[540+k*200,1560],[540+k*400,1420],[540+k*372,1060+w]],52);mitt(540+k*372,1050+w,1.5,k*.3);limb([[540+k*372,1040+w],[540+k*360,960+w]],30);}V.restore();X=X0;
+  const line=(s,y,z,c,k)=>{V.save();V.translate(540,y);V.scale(p(k),p(k));word(s,0,0,fit(s,z,960),c);V.restore();};line('FULL STORY',430,230,'#f7ead0',.1);line('ON YOUTUBE',670,230,'#f7ead0',.3);line('ODDLY INVENTED',1600,130,'#ffc23a',1.5);line('@oddlyinvented21',1725,84,'#f7ead0',1.8);
+  const e=(u-(CTA-.3))/.3;if(e>0){V.fillStyle=`rgba(6,3,8,${cl(e)})`;V.fillRect(0,0,1080,1920);}}
+window.frame=u=>{if(u>=STORY)ctaScreen(u-STORY);else story(...toFilm(u));};

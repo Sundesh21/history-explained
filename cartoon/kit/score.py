@@ -63,8 +63,9 @@ v,_=sf.read(H+'/voice.wav'); v=v[:N]; v=np.pad(v,(0,N-len(v))); v=compress(hp(v,
 en=np.convolve(np.abs(v),np.ones(4800)/4800,'same'); sp=np.clip(en/(en.max()*.15),0,1); du=1-.45*sp; rms=lambda x:np.sqrt((x[np.abs(x)>1e-3]**2).mean())
 fe=uniform_filter1d(maximum_filter1d(np.abs(fx*.32).max(1),int(.02*SR)),int(.012*SR)); fx=fx*np.minimum(1,(.26*(1-sp)+.085*sp)/(fe+1e-6))[:,None]   # effects stay under the voice
 V=(v/rms(v)*.16)[:,None]; B=mu/rms(mu)*.05*du[:,None]+fx*.32*(1-.3*sp*.45)[:,None]; mix=V+B; f=int(.2*SR); mix[-f:]*=np.linspace(1,0,f)[:,None]
+MU=mu/rms(mu)*.05*du[:,None]; stem=mix.copy()-MU*np.minimum(1,np.arange(N)[::-1]/f)[:,None]
 for c in(0,1): mix[:,c]=limit(mix[:,c],.8)
-os.makedirs(H+'/out',exist_ok=True); sf.write(H+'/out/mix.wav',mix.astype(np.float32),SR); L=[]
+os.makedirs(H+'/out',exist_ok=True); sf.write(H+'/out/mix.wav',mix.astype(np.float32),SR); sf.write(H+'/out/music.wav',MU.astype(np.float32),SR); sf.write(H+'/out/voice_fx.wav',stem.astype(np.float32),SR); L=[]
 for i in range(0,N-SR,SR//2):
     a=np.sqrt((V[i:i+SR]**2).mean()); c=np.sqrt((B[i:i+SR].mean(1)**2).mean())
     if a>.05: L.append((round(float(20*np.log10(a/(c+1e-6))),1),i/SR))

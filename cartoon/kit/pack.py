@@ -36,7 +36,7 @@ Thumbnail: `thumbnail.jpg`. Subtitles: `captions.srt`. Category: Education. Not 
 
 ## YouTube Shorts (`short.mp4`)
 Set **Related video** to the full episode once it is public.
-{b(S['title'])}{b(S['caption']+chr(10)+'Narration uses an AI voice.'+chr(10)+'#shorts '+h)}
+{b(S['title']+' '+M['hashtags'][0])}{b(S['caption']+chr(10)+'Narration uses an AI voice.'+chr(10)+'#shorts '+h)}
 ## TikTok (cover: `cover.jpg`, turn on the AI-generated label)
 {b(S['caption']+chr(10)+'#learnontiktok '+h)}
 ## Instagram and Facebook Reels (cover: `cover.jpg`)

@@ -2,7 +2,7 @@
 // page.html?ep=<folder under cartoon/episodes>&mode=wide|tall|art
 const Q=new URLSearchParams(location.search),MODE=Q.get('mode')||'wide',EP='../episodes/'+Q.get('ep')+'/';
 document.write(MODE==='tall'?'<canvas id=s width=1920 height=1080></canvas><canvas id=c width=1080 height=1920></canvas><canvas id=m width=54 height=96></canvas>':'<canvas id=c width=2560 height=1440></canvas>');
-for(const f of[EP+'timing.js','art.js','cast.js',EP+'film.js',...(MODE==='tall'?['tall.js']:[])])document.write('<script src="'+f+'"><\/script>');
+for(const f of[EP+'timing.js','art.js','cast.js',EP+'film.js',...(MODE==='tall'?[EP+'hook.js','tall.js']:[])])document.write('<script src="'+f+'"><\/script>');
 </script><script>
 X=(MODE==='tall'?s:c).getContext('2d');if(MODE==='wide'){const f0=window.frame;window.frame=t=>{X.save();X.scale(c.width/1920,c.width/1920);f0(t);X.restore();};}
 window.length_=()=>MODE==='tall'?SHORT.end:DUR;

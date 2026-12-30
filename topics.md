@@ -21,26 +21,30 @@ The mix since 29 Dec 2026: about two disaster or "everyone gets this wrong" stor
 - [x] Why planes don't crash into each other: the birth of air traffic control → cartoon/episodes/004-air-traffic-control
 - [x] The spacecraft lost because two teams used different units (Mars Climate Orbiter, 1999) → cartoon/episodes/005-mars-climate-orbiter
 - [ ] Everyone credits Charles Darrow for Monopoly. But Lizzie Magie got there first
-- [ ] The first webcam watched a coffee pot (Cambridge, 1991)
-- [ ] The film that was almost deleted: Toy Story 2 and the copy at home
-- [ ] How deleting 11 lines of code broke the internet (left-pad, 2016)
+- [ ] The man who invented the pop-up ad, and said sorry for it (Ethan Zuckerman)
 - [ ] The first traffic light blew up (London, 1868)
+- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
+- [ ] The man who wrote the password rules, and regretted them (Bill Burr, 2003)
+- [ ] The glue that failed and became the Post-it note
+- [ ] How deleting 11 lines of code broke the internet (left-pad, 2016)
+- [ ] Play-Doh was sold as wallpaper cleaner
+- [ ] The five-minute shortcut that became Ctrl+Alt+Delete
+- [ ] The treadmill was invented for prisoners (William Cubitt, 1818)
+- [ ] Why Bluetooth is named after a Viking king
+- [ ] How the QR code was born in a car parts factory
+- [ ] Bubble Wrap was supposed to be wallpaper
+- [ ] The first webcam watched a coffee pot (Cambridge, 1991)
+- [ ] Everyone credits Edison for the light bulb. Who really invented it?
+- [ ] The film that was almost deleted: Toy Story 2 and the copy at home
 - [ ] The passenger jet that ran out of fuel at 41,000 feet over a units mistake, and landed on a racetrack (Gimli Glider, 1983)
 - [ ] The software mistake that cost 440 million dollars in 45 minutes (Knight Capital, 2012)
-- [ ] Why Bluetooth is named after a Viking king
-- [ ] Everyone credits Edison for the light bulb. Who really invented it?
 - [ ] The billion-dollar telescope that needed glasses (Hubble, 1990)
-- [ ] The glue that failed and became the Post-it note
 - [ ] The bridge that shook itself apart (Tacoma Narrows, 1940)
 - [ ] One line of code silenced America's phones (AT&T, 1990)
-- [ ] Bubble Wrap was supposed to be wallpaper
 - [ ] The day Facebook locked itself out (October 2021)
 - [ ] Hedy Lamarr and Wi-Fi: what the famous story gets right and wrong
-- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
-- [ ] How the QR code was born in a car parts factory
 - [ ] The first text message said "Merry Christmas" (1992)
 - [ ] The computer mouse was a wooden box with wheels
 - [ ] Velcro: a walk with a dog and a coat full of burrs
 - [ ] How proving you are not a robot helped digitise old books (reCAPTCHA)
-- [ ] The five-minute shortcut that became Ctrl+Alt+Delete
 - [ ] Who drew the first emoji? (the answer keeps changing)

@@ -1,13 +1,122 @@
 {
  "title": "One Student Broke the Internet With a Rule: 1 in 7",
- "titles": ["The Polite Worm That Broke the Internet", "In 1988, a Student Accidentally Broke the Internet"],
+ "titles": [
+  "The Polite Worm That Broke the Internet",
+  "In 1988, a Student Accidentally Broke the Internet"
+ ],
  "description": "On a Wednesday night in November 1988, computers all over America slowed to a crawl. The cause was a small program that copied itself from machine to machine, written by a first-year graduate student named Robert Tappan Morris.\n\nHe had given it one polite rule. Then he added an exception: one time in seven, stay anyway. This is the true story of the Morris worm, the night the internet got sick, and why your phone keeps asking you to install updates.",
- "chapters": [["l0","The internet gets sick"],["l4","The polite rule"],["l9","The internet of 1988"],["l14","Door 1: the mail program"],["l16","Door 2: a program called finger"],["l19","Doors 3 and 4: trust and passwords"],["l22","Hiding in plain sight"],["l23","The night of November 2"],["l26","A warning nobody received"],["l29","Taking the worm apart"],["l34","How many computers?"],["l36","The awkward part"],["l38","The trial"],["l40","What happened next"],["l45","Next time"]],
- "tags": ["morris worm","internet worm","1988 internet","robert morris","first computer worm","computer virus history","hacking history","cybersecurity history","buffer overflow","CERT","computer fraud and abuse act","tech history","history of the internet","animated history","cartoon history","strange history","why updates matter"],
- "hashtags": ["#techhistory","#cybersecurity","#history"],
- "sources": ["Eichin and Rochlis (MIT), With Microscope and Tweezers: An Analysis of the Internet Virus of November 1988 (1989)","Wikipedia: Morris worm; Robert Tappan Morris; Robert Morris (cryptographer)","Cornellians (Cornell University), The Morris Worm","UPI, A federal jury Monday convicted Robert Tappan Morris (22 January 1990)","Lawrence Livermore National Laboratory, 1988: Morris worm","Carnegie Mellon University Software Engineering Institute, on the founding of CERT","Computer History Museum, Robert T. Morris","Associated Press, sentencing report (5 May 1990)"],
+ "chapters": [
+  [
+   "l0",
+   "The internet gets sick"
+  ],
+  [
+   "l4",
+   "The polite rule"
+  ],
+  [
+   "l9",
+   "The internet of 1988"
+  ],
+  [
+   "l14",
+   "Door 1: the mail program"
+  ],
+  [
+   "l16",
+   "Door 2: a program called finger"
+  ],
+  [
+   "l19",
+   "Doors 3 and 4: trust and passwords"
+  ],
+  [
+   "l22",
+   "Hiding in plain sight"
+  ],
+  [
+   "l23",
+   "The night of November 2"
+  ],
+  [
+   "l26",
+   "A warning nobody received"
+  ],
+  [
+   "l29",
+   "Taking the worm apart"
+  ],
+  [
+   "l34",
+   "How many computers?"
+  ],
+  [
+   "l36",
+   "The awkward part"
+  ],
+  [
+   "l38",
+   "The trial"
+  ],
+  [
+   "l40",
+   "What happened next"
+  ],
+  [
+   "l45",
+   "Next time"
+  ]
+ ],
+ "tags": [
+  "morris worm",
+  "internet worm",
+  "1988 internet",
+  "robert morris",
+  "first computer worm",
+  "computer virus history",
+  "hacking history",
+  "cybersecurity history",
+  "buffer overflow",
+  "CERT",
+  "computer fraud and abuse act",
+  "tech history",
+  "history of the internet",
+  "animated history",
+  "cartoon history",
+  "strange history",
+  "why updates matter"
+ ],
+ "hashtags": [
+  "#techhistory",
+  "#cybersecurity",
+  "#history"
+ ],
+ "sources": [
+  "Eichin and Rochlis (MIT), With Microscope and Tweezers: An Analysis of the Internet Virus of November 1988 (1989)",
+  "Wikipedia: Morris worm; Robert Tappan Morris; Robert Morris (cryptographer)",
+  "Cornellians (Cornell University), The Morris Worm",
+  "UPI, A federal jury Monday convicted Robert Tappan Morris (22 January 1990)",
+  "Lawrence Livermore National Laboratory, 1988: Morris worm",
+  "Carnegie Mellon University Software Engineering Institute, on the founding of CERT",
+  "Computer History Museum, Robert T. Morris",
+  "Associated Press, sentencing report (5 May 1990)"
+ ],
  "jokes": "The top hat, the paper bag, the newspaper and the tweezers are visual jokes.",
  "comment": "Do you press INSTALL or LATER? Be honest.",
- "short": {"title": "One Student Accidentally Broke the Internet","caption": "In 1988, a student wrote a program with one polite rule: if a copy is already running, leave. Then he added an exception. One time in seven, stay anyway. It slowed computers all over America.","x": "1988: a student gives his program a polite rule. Then one exception: 1 time in 7, stay anyway.\nThat was enough to break the internet."},
- "check": ["Robert Morris is a living person. The script sticks to reported facts and says he \"probably\" never meant for this to happen.","Sources differ on the origin: he was at Cornell, and the worm entered the network through a computer at MIT. The script says both.","\"6,000 computers\" is presented as a guess, which is how Paul Graham describes it."]
+ "short": {
+  "title": "One Student Accidentally Broke the Internet",
+  "caption": "In 1988, a student wrote a program with one polite rule: if a copy is already running, leave. Then he added an exception. One time in seven, stay anyway. It slowed computers all over America.",
+  "x": "1988: a student gives his program a polite rule. Then one exception: 1 time in 7, stay anyway.\nThat was enough to break the internet.",
+  "hook": {
+   "say": "One polite little worm broke the internet.",
+   "line": 7,
+   "word": "disaster",
+   "plus": 0.35
+  }
+ },
+ "check": [
+  "Robert Morris is a living person. The script sticks to reported facts and says he \"probably\" never meant for this to happen.",
+  "Sources differ on the origin: he was at Cornell, and the worm entered the network through a computer at MIT. The script says both.",
+  "\"6,000 computers\" is presented as a guess, which is how Paul Graham describes it."
+ ]
 }

@@ -1,5 +1,5 @@
 // 002: the 1988 internet worm. Shot times follow the narration; {z,x} frames the vertical cut (the first minute).
-const SHORT={title:['ONE STUDENT','BROKE THE INTERNET'],tail:[endOf(8)+.35,'1 IN 7. OOPS.'],lines:[[0,8],[23,28],[30,30],[36,39],[41,44]]};
+const SHORT={title:['ONE STUDENT','BROKE THE INTERNET'],tail:[endOf(8)+.35,'1 IN 7. OOPS.'],lines:[[0,8],[23,28],[30,30],[36,38],[41,44]]};
 const ROB={hair:'#4a3020',front:hairCurly('#5a3a26'),w:.93,h:1.03,skin:'#ecc9a6'},DAD={hair:'#b9b3ab',front:hairBald('#c9c3ba'),glasses:1,w:1.0,h:1.03,skin:'#e8c4a4'},PAL3={hair:'#6b4a2e',front:hairLong('#7a5232'),stache:1,w:.95,h:.98,skin:'#e6bd98'},JUDGE={hair:'#d9d4ca',front:hairCurly('#e4dfd4'),w:1.05,h:.98,skin:'#c98f6c'};
 const GRN='#4f7a5a';
 // the worm: head at (x,y), body trailing left. o: tie, hat, bag, f (mood), n (length), flip

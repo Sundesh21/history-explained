@@ -1,13 +1,127 @@
 {
  "title": "The First Air Traffic Controllers Couldn't See the Planes",
- "titles": ["They Kept Planes Apart With a Little Brass Boat", "America's First Control Tower Was a Wheelbarrow"],
+ "titles": [
+  "They Kept Planes Apart With a Little Brass Boat",
+  "America's First Control Tower Was a Wheelbarrow"
+ ],
  "description": "Winter, 1936. Two airliners are in thick cloud on their way to Newark, and neither pilot can see the other. The man whose job is to keep them apart cannot see them either. He has no radar and no radio link to the pilots. He has a map, a telephone, and a little brass boat.\n\nThis is the true story of how air traffic control began: a little room on a platform in London, a man with a wheelbarrow and two flags in St. Louis, and the \"shrimp boats\" that controllers were still pushing around long after radar arrived. And it ends with the three layers that keep planes apart today.",
- "chapters": [["l0","Two planes, one cloud, one brass boat"],["l9","When nobody was in charge of the sky"],["l11","A room on a platform in London"],["l14","The man with the wheelbarrow"],["l19","A free for all, and the first radios"],["l21","The gap between the airports"],["l24","How a message reached a pilot"],["l27","Radar arrives, and the boats stay"],["l31","1956, and one agency for the whole sky"],["l34","The airplanes introduce themselves"],["l36","Why planes do not crash today: three layers"],["l40","What happened to Archie"],["l44","Next time"]],
- "tags": ["air traffic control","history of air traffic control","archie league","first air traffic controller","shrimp boats","why planes don't crash","croydon airport","jimmy jeffs","newark airport history","aviation history","radar","transponder","tcas","faa history","control tower","how air traffic control works","tech history","animated history","cartoon history","strange history"],
- "hashtags": ["#aviation","#airtrafficcontrol","#techhistory"],
- "sources": ["FAA, Air Traffic Control photo album (Newark, maps, shrimp boats, no direct radio): https://www.faa.gov/about/history/photo_album/air_traffic_control","Port Authority of NY and NJ, Flashback: Early Air Traffic Controllers: https://portfolio.panynj.gov/2016/09/15/flashback-early-air-traffic-controllers/","FAA, A Chair, a Wheelbarrow and Two Flags: https://www.faa.gov/blog/clearedfortakeoff/chair-wheelbarrow-and-two-flags","The Common Reader (Washington University), Managing Air Traffic before PATCO: https://commonreader.wustl.edu/managing-air-traffic-before-patco/","Historic Croydon Airport Trust, Air Traffic Control: https://www.historiccroydonairport.org.uk/?p=279","Wikipedia, Jimmy Jeffs: https://en.wikipedia.org/wiki/Jimmy_Jeffs","NATCA, A History of Air Traffic Control: https://www.natca.org/wp-content/uploads/2015/04/ATCHistory.pdf","NATCA, Early Air Traffic Control Challenges: https://natca.org/2017/05/12/early-air-traffic-control-challenges-2/","AVweb, ATC History: https://avweb.com/features/atc-history/","FAA Lessons Learned, the 1956 Grand Canyon collision: https://www.faa.gov/lessons_learned/transport_airplane/accidents/N6902C","14 CFR 91.179, cruising altitudes: https://www.law.cornell.edu/cfr/text/14/91.179","FAA, Introduction to TCAS II: https://skybrary.aero/sites/default/files/bookshelf/3340.pdf","FAA, Air Traffic By the Numbers: https://www.faa.gov/airtraffic/air-traffic-numbers"],
+ "chapters": [
+  [
+   "l0",
+   "Two planes, one cloud, one brass boat"
+  ],
+  [
+   "l9",
+   "When nobody was in charge of the sky"
+  ],
+  [
+   "l11",
+   "A room on a platform in London"
+  ],
+  [
+   "l14",
+   "The man with the wheelbarrow"
+  ],
+  [
+   "l19",
+   "A free for all, and the first radios"
+  ],
+  [
+   "l21",
+   "The gap between the airports"
+  ],
+  [
+   "l24",
+   "How a message reached a pilot"
+  ],
+  [
+   "l27",
+   "Radar arrives, and the boats stay"
+  ],
+  [
+   "l31",
+   "1956, and one agency for the whole sky"
+  ],
+  [
+   "l34",
+   "The airplanes introduce themselves"
+  ],
+  [
+   "l36",
+   "Why planes do not crash today: three layers"
+  ],
+  [
+   "l40",
+   "What happened to Archie"
+  ],
+  [
+   "l44",
+   "Next time"
+  ]
+ ],
+ "tags": [
+  "air traffic control",
+  "history of air traffic control",
+  "archie league",
+  "first air traffic controller",
+  "shrimp boats",
+  "why planes don't crash",
+  "croydon airport",
+  "jimmy jeffs",
+  "newark airport history",
+  "aviation history",
+  "radar",
+  "transponder",
+  "tcas",
+  "faa history",
+  "control tower",
+  "how air traffic control works",
+  "tech history",
+  "animated history",
+  "cartoon history",
+  "strange history"
+ ],
+ "hashtags": [
+  "#aviation",
+  "#airtrafficcontrol",
+  "#techhistory"
+ ],
+ "sources": [
+  "FAA, Air Traffic Control photo album (Newark, maps, shrimp boats, no direct radio): https://www.faa.gov/about/history/photo_album/air_traffic_control",
+  "Port Authority of NY and NJ, Flashback: Early Air Traffic Controllers: https://portfolio.panynj.gov/2016/09/15/flashback-early-air-traffic-controllers/",
+  "FAA, A Chair, a Wheelbarrow and Two Flags: https://www.faa.gov/blog/clearedfortakeoff/chair-wheelbarrow-and-two-flags",
+  "The Common Reader (Washington University), Managing Air Traffic before PATCO: https://commonreader.wustl.edu/managing-air-traffic-before-patco/",
+  "Historic Croydon Airport Trust, Air Traffic Control: https://www.historiccroydonairport.org.uk/?p=279",
+  "Wikipedia, Jimmy Jeffs: https://en.wikipedia.org/wiki/Jimmy_Jeffs",
+  "NATCA, A History of Air Traffic Control: https://www.natca.org/wp-content/uploads/2015/04/ATCHistory.pdf",
+  "NATCA, Early Air Traffic Control Challenges: https://natca.org/2017/05/12/early-air-traffic-control-challenges-2/",
+  "AVweb, ATC History: https://avweb.com/features/atc-history/",
+  "FAA Lessons Learned, the 1956 Grand Canyon collision: https://www.faa.gov/lessons_learned/transport_airplane/accidents/N6902C",
+  "14 CFR 91.179, cruising altitudes: https://www.law.cornell.edu/cfr/text/14/91.179",
+  "FAA, Introduction to TCAS II: https://skybrary.aero/sites/default/files/bookshelf/3340.pdf",
+  "FAA, Air Traffic By the Numbers: https://www.faa.gov/airtraffic/air-traffic-numbers"
+ ],
  "jokes": "The two airliners in the opening, the flight numbers, the faces on the boats, the bathroom, the bird and the glass case are inventions or visual jokes.",
  "comment": "Window seat or aisle seat? And do you look out of the window?",
- "short": {"title": "They Guided Planes They Couldn't See","caption": "In 1936, the man keeping airliners apart had no radar and no radio link to the pilots. He had a map, a telephone, and a little brass boat. Controllers were still pushing \"shrimp boats\" around long after radar arrived.","x": "1936: the man keeping airliners apart has no radar and no radio link to the pilots.\nHe has a map, a telephone, and a little brass boat."},
- "check": ["The opening scene (two airliners in cloud, winter 1936) is an example of how the work was done, not one recorded flight. That is why it starts with \"Picture\".","The film mentions the 1956 Grand Canyon collision, in which 128 people died. It is told in three plain sentences, with no jokes or crash pictures, and it is not in the Short, the title or the thumbnail.","The cork bath mat story rests on Wikipedia's page about Jimmy Jeffs, so the script says \"the story goes\".","\"First\" claims: the FAA calls Archie League America's first air traffic controller, and others say \"generally considered\". Croydon is \"usually called\" the first airport control tower; it was ordered in February 1920.","The Port Authority dates the government takeover of the control centers to 1937. The FAA and NATCA say July 1936, which the script uses.","William Conrad's \"free for all\" is a short quote from a 1996 interview, given on the Port Authority's website.","The FAA's figure of 44,360 flights a day has no year on the FAA page."]
+ "short": {
+  "title": "They Guided Planes They Couldn't See",
+  "caption": "In 1936, the man keeping airliners apart had no radar and no radio link to the pilots. He had a map, a telephone, and a little brass boat. Controllers were still pushing \"shrimp boats\" around long after radar arrived.",
+  "x": "1936: the man keeping airliners apart has no radar and no radio link to the pilots.\nHe has a map, a telephone, and a little brass boat.",
+  "hook": {
+   "say": "Two planes. Same height. And all that keeps them apart, is a tiny brass boat.",
+   "line": 6,
+   "plus": 0.5,
+   "z": 1.12,
+   "x": 960
+  }
+ },
+ "check": [
+  "The opening scene (two airliners in cloud, winter 1936) is an example of how the work was done, not one recorded flight. That is why it starts with \"Picture\".",
+  "The film mentions the 1956 Grand Canyon collision, in which 128 people died. It is told in three plain sentences, with no jokes or crash pictures, and it is not in the Short, the title or the thumbnail.",
+  "The cork bath mat story rests on Wikipedia's page about Jimmy Jeffs, so the script says \"the story goes\".",
+  "\"First\" claims: the FAA calls Archie League America's first air traffic controller, and others say \"generally considered\". Croydon is \"usually called\" the first airport control tower; it was ordered in February 1920.",
+  "The Port Authority dates the government takeover of the control centers to 1937. The FAA and NATCA say July 1936, which the script uses.",
+  "William Conrad's \"free for all\" is a short quote from a 1996 interview, given on the Port Authority's website.",
+  "The FAA's figure of 44,360 flights a day has no year on the FAA page."
+ ]
 }

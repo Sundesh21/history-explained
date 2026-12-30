@@ -1,0 +1,338 @@
+[
+ {
+  "id": "l0",
+  "text": "It is two in the morning, in California. September, nineteen ninety nine. And a spacecraft is about to arrive at Mars.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l1",
+  "text": "It has been flying for nine and a half months. Now it fires its main engine, to slow down. In a few minutes, it will pass behind the planet, and its radio will go quiet. As planned.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l2",
+  "text": "The radio goes quiet. Forty nine seconds too early.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.1
+ },
+ {
+  "id": "l3",
+  "text": "It should come out again, on the other side, about twenty minutes later. So everybody waits.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l4",
+  "text": "And waits.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l5",
+  "text": "It never came back. And when they worked out its real path, they saw why. It was supposed to pass more than two hundred kilometers above Mars. It came in, at fifty seven.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l6",
+  "text": "That is not space anymore. That is air.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.55
+ },
+ {
+  "id": "l7",
+  "text": "And what pushed it so far off course, was not a rock, or a broken engine. It was a number.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l8",
+  "text": "A small, ordinary number. And the question that everything hung on, was a very simple one. One, what?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.9
+ },
+ {
+  "id": "l9",
+  "text": "To see how a little number can do that, meet the Mars Climate Orbiter.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l10",
+  "text": "It was going to be a weather satellite. The first one ever, at another planet. It would watch the clouds, the dust, and the water in the air.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l11",
+  "text": "Two teams looked after it. Lockheed Martin, in Colorado, had built it. And NASA's Jet Propulsion Laboratory, in California, worked out where it was going.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l12",
+  "text": "And it had one odd feature. It only had one wing. All of its solar panels, were on the same side.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l13",
+  "text": "Now, sunlight pushes on things. Very, very gently. And if you only have one wing, that push slowly turns you around.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l14",
+  "text": "To hold itself steady, the orbiter had spinning wheels inside. And every so often, it fired tiny puffs of gas, to slow those wheels down again.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l15",
+  "text": "Because of that one wing, this happened ten to fourteen times more often than the navigators expected.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l16",
+  "text": "And every puff nudged the orbiter a little off its path. So a program on the ground worked out how hard each push was, and put the number in a file, for the navigators.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l17",
+  "text": "Now, the rules were clear. The number had to be metric. Newton seconds.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l18",
+  "text": "The program wrote it, in pound seconds.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l19",
+  "text": "One pound of push, is almost four and a half newtons. So every single nudge was more than four times stronger than the navigators thought.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l20",
+  "text": "And here is the odd part. The spacecraft had it right. Its own computer worked in metric. Only the program back on Earth got it wrong.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l21",
+  "text": "So, why did nobody notice? Well. This is the painful bit. They did.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.2
+ },
+ {
+  "id": "l22",
+  "text": "For the first four months, the file did not work at all. Its format was broken. So the navigators got an email every time there was a puff. And they worked out the rest by themselves.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l23",
+  "text": "In April, the format was finally fixed. And within about a week, the numbers looked wrong.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l24",
+  "text": "But the mistake was hiding in a clever place. Navigators track a spacecraft by its radio signal. It shifts, like the sound of a passing siren.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l25",
+  "text": "That tells you, very precisely, if it is moving towards you, or away from you. But these nudges went mostly sideways. Which is exactly where you cannot see.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l26",
+  "text": "So the doubts stayed small. And they stayed informal. People sent emails. But nobody filled in the official form, for when something is wrong.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l27",
+  "text": "It did not help that the team was short of people. And it was flying three Mars missions, at the same time.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l28",
+  "text": "Then came the last week. On the fifteenth of September, one more correction. It should bring the orbiter in, two hundred and twenty six kilometers above Mars.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l29",
+  "text": "But the new estimates came out lower. A hundred and fifty, to a hundred and seventy. And just before arrival, a hundred and ten.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l30",
+  "text": "They believed it could survive, down to about eighty. So on paper, it was still, just about, fine.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l31",
+  "text": "There was one last chance. A fifth correction, to lift it higher. They talked about it. But the plan was not ready. And the orbiter was already busy, getting ready to arrive. So it never happened.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l32",
+  "text": "And the real number, was fifty seven.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l33",
+  "text": "So what happened to it? Either the air tore it apart. Or, it came out on the other side, and it is still going around the sun. The investigators could not say which.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l34",
+  "text": "Six days after it vanished, they finally found the mistake. The navigators and the spacecraft engineers compared their numbers. And the difference, was the difference between a pound, and a newton.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l35",
+  "text": "The newspapers loved it. A hundred and twenty five million dollars worth of spacecraft. Lost, because of a units mistake.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l36",
+  "text": "But NASA's head of space science, Edward Weiler, put it like this. People sometimes make errors. The problem here, was not the error.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l37",
+  "text": "The problem was, that all the checks that should have caught it, did not.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l38",
+  "text": "The investigators made a list. Besides the units, they counted eight more things that had gone wrong. Among them, too few people. Too little training. And too little talking.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l39",
+  "text": "So the orbiter was not lost because somebody made a mistake. It was lost, because a mistake was allowed to travel, all the way to Mars.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.2
+ },
+ {
+  "id": "l40",
+  "text": "A second spacecraft was right behind it. The Mars Polar Lander. This time, they checked the units. And it was lost too. Most likely, for a completely different reason.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l41",
+  "text": "But the weather satellite gets a better ending. It had carried an instrument, for measuring the air on Mars. And that was already the second try. The first one was lost in nineteen ninety three.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l42",
+  "text": "So the same team built another one. And they sent it on another spacecraft. And in March, two thousand and six, it arrived.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l43",
+  "text": "In one piece.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l44",
+  "text": "And twenty years later, that spacecraft was still there. Still flying around Mars.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l45",
+  "text": "So the next time somebody gives you a number, be a little difficult. It is thirty degrees outside. Swimsuit, or coat?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l46",
+  "text": "Just ask them. Thirty, what?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.7
+ },
+ {
+  "id": "l47",
+  "text": "Next time. A man got rich and famous for inventing Monopoly. But a woman got there first. About thirty years before him.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

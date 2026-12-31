@@ -1,8 +1,8 @@
 {
- "title": "One Student Broke the Internet With a Rule: 1 in 7",
+ "title": "He Broke the Internet. Then MIT Hired Him.",
  "titles": [
-  "The Polite Worm That Broke the Internet",
-  "In 1988, a Student Accidentally Broke the Internet"
+  "One Student Broke the Internet in One Night",
+  "The Polite Worm That Broke the Internet"
  ],
  "description": "On a Wednesday night in November 1988, computers all over America slowed to a crawl. The cause was a small program that copied itself from machine to machine, written by a first-year graduate student named Robert Tappan Morris.\n\nHe had given it one polite rule. Then he added an exception: one time in seven, stay anyway. This is the true story of the Morris worm, the night the internet got sick, and why your phone keeps asking you to install updates.",
  "chapters": [
@@ -104,7 +104,7 @@
  "jokes": "The top hat, the paper bag, the newspaper and the tweezers are visual jokes.",
  "comment": "Do you press INSTALL or LATER? Be honest.",
  "short": {
-  "title": "One Student Accidentally Broke the Internet",
+  "title": "This Student Broke the Internet in One Night",
   "caption": "In 1988, a student wrote a program with one polite rule: if a copy is already running, leave. Then he added an exception. One time in seven, stay anyway. It slowed computers all over America.",
   "x": "1988: a student gives his program a polite rule. Then one exception: 1 time in 7, stay anyway.\nThat was enough to break the internet.",
   "hook": {

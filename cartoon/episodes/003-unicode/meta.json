@@ -1,8 +1,8 @@
 {
- "title": "How Every Language on Earth Got Into Your Phone",
+ "title": "This Address Is Nonsense. So How Did It Arrive?",
  "titles": [
-  "A Parcel Addressed in Nonsense Still Arrived. Here Is Why.",
-  "The Code Behind Every Letter You Type"
+  "Your Computer Can't Store a Single Letter",
+  "How Every Language on Earth Got Into Your Phone"
  ],
  "description": "A parcel arrives at a Russian post office, and the address is complete nonsense. It is not Russian, not French, not any language on Earth. The post office works it out anyway.\n\nThat nonsense had a cause: every country had its own list of numbers for letters, and the lists did not agree. This is the true story of Unicode, the one list that ended the confusion, and of the night its most important trick was worked out on a placemat in a New Jersey diner.",
  "chapters": [
@@ -100,7 +100,7 @@
  "jokes": "The walking letters, the disguises, the bouncer, the bin and the book cover are visual jokes, and the address on the parcel is an example, not the real one. Contains small subsets of the Noto fonts (SIL Open Font License).",
  "comment": "What does your name look like when a computer gets it wrong?",
  "short": {
-  "title": "The Post Office That Read Nonsense",
+  "title": "This Address Is Nonsense. It Arrived Anyway.",
   "caption": "A parcel arrived in Russia with an address in no language on Earth. A computer had swapped every Russian letter for a wrong one, and a friend in France copied it down by hand. The post office decoded it.",
   "x": "A parcel arrives in Russia. The address is in no language on Earth.\nThe post office decodes it anyway, letter by letter.",
   "hook": {

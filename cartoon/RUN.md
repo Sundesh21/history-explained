@@ -40,7 +40,9 @@ GitHub renders all of this and publishes a Release. The session writes the episo
    - Do not name anything `INV`, `CTA`, `SEGS` or `STORY`: the kit uses those names.
    - Original characters only. No logos, no real likenesses, nothing copied from another channel. No gore.
 5. **Sound** in `audio.py` (helpers are listed at the top of `kit/score.py`): a different mood for each section, a sound on every visible action, silence before a joke lands.
-6. **Post text** in `meta.json`: same fields as episode 002. Title under 60 characters, true, and different from the thumbnail words. `check` lists what Sandesh should double-check.
+6. **Post text** in `meta.json`: same fields as episode 002. Title under 60 characters, true, and different from the thumbnail words.
+   **Titles must be as clickable as the truth allows** (Sandesh, 31 Dec 2026). Two short beats that clash work best: "He Broke the Internet. Then MIT Hired Him." Lead with a person, a disaster or a contradiction, open a question and don't answer it.
+   No "How X works", no names or dates nobody knows, no ALL CAPS, nothing the video doesn't deliver. Write ten, keep the best as `title`, two more in `titles`, and a different one for `short.title`. If people died, stay sober. `check` lists what Sandesh should double-check.
 7. **Preview:**
    ```
    export LEMO=$HOME/lemo-opuscar; sh cartoon/kit/setup.sh        # once per session, about 1 GB

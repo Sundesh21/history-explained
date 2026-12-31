@@ -1,0 +1,412 @@
+[
+ {
+  "id": "l0",
+  "text": "It is July, nineteen seventy seven. At a landfill in Minnesota, a bulldozer is about to do something strange.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l1",
+  "text": "It is going to bury board games. About forty thousand of them. And the news cameras are rolling.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l2",
+  "text": "The games are not broken. They are not dangerous. Their only crime, is their name.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l3",
+  "text": "They are called Anti-Monopoly. And the company that makes Monopoly, has just won in court.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l4",
+  "text": "But the professor who made them is not giving up. Because he has found something out.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.55
+ },
+ {
+  "id": "l5",
+  "text": "Everybody knew who invented Monopoly. The story came in the box. A man called Charles Darrow, who was out of work, in the Great Depression.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l6",
+  "text": "It is a lovely story. There is just one problem with it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l7",
+  "text": "When Darrow sold that game, it was already about thirty years old.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l8",
+  "text": "And it was invented by a woman, called Lizzie.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.9
+ },
+ {
+  "id": "l9",
+  "text": "To meet her, go back to Washington, at the start of the nineteen hundreds.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l10",
+  "text": "Lizzie Magie is a typist, at the Dead Letter Office. That is where lost mail goes. She earns about ten dollars a week.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4,
+  "say": "Lizzie Magee is a typist, at the Dead Letter Office. That is where lost mail goes. She earns about ten dollars a week."
+ },
+ {
+  "id": "l11",
+  "text": "She is full of ideas. She already has a patent, for a typewriter gadget. And one thing really bothers her.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l12",
+  "text": "A few people own the land. And everybody else, pays them rent.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l13",
+  "text": "Her father had given her a book, by a man called Henry George. His answer, was one big tax, on land.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l14",
+  "text": "Now, try explaining that at a party.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.7
+ },
+ {
+  "id": "l15",
+  "text": "So Lizzie has a better idea. She turns it into a game.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l16",
+  "text": "She calls it, the Landlord's Game. And you would know it at once. You go around a square board. You buy railroads. You pay rent. There is a public park.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l17",
+  "text": "And one corner says, go to jail.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l18",
+  "text": "But her game came with two sets of rules. In the first, whenever somebody made money, everybody got a share.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l19",
+  "text": "In the second, you grabbed everything you could, and crushed your friends.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l20",
+  "text": "The first one was the lesson. The second one, was the warning.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l21",
+  "text": "Guess which one people liked.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 2.0
+ },
+ {
+  "id": "l22",
+  "text": "She got her patent in January, nineteen oh four. And she knew how to get attention.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l23",
+  "text": "A few years later, she put herself up for sale, in a newspaper advertisement. To the highest bidder. It was a protest, and it made headlines across the country.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l24",
+  "text": "We are not machines, she said. Girls have minds, desires, hopes, and ambition.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l25",
+  "text": "Meanwhile, her game went travelling. Friends taught it to friends. Students played it. People drew their own boards, by hand. And every copy came out a little different.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l26",
+  "text": "After a while, many of them just called it, monopoly.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l27",
+  "text": "In Atlantic City, a group of Quakers put their own streets on the board. And for playing pieces, they used little things from around the house.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l28",
+  "text": "One of the people who learned to play it, was Charles Todd. He made a board of his own. And on it, he made one tiny mistake.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l29",
+  "text": "There is a real place there, called Marven Gardens. With an E. Todd wrote it, with an I.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5,
+  "say": "There is a real place there, called Marvin Gardens. With an E. Todd wrote it, with an I."
+ },
+ {
+  "id": "l30",
+  "text": "Remember that I.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l31",
+  "text": "Around nineteen thirty two, Todd and his wife taught the game to some friends. And one of them, was Charles Darrow.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l32",
+  "text": "Darrow loved it. He just had one small question. Could Todd, perhaps, write down the rules?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l33",
+  "text": "Then Darrow drew his own boards, on oilcloth. His family colored them in. And he sold them, as his own invention.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l34",
+  "text": "To be fair, he made it look better. And he did not give up easily. In nineteen thirty four, Milton Bradley said no. And Parker Brothers said no.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l35",
+  "text": "But the shops wanted more and more. So in nineteen thirty five, Parker Brothers bought it after all.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l36",
+  "text": "The next year alone, it sold more than one and three quarter million games. And Charles Darrow became a millionaire.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l37",
+  "text": "And how did he think of it? He called it, a freak.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.7
+ },
+ {
+  "id": "l38",
+  "text": "But Lizzie still had a patent. So that November, George Parker himself came to her house, to buy it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l39",
+  "text": "Lizzie got five hundred dollars. And no royalties.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.3
+ },
+ {
+  "id": "l40",
+  "text": "At first, she was delighted. Her game, and her lesson, would finally reach the whole country. She even wrote it a goodbye. Farewell, to my beloved brain child.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l41",
+  "text": "And then she saw who was getting the credit.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.2
+ },
+ {
+  "id": "l42",
+  "text": "So she held up her old boards, for the newspapers. One of them did the sums. The game had probably cost her more, than she ever made from it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l43",
+  "text": "It did not help. In the census of nineteen forty, she gave her job, as maker of games. And her income, as zero.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l44",
+  "text": "She died in nineteen forty eight. Her obituary did not mention Monopoly.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l45",
+  "text": "And that would have been the end. But in nineteen seventy three, an economics professor called Ralph Anspach made a game, about breaking monopolies up.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4,
+  "say": "And that would have been the end. But in nineteen seventy three, an economics professor called Ralph Anspock made a game, about breaking monopolies up."
+ },
+ {
+  "id": "l46",
+  "text": "He called it Anti-Monopoly. And then, the letter came.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l47",
+  "text": "While he was fighting it, his son found a line in a book. Darrow was not the inventor.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l48",
+  "text": "So the professor went looking. He found people who had played the game, years before Darrow. He found Lizzie's patent. And he found Charles Todd.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l49",
+  "text": "And he found that I. It was on Todd's board. It was on Darrow's board. And it was on the one, in everybody's cupboard.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l50",
+  "text": "Two people can have the same idea. It is much harder, to have the same typo.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l51",
+  "text": "The judge still ruled against him. And out came the bulldozer.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l52",
+  "text": "Later, he even went back, to dig his games up. Six hours, in the freezing cold. He did not find a single one.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l53",
+  "text": "But he never stopped. And in nineteen eighty two, an appeals court took his side. In the end, he kept his name. And Lizzie, got hers back.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l54",
+  "text": "In nineteen ninety five, Parker Brothers even apologized for the typo. To the people of Marven Gardens.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.8,
+  "say": "In nineteen ninety five, Parker Brothers even apologized for the typo. To the people of Marvin Gardens."
+ },
+ {
+  "id": "l55",
+  "text": "So the next time you play, and one person owns everything, and everybody else is broke, and nobody is speaking to each other. Think of Lizzie.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l56",
+  "text": "The game is not going wrong. That was her whole point.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l57",
+  "text": "Next time. The man who invented the pop up ad. And then, said sorry for it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

@@ -20,7 +20,7 @@ The mix since 29 Dec 2026: about two disaster or "everyone gets this wrong" stor
 - [x] How Unicode saved every language on your phone → cartoon/episodes/003-unicode
 - [x] Why planes don't crash into each other: the birth of air traffic control → cartoon/episodes/004-air-traffic-control
 - [x] The spacecraft lost because two teams used different units (Mars Climate Orbiter, 1999) → cartoon/episodes/005-mars-climate-orbiter
-- [ ] Everyone credits Charles Darrow for Monopoly. But Lizzie Magie got there first
+- [x] Everyone credits Charles Darrow for Monopoly. But Lizzie Magie got there first → cartoon/episodes/006-monopoly
 - [ ] The man who invented the pop-up ad, and said sorry for it (Ethan Zuckerman)
 - [ ] The first traffic light blew up (London, 1868)
 - [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)

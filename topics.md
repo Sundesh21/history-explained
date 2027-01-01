@@ -21,7 +21,7 @@ Since 1 Jan 2027: everyday objects and people first, especially ideas that looke
 - [x] Why planes don't crash into each other: the birth of air traffic control → cartoon/episodes/004-air-traffic-control
 - [x] The spacecraft lost because two teams used different units (Mars Climate Orbiter, 1999) → cartoon/episodes/005-mars-climate-orbiter
 - [x] Everyone credits Charles Darrow for Monopoly. But Lizzie Magie got there first → cartoon/episodes/006-monopoly
-- [ ] The man who invented the pop-up ad, and said sorry for it (Ethan Zuckerman)
+- [x] The man who invented the pop-up ad, and said sorry for it (Ethan Zuckerman) → cartoon/episodes/007-pop-up-ad
 - [ ] The shop owner who hired people to pretend to use his new shopping carts (Sylvan Goldman, 1937; check how much rests on his own telling)
 - [ ] The man London laughed at for carrying an umbrella (Jonas Hanway, 1750s)
 - [ ] The man who got rich shipping ice to hot countries (Frederic Tudor, the "Ice King")

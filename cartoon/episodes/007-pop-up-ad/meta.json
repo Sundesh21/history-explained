@@ -1,0 +1,130 @@
+{
+ "title": "He Tried to Make Ads Less Annoying. He Made the Pop-Up.",
+ "titles": [
+  "He Made the Internet's Most Hated Ad. Then He Said Sorry.",
+  "One Angry Car Company Gave Us the Pop-Up Ad"
+ ],
+ "description": "You open a page, you start to read, and a little window jumps in front of your face. In one 2004 survey, 95 percent of people said they disliked pop-up ads, more than any other kind.\n\nBut one of the very first was meant to be less annoying. In the 1990s, a big car company found its ad on a page that was strictly for adults, and it freaked out. So a young programmer called Ethan Zuckerman took the ad off the page, and gave it a polite little window of its own. This is the true story of what happened next, and why he ended up apologizing to the whole world.",
+ "chapters": [
+  [
+   "l0",
+   "The window in your face"
+  ],
+  [
+   "l5",
+   "Meet Ethan"
+  ],
+  [
+   "l9",
+   "A startup above a factory"
+  ],
+  [
+   "l12",
+   "The free page maker"
+  ],
+  [
+   "l16",
+   "You can't run the internet on hats"
+  ],
+  [
+   "l19",
+   "Ads on every page"
+  ],
+  [
+   "l21",
+   "One angry car company"
+  ],
+  [
+   "l24",
+   "A little window of its own"
+  ],
+  [
+   "l29",
+   "Was it the first?"
+  ],
+  [
+   "l32",
+   "Everybody copies it"
+  ],
+  [
+   "l37",
+   "Eleven billion pop-ups"
+  ],
+  [
+   "l41",
+   "The blockers fight back"
+  ],
+  [
+   "l45",
+   "Sorry, world"
+  ],
+  [
+   "l48",
+   "The bigger mistake"
+  ],
+  [
+   "l52",
+   "One ad, off one page"
+  ],
+  [
+   "l55",
+   "Next time"
+  ]
+ ],
+ "tags": [
+  "pop-up ads",
+  "who invented pop-up ads",
+  "ethan zuckerman",
+  "tripod",
+  "geocities",
+  "1990s internet",
+  "history of the internet",
+  "internet history",
+  "online advertising",
+  "pop-up blocker",
+  "inventions that were regretted",
+  "inventor apologizes",
+  "web history",
+  "animated history",
+  "cartoon history",
+  "strange history",
+  "true story"
+ ],
+ "hashtags": [
+  "#history",
+  "#inventions",
+  "#internet"
+ ],
+ "sources": [
+  "Ethan Zuckerman, About Me (ethanzuckerman.com): the design, the date and \"less intrusive\"",
+  "Fast Company, Apologies From The Creator Of The Pop-Up Ad (15 August 2014), quoting Zuckerman's essay in The Atlantic",
+  "The Verge, via Yahoo Tech, Man Who Invented Pop-Up Ads: 'I'm Sorry' (2014): \"probably the first\", and GeoCities",
+  "NPR, Pop-Up Ad Man Fesses To An Internet Sin (18 August 2014)",
+  "Kill Switch podcast, interview with Ethan Zuckerman (25 March 2026)",
+  "Williams Magazine, The Cyberutopian (Fall 2014)",
+  "Jakob Nielsen, The Most Hated Advertising Techniques (Nielsen Norman Group, December 2004)",
+  "Knowledge at Wharton, Darn Those Pop-Up Ads! (10 September 2003), citing Nielsen/NetRatings",
+  "Wikipedia: Pop-up ad; Tripod (web hosting); Ethan Zuckerman"
+ ],
+ "jokes": "The hats, the ducks, the bouncers and the little window on legs are visual jokes.",
+ "comment": "How fast can you find the X? And do you forgive him?",
+ "short": {
+  "title": "The Most Hated Ad Online Was Meant to Be Less Annoying",
+  "caption": "In the 1990s, a car company found its ad on a page that was strictly for adults. So a programmer gave the ad a polite little window of its own. It became the pop-up, and he ended up saying sorry to the whole world.",
+  "x": "The pop-up ad was meant to be LESS annoying.\nThen everybody copied it, and its inventor had to say sorry.",
+  "hook": {
+   "say": "The most hated ad on the internet, was meant to be less annoying.",
+   "line": 1,
+   "plus": 0.3,
+   "z": 1.0,
+   "x": 960
+  }
+ },
+ "check": [
+  "Ethan Zuckerman is a living person. The script uses only what he has written or said himself, and reported facts. The character is a generic cartoon, not a likeness.",
+  "He says his was \"probably\" the first pop-up, and elsewhere that he doesn't claim to have invented them. The script says \"one of the very first\" and \"probably\".",
+  "The story of the free page maker, the plastics factory, the hats, and GeoCities using his code rests on his own telling. The script says so for the page maker and for GeoCities.",
+  "The page that upset the car company was pornographic. The video only says \"strictly for adults\" and shows a closed curtain with an 18+ sign.",
+  "The 95 percent comes from a 2004 Nielsen Norman Group survey of 605 people, who rated pop-ups negatively or very negatively."
+ ]
+}

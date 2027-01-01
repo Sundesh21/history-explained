@@ -1,0 +1,394 @@
+[
+ {
+  "id": "l0",
+  "text": "You know this moment. You open a web page. You start to read. And then, this.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l1",
+  "text": "A little window jumps in front of your face. You did not ask for it. So you look for the X.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l2",
+  "text": "The X is very, very small.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.7
+ },
+ {
+  "id": "l3",
+  "text": "People have hated pop up ads for almost thirty years. But here is the strange part.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l4",
+  "text": "One of the very first, was made by this man. And it was meant to be less annoying.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l5",
+  "text": "His name is Ethan Zuckerman. He studied philosophy. He spent a year in Ghana, studying xylophone music.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.45
+ },
+ {
+  "id": "l6",
+  "text": "He does not sound like a man, who would annoy the entire internet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l7",
+  "text": "But then, a car company got upset. And he wrote a little bit of code, to fix it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l8",
+  "text": "And in the end, he had to say sorry. To the whole world.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.9
+ },
+ {
+  "id": "l9",
+  "text": "It is nineteen ninety four. Most people have never seen a web page. Ethan drops out of graduate school, and joins some friends, in Williamstown, Massachusetts.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l10",
+  "text": "They are in their twenties. They work on the top floor of a plastics factory. And Ethan is the only one on the team, who knows how to build a web page.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l11",
+  "text": "The company is called Tripod. The plan, is advice for people just out of college. They call it, tools for life.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l12",
+  "text": "Then a friend adds a little extra. A tool that lets anyone make a page of their own, for free. He does not ask first.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l13",
+  "text": "As Ethan tells it, nobody noticed.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l14",
+  "text": "Until the bill arrived.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l15",
+  "text": "Those free pages, had become the most popular thing on the site. And every visitor, cost the company money.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l16",
+  "text": "So how do you pay for something free? They tried subscriptions. Nobody wanted them. They tried T shirts. They tried hats.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l17",
+  "text": "It turns out, you cannot run the internet on hats.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.6
+ },
+ {
+  "id": "l18",
+  "text": "Only one thing worked. Ads.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l19",
+  "text": "So this is how Ethan Zuckerman's company works. Anyone can make a page, for free. And to pay for it, there are ads on the pages.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.4
+ },
+ {
+  "id": "l20",
+  "text": "One page is about trains. One is about somebody's cat. There are far too many, for anyone to check them all.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l21",
+  "text": "Then a big car company finds its ad on a page, that is strictly for adults.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.1
+ },
+ {
+  "id": "l22",
+  "text": "In Ethan's own words, it freaked out.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l23",
+  "text": "You can see the problem. You are trying to sell a nice family car. And it is parked, outside that.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.1
+ },
+ {
+  "id": "l24",
+  "text": "So Ethan has an idea. Take the ad off the page. And give it a little window of its own.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l25",
+  "text": "He designs a tall one, that opens beside the page. It has some useful buttons, and one ad. The page stays here. The car stays there.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l26",
+  "text": "It was supposed to be polite. Less intrusive, he explained later, than an ad in the middle of somebody's page.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l27",
+  "text": "He writes the code. He opens a page. And up, it pops.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l28",
+  "text": "Problem solved.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.1
+ },
+ {
+  "id": "l29",
+  "text": "Was it the very first one? Ethan says, probably. He is not even sure of the date. Late nineteen ninety six, or early ninety seven.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l30",
+  "text": "And for a moment, it was just a neat little trick.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l31",
+  "text": "But a trick on the web has one weakness. Anybody can look behind the curtain, and see how it is done.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l32",
+  "text": "Within weeks, he says, a rival had one too.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l33",
+  "text": "It was called GeoCities. Ethan says they took his code, and turned the window on its side. More room for the ad. And less of everything else.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l34",
+  "text": "And then, they were everywhere.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l35",
+  "text": "It is not hard to see why. A normal ad sits on the page, and hopes you will look. A pop up does not hope. You have to deal with it, just to make it go away.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l36",
+  "text": "Each one cost pennies. So people got creative. Some hid underneath, and waited until you closed everything else. And some had an X, that was not really an X.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l37",
+  "text": "In the first seven months of two thousand and two, the web served more than eleven billion of them.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l38",
+  "text": "And most of those, came from just sixty advertisers.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l39",
+  "text": "When a survey asked people which ads they disliked, pop ups came top. With ninety five percent.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l40",
+  "text": "Do you know how hard it is, to get ninety five percent of people to agree on anything?",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l41",
+  "text": "So the browsers fought back. Opera was the first big one, to block them. In two thousand and four, Microsoft joined in. And the little window, slammed shut.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.8
+ },
+ {
+  "id": "l42",
+  "text": "For a while, it was quiet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.5
+ },
+ {
+  "id": "l43",
+  "text": "And then, it came back. Not as a window, this time. As part of the page itself. So the blocker looks for a window, and there isn't one.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l44",
+  "text": "That is the one you met today. Sign up. Accept. Wait, do not go.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l45",
+  "text": "In twenty fourteen, Ethan finally wrote it down, for the whole world to read. I'm sorry. Our intentions were good.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.7
+ },
+ {
+  "id": "l46",
+  "text": "It made news around the world. So he went on national radio, and did it again. He apologized to the host. To the nation. And to the world.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l47",
+  "text": "The host said that, personally, he accepted.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.4
+ },
+ {
+  "id": "l48",
+  "text": "But the window was only half of it. The bigger mistake, Ethan said, was the deal behind it.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.5
+ },
+ {
+  "id": "l49",
+  "text": "Everything is free, and ads pay for it all. But for that to work, the ads need to know more, and more, about you. He called it, the internet's original sin.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.9
+ },
+ {
+  "id": "l50",
+  "text": "After Tripod, he started a group that sent computer experts to help in developing countries. Then he became a professor. And he studies how to build a better internet.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l51",
+  "text": "And Tripod? It was sold, for fifty eight million dollars in stock. It kept going for about thirty years. And in April, twenty twenty six, it finally went dark.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.0
+ },
+ {
+  "id": "l52",
+  "text": "So the next time something jumps in front of your face, and you go hunting for that tiny X, think of one upset car company.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l53",
+  "text": "All he wanted, was to move one ad, off one page.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 0.6
+ },
+ {
+  "id": "l54",
+  "text": "It ended up, on all the others.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 1.7
+ },
+ {
+  "id": "l55",
+  "text": "Next time. The shop owner who paid people, to pretend to use his shopping carts.",
+  "voice": "am_michael",
+  "speed": 0.98,
+  "gap": 9.0
+ }
+]

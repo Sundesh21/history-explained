@@ -16,6 +16,8 @@ GitHub renders all of this and publishes a Release. The session writes the episo
    It must be true: never exaggerate damage, blame or credit. Where people died, be respectful, make no jokes about it, and don't use it as the hook.
    **Format (since 30 Dec 2026, from a study of 3,098 Shorts Sandesh chose):** every episode is the same promise: *the odd true story behind something you use or see every day*. A stranger must get the idea in one second.
    **Story type (Sandesh's choice, 1 Jan 2027, after comparing view data):** *one object, one person, one idea that looked stupid, and then turned out to be right* (or the reverse: everyone trusted it, and it was wrong). Comedy comes from the situation.
+   **Curiosity first (Sandesh, 2 Jan 2027):** the viewer must think "wait, why?" within two seconds. His model is "Why did old, scratched golf balls fly further than new ones?": an ordinary thing, a fact that sounds wrong, and no answer yet.
+   Put that puzzle in the hook, the Short's title and the thumbnail. Never give the answer away there. Let the viewer hold a wrong guess for a while, then answer fully in the last third. If a topic has no such puzzle, find one in it before writing.
    Computer and tech-industry topics get far fewer views than objects, people, animals and history, so tell even those through a person and a physical thing, never through how the technology works.
    Don't stretch the truth to fit: if nobody really laughed at the idea, don't say they did. Many of these stories are half legend, so find out which half and say so.
    Tell the part most people have never heard, not the version everybody knows. If Sandesh reports a hit (3 times his usual views), the next five topics should be the same kind of story.
@@ -47,7 +49,7 @@ GitHub renders all of this and publishes a Release. The session writes the episo
 5. **Sound** in `audio.py` (helpers are listed at the top of `kit/score.py`): a different mood for each section, a sound on every visible action, silence before a joke lands.
 6. **Post text** in `meta.json`: same fields as episode 002. Title under 60 characters, true, and different from the thumbnail words.
    **Titles must be as clickable as the truth allows** (Sandesh, 31 Dec 2026). Two short beats that clash work best: "He Broke the Internet. Then MIT Hired Him." Lead with a person, a disaster or a contradiction, open a question and don't answer it.
-   No "How X works", no names or dates nobody knows, no ALL CAPS, nothing the video doesn't deliver. Write ten, keep the best as `title`, two more in `titles`, and a different one for `short.title`. If people died, stay sober. `check` lists what Sandesh should double-check.
+   A true "Why did [something that sounds wrong] happen?" is just as good. No "How X works", no names or dates nobody knows, no ALL CAPS, nothing the video doesn't deliver. Write ten, keep the best as `title`, two more in `titles`, and a different one for `short.title`. If people died, stay sober. `check` lists what Sandesh should double-check.
 7. **Preview:**
    ```
    export LEMO=$HOME/lemo-opuscar; sh cartoon/kit/setup.sh        # once per session, about 1 GB

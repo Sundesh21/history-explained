@@ -22,16 +22,20 @@ Since 1 Jan 2027: everyday objects and people first, especially ideas that looke
 - [x] The spacecraft lost because two teams used different units (Mars Climate Orbiter, 1999) → cartoon/episodes/005-mars-climate-orbiter
 - [x] Everyone credits Charles Darrow for Monopoly. But Lizzie Magie got there first → cartoon/episodes/006-monopoly
 - [x] The man who invented the pop-up ad, and said sorry for it (Ethan Zuckerman) → cartoon/episodes/007-pop-up-ad
-- [ ] The shop owner who hired people to pretend to use his new shopping carts (Sylvan Goldman, 1937; check how much rests on his own telling)
-- [ ] The man London laughed at for carrying an umbrella (Jonas Hanway, 1750s)
-- [ ] The man who got rich shipping ice to hot countries (Frederic Tudor, the "Ice King")
-- [ ] The farmers who made phone calls through barbed wire fences
 - [ ] Why old, scratched golf balls flew further than new ones (how the dimples began)
+- [ ] The shop owner who hired people to pretend to use his new shopping carts (Sylvan Goldman, 1937; check how much rests on his own telling)
+- [ ] The farmers who made phone calls through barbed wire fences
+- [ ] Why coins have ridges on the edge (people were shaving off the silver; check Isaac Newton's real part)
+- [ ] The man who got rich shipping ice to hot countries (Frederic Tudor, the "Ice King")
 - [ ] The first traffic light blew up (London, 1868)
+- [ ] The man London laughed at for carrying an umbrella (Jonas Hanway, 1750s)
+- [ ] Why jeans have a tiny pocket inside the pocket
 - [ ] The glue that failed and became the Post-it note
+- [ ] Why aeroplane windows have a tiny hole
 - [ ] Play-Doh was sold as wallpaper cleaner
-- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
 - [ ] The treadmill was invented for prisoners (William Cubitt, 1818)
+- [ ] Why pencils are yellow (check which parts are legend)
+- [ ] The microwave oven and the melted snack in an engineer's pocket (check which parts are legend)
 - [ ] Bubble Wrap was supposed to be wallpaper
 - [ ] Velcro: a walk with a dog and a coat full of burrs
 - [ ] Everyone credits Edison for the light bulb. Who really invented it?
